@@ -1,7 +1,7 @@
 // File: app/components/About.tsx
 
 import Image from "next/image";
-import { ArrowRight } from "lucide-react"; // Read More ke liye icon
+import { ArrowRight } from "lucide-react"; 
 
 export default function About() {
   return (
@@ -11,35 +11,28 @@ export default function About() {
         {/* Left Side: Text Content */}
         <div className="w-full lg:w-1/2 flex flex-col pt-4">
           
-          {/* Heading - Blue Color aur thoda bada kiya hai */}
           <h2 className="text-4xl md:text-5xl font-bold text-blue-800 mb-6 tracking-tight">
-            About us
+            About Us
           </h2>
           
           <h3 className="text-xl md:text-3xl font-bold text-blue-800 mb-6">
             Global Transport. Local people.
           </h3>
           
-          <div className="text-black text-lg leading-relaxed space-y-6 mb-10">
+          <div className="text-gray-700 text-lg leading-relaxed space-y-6 mb-10 text-justify">
+            {/* Pehla Paragraph */}
             <p>
-              We've grown a lot since we were established in 1988, expanding to
-              over 43 offices in 13 countries, but one thing hasn't changed. We
-              believe in our people. Our people help us provide a multitude of
-              services to meet your business needs and deliver logistical services on
-              time. That's why customers around the world rely on our expertise to
-              manage their logistic needs every day.
+              Continental Freight India Pvt Ltd. is a logistics, freight forwarding, Custom Clearance and foreign trade solutions company focused on helping businesses manage domestic and international cargo movements. We aim to simplify global trade through coordinated logistics, project cargo management, import-export support, DGFT related consultancy assistance, product sourcing, international procurement and supply chain solutions.
             </p>
+            
+            {/* Doosra Paragraph (Alag kiya hai) */}
             <p>
-              Pairing our people with innovative technology designed to add value to
-              our customers' experience, we've built automated processes and an
-              experienced team, and grown a stronger global network. All of this
-              combined makes us one of the best integrated global logistics
-              solutions companies in the world.
+              From identifying suppliers and coordinating purchases to arranging freight, supporting trade documentation and managing delivery coordination, our objective is to provide businesses with a dependable, single-window logistics and trade support partner.
             </p>
           </div>
 
-          {/* Read More Button (Screenshot ke mutabik) */}
-          <button className="flex items-center gap-3 text-x font-bold text-blue-800 group w-fit">
+          {/* Read More Button */}
+          <button className="flex items-center gap-3 text-lg font-bold text-blue-800 group w-fit">
             Read More
             <span className="bg-blue-800 text-white p-2 rounded-full transition-colors group-hover:bg-blue-600">
               <ArrowRight size={20} />
@@ -49,11 +42,12 @@ export default function About() {
         </div>
 
         {/* Right Side: Image */}
-        <div className="w-full lg:w-1/2 relative h-[500px] md:h-[600px]  overflow-hidden">
+        <div className="w-full lg:w-1/2 relative h-[400px] md:h-[500px] rounded-lg overflow-hidden shadow-xl">
           <Image
             src="/aboutpage.png" 
-            alt="About Us - Global Transport"
+            alt="About Us - Continental Freight"
             fill
+            sizes="(max-width: 768px) 100vw, 50vw" // Warning hatane ke liye sizes prop add kiya
             className="object-cover object-center"
           />
         </div>
