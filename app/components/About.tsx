@@ -11,15 +11,15 @@ export default function About() {
         {/* Left Side: Text Content */}
         <div className="w-full lg:w-1/2 flex flex-col pt-4">
           
-          <h2 className="text-4xl md:text-5xl font-bold text-blue-800 mb-6 tracking-tight">
+          <h2 className="text-4xl md:text-5xl font-bold text-[#102A43] mb-6 tracking-tight">
             About Us
           </h2>
           
-          <h3 className="text-xl md:text-3xl font-bold text-blue-800 mb-6">
+          <h3 className="text-xl md:text-3xl font-bold text-[#102A43] mb-6">
             Global Transport. Local people.
           </h3>
           
-          <div className="text-gray-700 text-lg leading-relaxed space-y-6 mb-10 text-justify">
+          <div className="text-[#526477] text-lg leading-relaxed space-y-6 mb-10 text-justify">
             {/* Pehla Paragraph */}
             <p>
               Continental Freight India Pvt Ltd. is a logistics, freight forwarding, Custom Clearance and foreign trade solutions company focused on helping businesses manage domestic and international cargo movements. We aim to simplify global trade through coordinated logistics, project cargo management, import-export support, DGFT related consultancy assistance, product sourcing, international procurement and supply chain solutions.
@@ -42,7 +42,7 @@ export default function About() {
         </div>
 
         {/* Right Side: Image */}
-        <div className="w-full lg:w-1/2 relative h-[400px] md:h-[500px] rounded-lg overflow-hidden shadow-xl">
+        <div className="w-full lg:w-1/2 relative h-[400px] md:h-[500px] overflow-hidden">
           <Image
             src="/aboutpage.png" 
             alt="About Us - Continental Freight"

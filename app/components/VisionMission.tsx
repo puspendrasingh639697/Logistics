@@ -82,7 +82,7 @@ export default function VisionMission() {
           {/* 2. MISSION */}
           {activeTab === "mission" && (
             <div className="animate-fade-in">
-              <ul className="text-lg text-gray-300 space-y-4 list-disc pl-5 marker:text-[#e5272c]">
+              <ul className="text-lg text-gray-300 space-y-4 list-disc pl-5 marker:text-[#F28C28]">
                 <li>Deliver reliable, responsive and cost-conscious logistics solutions.</li>
                 <li>Simplify domestic and international transportation and trade processes.</li>
                 <li>Support customers with sourcing, procurement and shipment coordination.</li>
@@ -112,7 +112,7 @@ export default function VisionMission() {
                 Our team understands that every industry has different logistics, procurement and supply chain challenges. With our practical industry knowledge and professional expertise, we carefully understand each customer's requirements and develop customized logistics and trade solutions.
               </p>
               <h3 className="text-xl font-bold text-white mb-4">We focus on:</h3>
-              <ul className="text-lg text-gray-300 space-y-3 list-disc pl-5 marker:text-[#e5272c]">
+              <ul className="text-lg text-gray-300 space-y-3 list-disc pl-5 marker:text-[#F28C28]">
                 <li>Understanding customer and industry requirements.</li>
                 <li>Planning efficient domestic and international logistics.</li>
                 <li>Managing procurement and supplier coordination.</li>

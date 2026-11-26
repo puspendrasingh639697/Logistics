@@ -53,15 +53,15 @@ export default function IndustryExperience() {
   ];
 
   return (
-    <div className="w-full bg-gray-50 py-20 px-8 md:px-20">
+    <div className="w-full bg-[#FFFFFF] py-20 px-8 md:px-20">
       <div className="max-w-7xl mx-auto">
         
         {/* Heading & Intro */}
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold text-blue-900 mb-6 uppercase tracking-wide">
+          <h2 className="text-3xl md:text-5xl font-bold text-[#102A43] mb-6 uppercase tracking-wide">
             Our Industry Experience
           </h2>
-          <p className="text-lg text-gray-700 max-w-4xl mx-auto leading-relaxed">
+          <p className="text-lg text-[#526477] max-w-4xl mx-auto leading-relaxed">
             Over the years, our team has developed extensive knowledge and practical understanding of manufacturing industries, trading businesses and their diverse supply chain requirements. Our professionals have successfully handled logistics and procurement requirements across multiple industry sectors, including:
           </p>
         </div>
@@ -88,3 +88,5 @@ export default function IndustryExperience() {
     </div>
   );
 }
+
+
