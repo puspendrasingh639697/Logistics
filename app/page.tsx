@@ -8,6 +8,7 @@ import ServiceCards from "./components/ServiceCards";
 import IndustryExperience from "./components/Experience";
 import WhyChooseUs from "./components/WhyChooseUs";
 import ContactSection from "./components/ContactSection";
+import GlobalNetwork from "./components/GlobalNetwork";
 
 export default function Home() {
   return (
@@ -72,6 +73,7 @@ export default function Home() {
       {/* 6. SERVICE CARDS (6 Services) */}
       <ServiceCards />
       <WhyChooseUs />
+      <GlobalNetwork/>
      
 
     </div>
