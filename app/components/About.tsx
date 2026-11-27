@@ -18,7 +18,7 @@ export default function About() {
       {/* 1. BACKGROUND IMAGE */}
       <div className="absolute inset-0 -z-20 w-full h-full">
         <Image
-          src="/bgabout1.png" // <-- Make sure this image is in your /public folder
+          src="/bgabout1.png" 
           alt="About Us Background"
           fill
           sizes="100vw"
@@ -27,25 +27,26 @@ export default function About() {
         />
       </div>
 
-      {/* 2. LIGHT OVERLAY (Taaki text padhne me aaye, par image dikhe bhi) */}
-      <div className="absolute inset-0 -z-10 bg-white/70 sm:bg-white/60"></div>
+      {/* 2. LIGHT OVERLAY */}
+      <div className="absolute inset-0 -z-10 bg-white/80 sm:bg-white/70"></div>
 
       {/* 3. MAIN CONTENT CONTAINER */}
       <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 md:px-14 lg:px-20">
         <div className="flex flex-col lg:flex-row items-center lg:items-start gap-10 lg:gap-12">
           
           {/* LEFT SIDE: TEXT CONTENT */}
-          <div className="w-full lg:w-1/2 flex flex-col bg-white/80 lg:bg-transparent p-6 lg:p-0 rounded-2xl shadow-lg lg:shadow-none">
+          <div className="w-full lg:w-1/2 flex flex-col bg-white/90 lg:bg-transparent p-6 lg:p-0 rounded-2xl shadow-lg lg:shadow-none">
             
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#102A43] mb-4 sm:mb-6 tracking-tight">
               About Us
             </h2>
             
-            <h3 className="text-lg sm:text-xl lg:text-3xl font-bold text-[#102A43] mb-5 sm:mb-6">
+            <h3 className="text-lg sm:text-xl lg:text-3xl font-bold text-[#102A43] mb-4 sm:mb-5">
               Global Transport. Local people.
             </h3>
             
-            <div className="text-[#526477] text-base sm:text-lg leading-relaxed space-y-5 sm:space-y-6 mb-8 sm:mb-10 text-left sm:text-justify">
+            {/* GAP KAM KAR DIYA HAI YAHAN */}
+            <div className="text-[#526477] text-base sm:text-[17px] space-y-3 mb-6 text-left sm:text-justify leading-[1.7]">
               <p>
                 Continental Freight India Pvt Ltd. is a logistics, freight forwarding, Custom Clearance and foreign trade solutions company focused on helping businesses manage domestic and international cargo movements. We aim to simplify global trade through coordinated logistics, project cargo management, import-export support, DGFT related consultancy assistance, product sourcing, international procurement and supply chain solutions.
               </p>
@@ -55,14 +56,14 @@ export default function About() {
               </p>
 
               {expanded && (
-                <div className="pt-4 border-t border-slate-300 space-y-4 text-sm sm:text-base text-[#334E68]">
+                <div className="pt-3 mt-2 border-t border-slate-300 space-y-2 text-[15px] text-[#334E68]">
                   <p>
                     Our operational coverage spans air and sea freight forwarding, customs brokerage, domestic transportation, vendor sourcing, and end-to-end compliance coordination across key trade hubs.
                   </p>
-                  <div className="pt-1">
+                  <div>
                     <Link
                       href="/contact"
-                      className="inline-flex items-center gap-2 font-semibold text-[#102A43] hover:text-blue-700 transition-colors"
+                      className="inline-flex items-center gap-2 font-semibold text-[#102A43] hover:text-[#F28C28] transition-colors mt-1"
                     >
                       Connect with our team
                       <ArrowRight size={16} />
@@ -77,17 +78,17 @@ export default function About() {
               type="button"
               onClick={() => setExpanded((prev) => !prev)}
               aria-expanded={expanded}
-              className="flex items-center gap-3 text-base sm:text-lg font-bold text-blue-800 hover:text-blue-600 group w-fit cursor-pointer transition-colors"
+              className="flex items-center gap-3 text-base sm:text-lg font-bold text-[#102A43] hover:text-[#F28C28] group w-fit cursor-pointer transition-colors"
             >
               <span>{expanded ? "Show Less" : "Read More"}</span>
-              <span className="bg-blue-800 text-white p-2 rounded-full transition-all duration-300 group-hover:bg-blue-600 group-hover:translate-x-0.5">
+              <span className="bg-[#102A43] text-white p-2 rounded-full transition-all duration-300 group-hover:bg-[#F28C28] group-hover:translate-x-0.5">
                 {expanded ? <ChevronUp size={20} /> : <ArrowRight size={20} />}
               </span>
             </button>
 
           </div>
 
-          {/* RIGHT SIDE: EMPTY SPACER (Image background me hi dikhegi) */}
+          {/* RIGHT SIDE: EMPTY SPACER */}
           <div className="hidden lg:block w-full lg:w-1/2"></div>
 
         </div>

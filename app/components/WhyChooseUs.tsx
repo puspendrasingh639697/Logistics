@@ -86,10 +86,10 @@ export default function WhyChooseUs() {
         
         {/* CENTERED HEADING */}
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold text-blue-800 mb-4 uppercase tracking-wide">
+          <h2 className="text-3xl md:text-5xl font-bold text-[#102A43] mb-4 uppercase tracking-wide">
             Why Choose
           </h2>
-          <div className="w-24 h-1 bg-blue-800 mx-auto rounded-full"></div>
+          <div className="w-24 h-1 bg-[#102A43] mx-auto rounded-full"></div>
         </div>
 
         <div className="flex flex-col lg:flex-row gap-16 items-start">
@@ -99,7 +99,7 @@ export default function WhyChooseUs() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-6">
               {features.map((feature, index) => (
                 <div key={index} className="flex items-start gap-3">
-                  <CheckCircle2 size={20} className="text-blue-800 shrink-0 mt-0.5" />
+                  <CheckCircle2 size={20} className="text-[#F28C28] shrink-0 mt-0.5" />
                   <span className="text-gray-700 text-sm leading-relaxed font-medium">{feature}</span>
                 </div>
               ))}
@@ -107,14 +107,14 @@ export default function WhyChooseUs() {
           </div>
 
           {/* Right Side: Our Commitment */}
-          <div className="w-full lg:w-1/2 bg-blue-50 p-8 md:p-10 rounded-2xl border border-blue-200 shadow-sm">
+          <div className="w-full lg:w-1/2 bg-[#102A43] p-8 md:p-10 rounded-mdborder border-blue-200 shadow-sm">
             <h2 className="text-2xl font-bold text-blue-800 mb-6 uppercase tracking-wider">
               Our Commitment
             </h2>
-            <p className="text-lg text-gray-700 leading-relaxed text-justify mb-4">
+            <p className="text-lg text-white leading-relaxed text-justify mb-4">
               At Continental Freight India Pvt Ltd., we believe logistics is about more than moving cargo. It is about building trust, supporting business growth and connecting markets.
             </p>
-            <p className="text-lg text-gray-700 leading-relaxed text-justify">
+            <p className="text-lg text-white leading-relaxed text-justify">
               We are committed to coordinating practical, transparent and responsive solutions for our customers' logistics and foreign trade needs.
             </p>
           </div>
