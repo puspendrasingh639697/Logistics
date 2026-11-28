@@ -1,0 +1,140 @@
+{
+  "understanding": {
+    "title": "Understanding Contract Logistics",
+    "paragraphs": [
+      "Contract logistics is the outsourcing of supply chain functions — warehousing, inventory management, order fulfilment, distribution, and value-added services — to a specialist third-party logistics (3PL) provider under a dedicated, long-term contract. Unlike transactional freight forwarding, contract logistics is an ongoing operational partnership where the provider manages your physical supply chain on your behalf using their own infrastructure, technology, and expertise.",
+      "At Freight Systems, contract logistics means taking full ownership of your supply chain operations across the UAE, India, Saudi Arabia, and key international markets. With over 3 million square feet of warehouse space, an advanced Warehouse Management System, and our proprietary Frescon platform providing end-to-end supply chain visibility, we manage everything from goods receipt to last-mile delivery — so you can focus entirely on your core business.",
+      "Our contract logistics solutions serve a wide range of industries including pharma and healthcare, automotive, fashion and apparel, FMCG, consumer and retail, and engineering and manufacturing. Every operation is backed by internationally recognised quality certifications and a commitment to sustainable warehousing and distribution practices."
+    ],
+    "imageSrc": "/contact.webp",
+    "imageAlt": "Warehouse Operations"
+  },
+  "welcome": {
+    "title": "Welcome to Freight Systems",
+    "subtitle": "Your Contract Logistics Partner",
+    "paragraphs": [
+      "With Freight Systems as your contract logistics partner, you’re not just accessing our vast expertise and global reach; you’re entering a dynamic collaboration designed to enhance your supply chain. Our commitment is to deliver tailored logistics solutions that precisely meet your unique requirements."
+    ],
+    "imageSrc": "/welcome.jpeg",
+    "imageAlt": "Freight Systems Team"
+  },
+  "advantages": {
+    "title": "Contract Logistics Advantages",
+    "list": [
+      { "title": "Tailored Solutions", "description": "At Freight Systems, we understand that every business is unique, with its specific logistics requirements. Our contract logistics services are not one-size-fits-all; we tailor solutions to fit your exact needs.", "imageSrc": "/conat2.webp" },
+      { "title": "Global Reach", "description": "Our extensive network and global presence mean that when you partner with Freight Systems, you gain access to international markets effortlessly. We have a deep understanding of the intricacies of global logistics.", "imageSrc": "/connt1.webp" },
+      { "title": "Seamless Communication", "description": "In a globalized world, seamless communication is vital. That’s why we offer Electronic Data Interchange (EDI) and Application Programming Interface (API) integration.", "imageSrc": "/cont.webp" },
+      { "title": "Cost Efficiency", "description": "One of the primary advantages of contract logistics is cost efficiency. With dedicated logistics partners, you can share resources, reducing overall expenses.", "imageSrc": "/cont8.webp" },
+      { "title": "Flexibility and Scalability", "description": "Businesses are dynamic, and their logistics needs can change rapidly. Contract logistics offers flexibility and scalability to adapt to your requirements.", "imageSrc": "/cont9.webp" },
+      { "title": "Focus on Core Competencies", "description": "By outsourcing logistics to a specialized partner, your business can focus on its core competencies, driving growth and innovation.", "imageSrc": "/contant1.webp" }
+    ]
+  },
+  "whatIs3PL": {
+    "title": "What is 3PL — And Why Does It Matter?",
+    "paragraphs": [
+      "3PL stands for Third-Party Logistics. When a business outsources its warehousing, fulfilment, and distribution operations to an external specialist rather than managing them in-house, that specialist is referred to as a 3PL provider.",
+      "The business case for 3PL is straightforward — building and operating your own warehousing and distribution infrastructure requires significant capital investment, operational expertise, technology, and headcount. A 3PL provider already has all of this in place and spreads the cost across multiple clients, giving each one access to enterprise-grade logistics capability at a fraction of the cost of building it independently."
+    ],
+    "comparison": [
+      { "type": "In-house", "description": "You own the warehouse, hire the staff, invest in the WMS, manage compliance, and absorb the fixed costs regardless of volume fluctuations" },
+      { "type": "3PL with Freight Systems", "description": "You use our infrastructure, our technology, our trained teams, and our established compliance frameworks — paying only for the capacity and services you actually use" }
+    ],
+    "note": "3PL vs 2PL and 4PL: A 2PL is an asset-based carrier — a trucking company or airline that owns vehicles and moves goods. A 3PL like Freight Systems manages the broader logistics operations including warehousing, fulfilment, and distribution, often coordinating multiple carriers. A 4PL operates at a higher strategic level, managing multiple 3PLs on behalf of a client across an entire supply chain network."
+  },
+  "infrastructure": {
+    "title": "Our Warehousing Infrastructure",
+    "paragraph": "Freight Systems operates over 3 million square feet of warehouse space across strategically located facilities in the UAE, India, Saudi Arabia, and key international markets — giving you access to one of the largest third-party logistics networks in the Middle East and South Asia region.",
+    "features": [
+      "Dedicated and multi-user configurations — exclusive facilities for single clients or shared infrastructure for cost-efficient operations",
+      "Ambient and temperature-controlled storage — including large-scale cool chambers for food, beverage, pharma, and other temperature-sensitive commodities",
+      "Palletised and bulk storage — with high-density racking systems and modern handling equipment across all major facilities",
+      "Bonded and non-bonded warehousing — supporting free zone operations, re-exports, and bonded cargo in key UAE and GCC locations",
+      "TAPA-compliant security — CCTV surveillance and 24/7 on-site security across all facilities"
+    ],
+    "footer": "All warehouses are operated using an advanced Warehouse Management System with barcode-driven inventory management, ensuring 100% stock accuracy at every location. To discuss warehousing availability in your required market, contact our contract logistics team."
+  },
+  "services": {
+    "title": "Contract Logistics Services",
+    "list": [
+      { "title": "Warehousing & Inventory Management:", "description": "Our warehouse operations cover the full spectrum of storage requirements — dedicated and multi-user configurations, ambient and temperature-controlled environments, palletised and non-palletised cargo, and bonded and non-bonded storage options. Every facility is managed using an advanced Warehouse Management System which provides real-time inventory visibility, barcode-driven stock management, continuous daily cycle counts, and periodic wall-to-wall stock checks to maintain 100% inventory accuracy." },
+      { "title": "Order Fulfilment — B2B & B2C:", "description": "Freight Systems manages the complete order fulfilment cycle for both trade (B2B) and consumer (B2C) orders. From goods receipt and putaway through to picking, packing, despatch, and proof of delivery — our fulfilment operations are designed to handle high volumes with speed and accuracy. Cross-docking and retail distribution capabilities allow us to serve both bulk trade orders and individual consumer shipments from the same facility." },
+      { "title": "Distribution & Last-Mile Delivery:", "description": "Our distribution network operates through consolidation and deconsolidation centres at key gateway locations, with first and last-mile delivery through dedicated vehicles. Milk-run delivery routes optimise multi-stop delivery schedules for clients with frequent, lower-volume deliveries across a region. A Control Tower with GPS tracking, performance monitoring, and data analytics reporting gives you complete visibility over every movement in your distribution network." },
+      { "title": "Freight Transportation:", "description": "Contract logistics at Freight Systems is fully integrated with our freight forwarding capabilities — giving you a single provider for domestic and international transportation alongside your warehousing and fulfilment operations. Whether your goods are moving between our facilities, to your customers, or across international borders, our team manages the entire transport chain." }
+    ]
+  },
+  "valueAdded": {
+    "title": "Value-Added Services",
+    "intro": "Beyond warehousing and distribution, Freight Systems provides a comprehensive range of value-added services (VAS) that transform our facilities into active operational extensions of your business.",
+    "list": [
+      { "title": "Pick, Pack & Ship:", "description": "Orders are picked at SKU level, packed to your specification, and despatched with the appropriate documentation. Our pick and pack operations support both retail-ready presentation and plain brown box fulfilment depending on the channel." },
+      { "title": "Kitting & Assembly:", "description": "Multiple individual components or SKUs are brought together and assembled into finished kits or bundles — ready for retail sale or direct customer shipment. Commonly used for promotional packs, product launches, subscription boxes, and spare parts kits." },
+      { "title": "Labelling & Repackaging:", "description": "Country-specific labelling, price ticketing, barcode application, and product repackaging are carried out in-house. This is particularly valuable for brands adapting products for different markets across the UAE, India, and GCC without involving the original manufacturer." },
+      { "title": "Amazon FBA Preparation:", "description": "For clients selling on Amazon, our team prepares inventory to Amazon’s FBA (Fulfilment by Amazon) requirements — including FNSKU labelling, poly bagging, bubble wrapping, carton marking, and shipment creation — helping ensure compliance with Amazon’s requirements at fulfilment centres." },
+      { "title": "Custom Packaging & Co-Packing:", "description": "Bespoke packaging solutions including gift wrapping, branded boxes, promotional inserts, and co-packing for products requiring multiple components to be packaged together under one SKU." },
+      { "title": "Reworking:", "description": "Damaged, incorrectly packaged, or non-compliant goods are reworked at our facilities — sorted, repacked, relabelled, or repaired — avoiding the cost and time of returning goods to the origin manufacturer." }
+    ]
+  },
+  "technology": {
+    "title": "Technology & Systems",
+    "list": [
+      { "title": "Warehouse Management System (WMS):", "description": "Our advanced WMS is the operational backbone of every Freight Systems warehouse. It drives barcode-controlled receiving, putaway, picking, and despatch — eliminating manual data entry and reducing inventory discrepancy. Standard reports include real-time inventory levels at brand and SKU level, stockout alerts, brand-wise daily sales and purchase quantities, and stock reconciliation. All reports are customisable to your specific format requirements." },
+      { "title": "Frescon — End-to-End Supply Chain Visibility:", "description": "Frescon is Freight Systems’ proprietary supply chain platform, giving clients 24/7 online access to their inventory and shipment data. From the Frescon dashboard, warehouse clients can view current inventory levels, purchase order status (ordered, in transit, delivered, pending), stockout alerts, daily reports, and delivery order management — all in one place. Frescon also supports Purchase Order Management and Vendor Performance Management with country-wise compliance dashboards." },
+      { "title": "ERP Integration via EDI & API:", "description": "Frescon integrates with major ERP systems through EDI and API connections — eliminating redundant data entry, ensuring real-time data exchange between your systems and ours, minimising reconciliation time, and supporting full audit trails and exception management. The result is a seamless flow of operational data between your business and your Freight Systems warehouse without manual intervention." },
+      { "title": "Barcoding & Barcode-Driven Inventory:", "description": "Every movement in our warehouses is tracked via barcode scanning — from inbound receipt through to outbound despatch. Continuous daily cycle counts and periodic wall-to-wall stock checks ensure inventory accuracy is maintained at 100%, reducing the risk of stock discrepancies that disrupt fulfilment operations." }
+    ]
+  },
+  "industries": {
+    "title": "Industries We Serve",
+    "intro": "Freight Systems’ contract logistics operations are structured around the specific requirements of the industries we serve. Generic warehousing and one-size-fits-all fulfilment is not how we operate — each industry vertical has distinct compliance, handling, technology, and distribution requirements that we address through dedicated solutions.",
+    "list": [
+      { "title": "Pharma & Healthcare:", "description": "Temperature-controlled storage, GDP-compliant handling, serialisation support, and strict chain of custody documentation for pharmaceutical products, medical devices, and healthcare consumables. Our facilities support ambient, chilled, and cold chain storage for pharma clients across the UAE and India." },
+      { "title": "Automotive — OEM & Aftermarket:", "description": "Just-in-time (JIT) delivery precision, EDI integration, and specialised handling for automotive parts, assemblies, and aftermarket components — supporting both OEM production schedules and aftermarket distribution networks across our key markets." },
+      { "title": "Fashion & Apparel:", "description": "Individual item picking, retail-ready presentation, price ticketing, labelling, and returns processing for fashion brands distributing across retail and e-commerce channels in the UAE and GCC." },
+      { "title": "FMCG — Food & Non-Food:", "description": "High-velocity order fulfilment, ambient and temperature-controlled storage, retail distribution to hypermarkets and convenience chains, and B2C e-commerce fulfilment for FMCG brands requiring fast, accurate order processing at scale." },
+      { "title": "Consumer & Retail — B2B & B2C:", "description": "Omnichannel fulfilment capability supporting retail replenishment (B2B) and direct-to-consumer e-commerce (B2C) from the same facility. Amazon FBA preparation and multi-channel order management for retail brands operating across both traditional retail and online channels." },
+      { "title": "Engineering, Manufacturing & Industrial:", "description": "Heavy goods handling, pallet racking for large components, bonded storage for machinery and equipment, and distribution for industrial clients. Oil and gas equipment storage, project cargo management, and distribution for machinery and accessories across the UAE, GCC, and India." }
+    ]
+  },
+  "certifications": {
+    "title": "Certifications & Quality Standards",
+    "intro": "Freight Systems’ contract logistics operations are certified to internationally recognised quality, environmental, and safety standards:",
+    "list": [
+      "ISO 9001:2015 — Quality Management System",
+      "ISO 14001:2015 — Environmental Management System",
+      "ISO 18001:2007 — Health & Safety Management System",
+      "TAPA Compliant — Transported Asset Protection Association security standards across all major facilities",
+      "EDGE Advanced & GEM 5-Star — Sustainability certifications at our Gurugram warehouse facility"
+    ],
+    "footer": "These certifications reflect our commitment to operational excellence, environmental responsibility, and the highest standards of security and safety across our warehousing network."
+  },
+  "sustainability": {
+    "title": "Sustainability in Contract Logistics",
+    "intro": "Freight Systems integrates sustainability into every aspect of our warehousing and distribution operations.",
+    "paragraphs": [
+      "Our sustainability-certified warehouses are solar-powered, significantly reducing the carbon footprint of every pallet stored and every order fulfilled. Sustainability certifications including EDGE Advanced and GEM 5-star recognise our commitment to building and operating logistics facilities that meet the highest global environmental standards.",
+      "Our last-mile delivery fleet is being transitioned to eco-friendly vehicles, reducing carbon emissions from distribution operations across our key markets.",
+      "Frescon’s paperless platform eliminates paper-based documentation across the entire warehousing cycle — e-bookings, inventory reports, delivery orders, and Goods Receipt Notices are all managed digitally, reducing paper consumption across client operations.",
+      "For clients with sustainability reporting requirements, we provide CO2 emission data per shipment — enabling your sustainability team to accurately report on the carbon footprint of your logistics operations."
+    ]
+  },
+  "challenges": {
+    "title": "Addressing Contract Logistics Challenges with Freight Systems",
+    "paragraph": "The journey through the world of contract logistics can be challenging. Complex supply chains, fluctuating market dynamics, and the need for adaptability are just a few of the obstacles that businesses face. However, with Freight Systems as your partner, these challenges become opportunities for growth and optimization."
+  },
+  "conclusion": {
+    "title": "Conclusion",
+    "paragraph": "In conclusion, contract logistics is the backbone of a well-oiled supply chain. By partnering with Freight Systems, you gain access to not just a logistics provider but a dedicated ally in your quest for an efficient, cost-effective, and highly adaptable supply chain. We bring you the advantages of customized solutions, advanced infrastructure, data-driven decision making, real-time visibility, seamless communication, and a team that thrives in the face of supply chain challenges. This is the future of logistics, and it's available today through Freight Systems."
+  },
+  "faqs": [
+    { "question": "1) What is the difference between contract logistics and freight forwarding?", "answer": "Freight forwarding manages the movement of goods between origin and destination — booking space with carriers, managing customs, and coordinating the transport leg. Contract logistics manages what happens before and after that movement — storing your inventory, fulfilling your orders, managing your distribution, and providing value-added services. Freight Systems provides both under one roof, giving you a single provider for your entire supply chain." },
+    { "question": "2) What is the difference between 3PL and contract logistics?", "answer": "3PL (Third-Party Logistics) is a broad term for outsourcing logistics functions to an external provider. Contract logistics is a specific type of 3PL arrangement where the relationship is governed by a long-term, dedicated contract, often involving dedicated warehousing and custom solutions." },
+    { "question": "3) How much warehouse space does Freight Systems operate?", "answer": "Freight Systems operates over 3 million square feet of warehouse space across strategically located facilities in the UAE, India, Saudi Arabia, and key international markets." },
+    { "question": "4) Does Freight Systems offer temperature-controlled warehousing?", "answer": "Yes, we offer large-scale cool chambers for food, beverage, pharma, and other temperature-sensitive commodities, ensuring product integrity." },
+    { "question": "5) What WMS does Freight Systems use?", "answer": "We use an advanced Warehouse Management System with barcode-driven inventory management, providing real-time inventory visibility, continuous daily cycle counts, and 100% stock accuracy." },
+    { "question": "6) Can Freight Systems integrate with our ERP system?", "answer": "Yes, our Frescon platform integrates with major ERP systems through EDI and API connections, eliminating redundant data entry and ensuring real-time data exchange." },
+    { "question": "7) Does Freight Systems handle Amazon FBA preparation?", "answer": "Yes, we prepare inventory to Amazon’s FBA requirements, including FNSKU labelling, poly bagging, bubble wrapping, carton marking, and shipment creation." },
+    { "question": "8) Which industries does Freight Systems specialise in for contract logistics?", "answer": "We specialise in pharma and healthcare, automotive, fashion and apparel, FMCG, consumer and retail, and engineering and manufacturing." },
+    { "question": "9) What security standards do Freight Systems warehouses meet?", "answer": "Our facilities are TAPA-compliant with CCTV surveillance and 24/7 on-site security, and we hold ISO certifications for quality, environmental, and safety management." },
+    { "question": "10) Can Freight Systems handle both B2B and B2C fulfilment from the same facility?", "answer": "Yes, our omnichannel fulfilment capability supports both retail replenishment (B2B) and direct-to-consumer e-commerce (B2C) from the same facility." }
+  ]
+}

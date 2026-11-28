@@ -1,0 +1,104 @@
+{
+  "hero": {
+    "title": "Sea-Air Freight Services"
+  },
+  "intro": {
+    "title": "Perfect combination of speed and cost",
+    "paragraphs": [
+      "Are you tired of the high costs associated with air freight and the slow pace of ocean freight? Are you looking for ways to optimize your shipments for both speed and cost? Do you wish to select a logistics solution that actively minimizes carbon emissions?",
+      "Freight Systems brings you the perfect SEA-AIR solutions that combine the best of both worlds. We understand that optimizing your shipments for both speed and cost can be a challenge. That’s why we provide SEA-AIR solutions that not only meet your logistics needs but also actively reduce carbon emissions. By leveraging the advantages of both ocean freight and air freight, we ensure that your goods are delivered in the most efficient and cost-effective manner possible, with timely delivery."
+    ]
+  },
+  "customServices": {
+    "title": "Our customized Services",
+    "list": [
+      "LCL Consolidation",
+      "FCL Forwarding",
+      "Consolidation Cargo Full/Part Charter Service",
+      "Multiple airline options",
+      "Comprehensive door-to-door service",
+      "Customs and Compliance",
+      "Buyers Consolidation",
+      "Cargo Insurance"
+    ]
+  },
+  "benefits": {
+    "title": "Benefits",
+    "list": [
+      "Speed of Air Freight",
+      "Affordability of Ocean Freight",
+      "Enhanced safety and security measures",
+      "Priority Transit and Loading",
+      "Flexibility and Reliability",
+      "Reduced Carbon Footprint",
+      "Real-time cargo visibility with Frescon"
+    ]
+  },
+  "process": {
+    "title": "Process",
+    "imageSrc": "/sea.webp",
+    "imageAlt": "Sea-Air Shipping Process Diagram"
+  },
+  "additionalServices": [
+    {
+      "title": "Buyers Consolidation Services",
+      "description": "Enhance your supply chain to achieve efficient and cost-effective transportation, maximizing the utilization of cargo space, reducing shipping expenses, and enhancing overall logistics management."
+    },
+    {
+      "title": "Value Added Services",
+      "description": ""
+    }
+  ],
+  "valueAdded": [
+    {
+      "title": "Customs Clearance",
+      "description": "Enhance the efficiency of your operations and expedite the transportation of your goods by skillfully navigating customs regulations, ensuring adherence, and facilitating smooth global trade with our customs clearance services."
+    },
+    {
+      "title": "Cargo Insurance",
+      "description": "Mitigate the risks associated with transportation by securing cargo insurance, which provides essential financial protection against potential losses or damages. Safeguard the continuity of your business and secure compensation for unforeseen incidents."
+    }
+  ],
+  "conclusion": {
+    "title": "Conclusion",
+    "paragraph": "Explore a smoother course with our SEA-AIR hybrid freight solutions for all your unique shipping needs. We are committed to delivering excellence in every aspect of our service, ensuring your cargo reaches its destination safely and on time. Contact our experts today for personalized assistance and experience the benefits of our SEA-AIR solutions firsthand."
+  },
+  "faqs": [
+    {
+      "question": "1. What is sea-air freight?",
+      "answer": "Sea-Air freight combines sea and air transportation for a single shipment. It typically involves shipping goods by sea for the long-haul journey and then using air freight for the final leg to reach the destination quickly."
+    },
+    {
+      "question": "2. When is sea-air freight used?",
+      "answer": "It is used when you need a faster transit time than pure sea freight but want to avoid the high costs of pure air freight. It's ideal for time-sensitive goods that don't require immediate delivery."
+    },
+    {
+      "question": "3. How does the sea-air freight process work?",
+      "answer": "Cargo is shipped by sea to a transshipment hub (like Dubai or Singapore), cleared through customs, and then transferred to an aircraft for the final leg to the destination."
+    },
+    {
+      "question": "4. What are the advantages of sea-air?",
+      "answer": "It offers cost savings compared to air freight, faster transit than sea freight, and a reduced carbon footprint compared to pure air shipping."
+    },
+    {
+      "question": "5. What types of goods are suitable for sea-air freight?",
+      "answer": "Electronics, fashion apparel, auto parts, seasonal goods, and other time-sensitive but non-perishable items are ideal for Sea-Air."
+    },
+    {
+      "question": "6. What are the typical transit times for sea-air freight?",
+      "answer": "Transit times vary by route but are generally 30-50% faster than pure sea freight and slower than pure air freight. For example, from Asia to Europe, it might take 15-20 days."
+    },
+    {
+      "question": "7. Are there any restrictions or limitations on goods for sea-air freight?",
+      "answer": "Restrictions depend on the airline's regulations for the air leg. Hazardous materials and certain restricted items may not be permitted."
+    },
+    {
+      "question": "8. What are the typical charges for sea-air freight?",
+      "answer": "Charges are a combination of sea freight costs and air freight costs, plus handling and customs fees at the transshipment hub."
+    },
+    {
+      "question": "9. What are the security requirements for sea-air cargo?",
+      "answer": "Cargo must comply with aviation security regulations for the air leg, including screening and secure handling at the hub."
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "understanding": {
+    "title": "Understanding FCL Shipment",
+    "paragraph": "Let’s explore the realm of FCL shipment. FCL, which stands for Full Container Load, is a shipping method that offers unparalleled cargo capacity. In FCL shipping, an entire container is exclusively reserved for your cargo, providing maximum space utilization, security, and control over your shipment. With Full Container Load shipping, you have the freedom to maximize container space, ensuring your freight travels securely and efficiently to its destination.",
+    "imageSrc": "/fclcontainer.jpg",
+    "imageAlt": "FCL Container"
+  },
+  "welcome": {
+    "title": "Welcome to Freight Systems",
+    "subtitle": "Your FCL Shipping Partner",
+    "paragraph": "At Freight Systems, we have a profound understanding of international shipping and logistics, and we specialize in delivering tailored solutions to meet your business needs. FCL, or Full Container Load, is one of our core areas of expertise. FCL shipping is a cornerstone of global trade, and we are here to guide you through its intricacies and demonstrate how it can elevate your business operations.",
+    "imageSrc": "/meet.png",
+    "imageAlt": "Freight Systems Team"
+  },
+  "advantages": [
+    {
+      "title": "FCL Empowering Your Business",
+      "paragraph": "The essence of FCL shipping lies in its reliability and capacity. Unlike LCL (Less than Container Load) shipments, where cargo space is shared, FCL grants your business exclusive use of a shipping container. Whether you have a large shipment of goods or require extra space for delicate cargo, FCL ensures that your goods are shipped securely.",
+      "imageSrc": "/Advantages.webp"
+    },
+    {
+      "title": "Efficiency and Security through FCL",
+      "paragraph": "With FCL, your cargo is not just another item in a container. It enjoys the benefits of dedicated space, reducing the risk of damage or contamination.",
+      "imageSrc": "/Advantages1.webp"
+    },
+    {
+      "title": "Swift Transit with FCL Shipping",
+      "paragraph": "The dedicated container space in FCL ensures that loading and unloading processes are streamlined, reducing wait times and expediting cargo transit for maximum efficiency.",
+      "imageSrc": "/Advantages3.webp"
+    }
+  ],
+  "process": {
+    "title": "FCL Shipping Process",
+    "intro": "Shipping your cargo via FCL involves a clear sequence of steps, and at Freight Systems, we manage every stage so you don’t have to piece it together yourself.",
+    "steps": [
+      {
+        "title": "1. Enquiry & FCL Quote:",
+        "description": "Share your cargo details — origin, destination, commodity type, and volume — and our team provides a precise FCL freight quote tailored to your shipment. We factor in container type, routing options, and lead times upfront so there are no surprises later."
+      },
+      {
+        "title": "2. Container Booking & Allocation:",
+        "description": "Once you confirm, we book the container with the carrier and allocate the right equipment for your cargo. Whether you need a standard dry container, a reefer unit, or an open-top, we secure the right fit on your preferred sailing schedule."
+      },
+      {
+        "title": "3. Documentation:",
+        "description": "We assist with all required shipping documents, including the Bill of Lading, Commercial Invoice, Packing List, and Certificate of Origin. For shipments into or out of the UAE, our team handles customs declarations, import licenses, and tariff classification to keep your cargo compliant."
+      },
+      {
+        "title": "4. Cargo Stuffing & Pickup:",
+        "description": "For FCL shipments, cargo is loaded directly at the factory or warehouse — no consolidation point, no shared handling. Our local teams coordinate the stuffing, sealing, and pickup, reducing touchpoints and the risk of damage."
+      },
+      {
+        "title": "5. Export Customs & Port Handling:",
+        "description": "Your sealed container moves to the port of origin, where our team manages export customs clearance and shipping bill filing. Once customs approves, the container is loaded onto the vessel."
+      },
+      {
+        "title": "6. Ocean Transit:",
+        "description": "Your container sails on a fixed schedule to the destination port. Through Frescon, our digital platform, you can track your shipment in real time — from vessel departure to estimated arrival — giving you full visibility throughout the transit."
+      },
+      {
+        "title": "7. Import Customs Clearance:",
+        "description": "On arrival, our destination team files the necessary import documents and manages customs clearance on your behalf. We handle duty assessment, bill of entry filing, and liaison with port authorities to minimise dwell time."
+      },
+      {
+        "title": "8. Last-Mile Delivery:",
+        "description": "Once customs releases your container, we arrange inland haulage to your warehouse or final delivery address. Our door-to-door FCL service means your cargo moves seamlessly from point of origin to final destination without you having to coordinate multiple vendors."
+      }
+    ]
+  },
+  "containerTypes": {
+    "title": "FCL Container Types & Sizes",
+    "intro": "Choosing the right container is as important as choosing the right route. Freight Systems gives you access to the full range of standard and specialised equipment across our global network.",
+    "table": [
+      {
+        "type": "20′ Standard (20GP)",
+        "dimensions": "6.1m × 2.4m × 2.6m",
+        "payload": "~28,000 kg",
+        "bestFor": "Dense, heavy cargo; chemicals; machinery"
+      },
+      {
+        "type": "40′ Standard (40GP)",
+        "dimensions": "12.2m × 2.4m × 2.6m",
+        "payload": "~26,500 kg",
+        "bestFor": "General cargo; consumer goods; furniture"
+      },
+      {
+        "type": "40′ High Cube (40HC)",
+        "dimensions": "12.2m × 2.4m × 2.9m",
+        "payload": "~26,300 kg",
+        "bestFor": "Voluminous, lightweight cargo; e-commerce"
+      },
+      {
+        "type": "20′ Reefer (20RF)",
+        "dimensions": "6.1m × 2.3m × 2.2m (internal)",
+        "payload": "~27,400 kg",
+        "bestFor": "Perishables; pharma; temperature-sensitive goods"
+      },
+      {
+        "type": "40′ Reefer (40RF)",
+        "dimensions": "12.2m × 2.3m × 2.2m (internal)",
+        "payload": "~29,000 kg",
+        "bestFor": "Large-volume cold chain shipments"
+      },
+      {
+        "type": "Open Top (OT)",
+        "dimensions": "20′ or 40′ variants",
+        "payload": "~28,000 kg",
+        "bestFor": "Oversized cargo; machinery; project loads"
+      },
+      {
+        "type": "Flat Rack (FR)",
+        "dimensions": "20′ or 40′ variants",
+        "payload": "~40,000 kg",
+        "bestFor": "Out-of-gauge cargo; heavy equipment; vehicles"
+      }
+    ],
+    "note": "Not sure which container fits your cargo? Our team evaluates your cargo dimensions, weight, and commodity type and recommends the most cost-efficient option. For borderline shipments where FCL and LCL are close in cost, we’ll run both quotes so you can make an informed decision."
+  },
+  "challenges": {
+    "title": "Addressing FCL Challenges with Freight Systems",
+    "paragraph": "While FCL shipping offers numerous advantages, we understand the importance of addressing potential challenges effectively. With our expertise, we recognize that the exclusive use of a container requires careful cargo optimization to maximize space and cost-efficiency. At Freight Systems, we are committed to helping you navigate these challenges and ensure a seamless shipping experience."
+  },
+  "expertise": [
+    {
+      "title": "Expert Guidance and Support",
+      "paragraph": "Choosing Freight Systems as your FCL shipping partner means you gain access to our expertise in global logistics. We offer precise FCL freight quotes to help you plan and manage your shipping operations effectively. No matter what type of cargo you need to move, our FCL services can be tailored to your specific needs.",
+      "imageSrc": "/fclblog.png"
+    },
+    {
+      "title": "FCL Door to Door: Seamlessly Connecting Global Markets",
+      "paragraph": "FCL shipping provides a door-to-door solution to ensure your cargo travels efficiently from the point of origin to its final destination. Freight Systems’ FCL door-to-door services simplify logistics, reducing handling points, and ensuring the integrity of your shipment.",
+      "imageSrc": "/fclblog1.png"
+    },
+    {
+      "title": "Customizable FCL Solutions",
+      "paragraph": "At Freight Systems, we understand that every cargo is unique. That’s why we offer customizable FCL solutions to cater to your specific requirements. Whether you need standard containers, temperature-controlled units, or specialized containers for oversized cargo, we have you covered.",
+      "imageSrc": "/fclblog2.png"
+    }
+  ],
+  "future": {
+    "title": "Embracing the Future with Freight Systems",
+    "intro": "The logistics industry is constantly evolving, with FCL shipping remaining a dynamic and indispensable aspect of door-to-door logistics solutions, offering accessibility, cost-efficiency, and sustainability.",
+    "cards": [
+      {
+        "title": "Local teams within a global network",
+        "paragraph": "We leverage local expertise worldwide to ensure the smooth handling of your shipments.",
+        "imageSrc": "/ai.png"
+      },
+      {
+        "title": "Fixed schedules and defined lead times",
+        "paragraph": "These help you forecast and plan effectively, reducing uncertainty in your supply chain.",
+        "imageSrc": "/ai1.png"
+      },
+      {
+        "title": "End-to-end transparency via Frescon",
+        "paragraph": "Monitor and track your shipments in real time from our digital platform, Frescon, enhancing visibility and control.",
+        "imageSrc": "/air-freight.png"
+      },
+      {
+        "title": "Dedicated facilities at all major gateways",
+        "paragraph": "This infrastructure investment ensures increased reliability in the movement of your goods.",
+        "imageSrc": "/acquisition.png"
+      }
+    ]
+  },
+  "conclusion": {
+    "title": "Conclusion",
+    "paragraph": "In conclusion, FCL shipping, with its inherent benefits, empowers businesses of all sizes to participate in international trade. From grasping the essence of FCL shipments to recognizing their environmental advantages and contributions to global expansion, selecting Freight Systems means choosing a reliable partner for navigating the intricacies of international commerce. In a world characterized by ongoing globalization, Freight Systems stands as a beacon of efficiency and accessibility in international trade."
+  },
+  "faqs": [
+    {
+      "question": "1. What is FCL Shipping?",
+      "answer": "FCL stands for Full Container Load, referring to the transportation of goods that fill an entire container. This method is ideal for large shipments as it provides exclusive use of the container."
+    },
+    {
+      "question": "2. What are the benefits of FCL Shipping?",
+      "answer": "FCL provides exclusive use of a container, reducing the risk of damage, ensuring faster transit, and offering cost-efficiency for large shipments."
+    },
+    {
+      "question": "3. What is ocean freight?",
+      "answer": "Ocean freight is the transportation of goods via cargo ships across international waters."
+    },
+    {
+      "question": "4. How does ocean freight work?",
+      "answer": "Cargo is loaded onto vessels at the origin port, transported across the ocean, and unloaded at the destination port for customs clearance and delivery."
+    },
+    {
+      "question": "5. Are there any restrictions on what can be shipped via ocean freight?",
+      "answer": "Yes, hazardous materials and certain restricted items require special permits and compliance with international shipping regulations."
+    },
+    {
+      "question": "6. What is FCL shipping, and how does it work for imports and export of goods for the UAE?",
+      "answer": "FCL shipping for the UAE involves reserving a full container for your goods, managing customs clearance, and ensuring smooth import/export through UAE ports."
+    },
+    {
+      "question": "7. Which countries can Freight Systems help with FCL imports/exports to the UAE?",
+      "answer": "We operate globally, including major trade lanes from India, China, Europe, the USA, and other key markets to the UAE."
+    },
+    {
+      "question": "8. What are the steps involved in FCL export from the UAE to other countries?",
+      "answer": "Steps include booking, cargo pickup, stuffing, export customs clearance, port handling, ocean transit, destination clearance, and final delivery."
+    },
+    {
+      "question": "9. Does Freight Systems provide customs services in UAE for FCL shipments?",
+      "answer": "Yes, we provide comprehensive customs clearance services, including documentation and duty coordination."
+    },
+    {
+      "question": "10. Do you provide door-to-door FCL services from the USA, UK, or Europe to the UAE?",
+      "answer": "Yes, we offer complete door-to-door FCL solutions from these regions to the UAE."
+    },
+    {
+      "question": "11. How can I track my FCL shipment from India, Germany, or the USA to the UAE?",
+      "answer": "You can track your shipment in real-time using our digital platform, Frescon."
+    }
+  ]
+}

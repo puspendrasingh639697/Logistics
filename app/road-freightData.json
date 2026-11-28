@@ -1,0 +1,306 @@
+{
+  "understanding": {
+    "title": "Understanding Road Freight",
+    "paragraph": "Road freight services, commonly referred to as road transport, are a vital component of the global logistics and transportation industry. These services involve the transportation of goods and cargo by road using various types of vehicles, including trucks, trailers, and other roadworthy carriers. At Freight Systems, we take immense pride in being your trusted partner for all your road freight forwarding needs, whether you are operating in India, the UAE, or beyond. Our extensive network and fleet of modern vehicles ensure that your cargo is handled with the utmost care and delivered efficiently across borders and terrains.",
+    "imageSrc": "/road.webp",
+    "imageAlt": "Road Freight Cargo"
+  },
+  "welcome": {
+    "title": "Welcome to Freight Systems",
+    "subtitle": "Your Road Freight Partner",
+    "paragraph": "At Freight Systems, we wholeheartedly welcome you to explore the world of road freight services with us. As a trusted and experienced logistics partner, we are dedicated to providing you with the finest road transport solutions that cater to your every need. Our journey as your road freight partner starts with a commitment to understanding your specific requirements. We firmly believe that each shipment is unique, and we approach it with the care and attention it deserves. Whether you are a small business looking to distribute products locally in India or a multinational corporation with complex road transport needs, we are here to assist you in making your logistics more efficient and cost-effective.",
+    "imageSrc": "/meet.png",
+    "imageAlt": "Freight Systems Team"
+  },
+  "advantages": [
+    {
+      "title": "Cost-Effective for Regional Transport",
+      "paragraph": "For short to medium distances, road freight is often the most economical option. It eliminates the need for expensive air freight or the longer transit times of sea freight, making it ideal for regional distribution and cross-border trade within connected landmasses.",
+      "imageSrc": "/road1.webp"
+    },
+    {
+      "title": "Door-to-Door Flexibility",
+      "paragraph": "Unlike air or ocean freight which require transloading at terminals, road freight offers true door-to-door delivery. Goods are loaded at the origin warehouse and delivered directly to the destination, reducing handling, risk of damage, and total transit time.",
+      "imageSrc": "/road2.webp"
+    },
+    {
+      "title": "Extensive Reach and Accessibility",
+      "paragraph": "Road networks connect almost every corner of the world. Road freight can reach remote areas, industrial zones, and city centers that are inaccessible by other modes of transport. This makes it an indispensable part of the global supply chain.",
+      "imageSrc": "/road3.webp"
+    },
+    {
+      "title": "Flexibility and Customization",
+      "paragraph": "Road freight services offer a high degree of flexibility, allowing tailored solutions to meet specific requirements, whether it's for full truckload (FTL), less than truckload (LTL), temperature-controlled goods, or oversized cargo. We adapt to your schedule and cargo type.",
+      "imageSrc": "/road.webp"
+    }
+  ],
+  "serviceTypes": {
+    "title": "Road Freight Services Types",
+    "intro": "Not all road freight shipments are the same. Choosing the right service type affects both cost and delivery outcome. Freight Systems offers a comprehensive range of road transport options tailored to your needs.",
+    "types": [
+      {
+        "title": "Full Truckload (FTL):",
+        "description": "For shipments that fill an entire truck. FTL is the most secure and fastest option, as your cargo is the only freight on the vehicle, moving directly from origin to destination without any intermediate stops for loading or unloading."
+      },
+      {
+        "title": "Less Than Truckload (LTL):",
+        "description": "Ideal for smaller shipments. Your cargo is consolidated with other shipments heading in the same direction. You pay only for the space you use, making LTL a cost-effective solution for small to medium-sized businesses."
+      },
+      {
+        "title": "Cross-Border Trucking:",
+        "description": "We specialize in cross-border road freight, managing the complexities of customs clearance, border documentation, and regulatory compliance between countries such as India, UAE, and neighboring regions."
+      },
+      {
+        "title": "Temperature-Controlled Transport:",
+        "description": "For perishables, pharmaceuticals, and temperature-sensitive goods, we provide refrigerated trucks that maintain a consistent temperature from pickup to delivery, ensuring product integrity and compliance."
+      },
+      {
+        "title": "Oversized and Heavy Haulage:",
+        "description": "When your cargo exceeds standard dimensions or weight limits, we arrange specialized trailers, permits, and route planning to safely transport oversized and heavy machinery, equipment, and project cargo."
+      }
+    ]
+  },
+  "process": {
+    "title": "How Road Freight Works: Step by Step",
+    "intro": "Understanding the journey your cargo takes helps you plan your supply chain with confidence. Here is what happens at every stage of a road freight shipment with Freight Systems.",
+    "steps": [
+      {
+        "title": "1. Enquiry & Road Freight Quote:",
+        "description": "Share your cargo details — dimensions, weight, origin, destination, and required delivery date — and our team provides a transparent road freight quote. We account for truck type, route options, and any special handling requirements upfront."
+      },
+      {
+        "title": "2. Booking & Vehicle Allocation:",
+        "description": "Once confirmed, we allocate the right vehicle for your cargo — FTL, LTL, or specialized trailer. We schedule the pickup at your preferred time and ensure all necessary permits for the route are arranged."
+      },
+      {
+        "title": "3. Cargo Pickup & Loading:",
+        "description": "Our team arrives at your warehouse or factory for pickup. Cargo is carefully loaded onto the truck, with proper securing and protection to prevent damage during transit. We conduct a thorough check and document the condition of goods."
+      },
+      {
+        "title": "4. In-Transit & Tracking:",
+        "description": "Your cargo is on the move. Through our tracking system, you receive real-time updates on the shipment's progress, including departure, transit milestones, and estimated arrival — giving you full visibility and peace of mind."
+      },
+      {
+        "title": "5. Border Crossing & Customs Clearance:",
+        "description": "For cross-border shipments, our team manages all customs documentation and border procedures. We coordinate with customs authorities at both ends to ensure smooth clearance and minimize delays at checkpoints."
+      },
+      {
+        "title": "6. Arrival & Unloading:",
+        "description": "Upon arrival at the destination, the cargo is unloaded and checked against the manifest. Our team ensures a safe handover, and any final documentation is completed before the goods are handed over to the consignee."
+      },
+      {
+        "title": "7. Last-Mile Delivery:",
+        "description": "The final leg of the journey. We deliver your cargo directly to your warehouse or designated address, completing the door-to-door service. You receive confirmation of delivery and can track the entire journey through our platform."
+      }
+    ]
+  },
+  "rates": {
+    "title": "Road Freight Rates: How Pricing Works",
+    "intro": "Road freight pricing depends on several factors including distance, cargo weight, truck type, and route. Understanding how pricing is calculated helps you plan your budget and choose the most cost-effective option.",
+    "ruleTitle": "The road freight pricing rule",
+    "ruleText": "Road freight rates are typically calculated per kilometer or per mile, adjusted for the type of truck (FTL vs LTL), cargo weight, and route (urban, highway, cross-border). Additional charges may apply for special handling, permits, and waiting time.",
+    "formula": "Basic Road Freight Rate = Distance (km) × Rate per km × Truck Type Factor",
+    "example": "Example: A 500km shipment using a 10-ton truck with a rate of $0.50 per km would cost approximately $250, plus any additional charges for loading/unloading and tolls.",
+    "note": "Bulky or heavy cargo may be subject to additional weight surcharges. Cross-border shipments include customs and border handling fees. Get a precise quote from our team for accurate pricing.",
+    "includedTitle": "What’s included in a road freight rate",
+    "includedText": "A complete road freight quote from Freight Systems covers: origin pickup, loading and securing, transportation to destination, unloading, and last-mile delivery. For cross-border shipments, customs clearance and border documentation are included. Additional services like warehousing, packaging, and insurance can be added.",
+    "quoteNote": "Use our online quote platform to get an itemised road freight estimate in minutes — input your dimensions, weight, and route and we calculate the most cost-effective option for you."
+  },
+  "specialCargo": {
+    "title": "Road Cargo Types & Special Handling",
+    "intro": "Certain commodities require special handling beyond standard road freight procedures. Freight Systems is equipped to manage a wide range of special cargo categories with the highest safety and compliance standards.",
+    "types": [
+      {
+        "title": "Temperature-Sensitive Goods:",
+        "description": "Perishable food items, pharmaceuticals, and biological products require temperature-controlled trucks. Our refrigerated vehicles maintain a consistent temperature throughout transit, ensuring product safety and compliance with health regulations."
+      },
+      {
+        "title": "Hazardous Materials (HAZMAT):",
+        "description": "Chemicals, flammable liquids, and other hazardous materials must be transported in compliance with ADR/IMDG regulations. Our certified drivers and vehicles handle HAZMAT cargo safely, with proper signage and containment."
+      },
+      {
+        "title": "Oversized and Heavy Cargo:",
+        "description": "For machinery, construction equipment, and oversized loads, we deploy specialized trailers and route planning. Our team arranges permits, escorts, and ensures safe passage through all terrains."
+      },
+      {
+        "title": "Valuable Cargo:",
+        "description": "High-value shipments such as electronics, luxury goods, and precious items require enhanced security. We provide secure vehicles, GPS tracking, and direct monitoring to ensure the safety of your valuable cargo."
+      },
+      {
+        "title": "Live Animals:",
+        "description": "Transporting live animals by road requires compliance with welfare regulations. We arrange suitable vehicles, ventilation, and stops for feeding and watering, ensuring the humane treatment of all livestock."
+      }
+    ]
+  },
+  "documentation": {
+    "title": "Road Freight Documentation Checklist",
+    "intro": "Having the right documents ready before your cargo is loaded avoids delays, inspections, and border issues. Here is what is required for a standard road freight shipment:",
+    "coreTitle": "Core documents for every road freight shipment:",
+    "coreDocs": [
+      {
+        "title": "Commercial Invoice:",
+        "description": "Issued by the exporter, stating the declared value, description, HS code, and quantity of all goods."
+      },
+      {
+        "title": "Packing List:",
+        "description": "Details dimensions, weight, and number of packages — must match the Commercial Invoice exactly."
+      },
+      {
+        "title": "Road Waybill (CMR or Consignment Note):",
+        "description": "The primary transport document. It serves as a receipt of goods and a contract of carriage between the shipper and the carrier."
+      },
+      {
+        "title": "Certificate of Origin:",
+        "description": "Required for certain commodities and trade lanes to qualify for preferential duty treatment."
+      },
+      {
+        "title": "Customs Declaration:",
+        "description": "Filed for customs export/import clearance at the origin and destination countries."
+      }
+    ],
+    "additionalTitle": "Additional documents depending on cargo type:",
+    "additionalDocs": [
+      "Dangerous Goods Declaration (for HAZMAT cargo)",
+      "Temperature control instructions and certificates (for pharma and perishables)",
+      "Health / Phytosanitary Certificate (for food and agricultural products)",
+      "CITES permit (for wildlife and protected species)",
+      "Import licence or permit (destination country specific)"
+    ],
+    "note": "Our team reviews your documentation at the point of booking and flags gaps before your cargo is loaded — avoiding last-minute border holds."
+  },
+  "comparison": {
+    "title": "Road Freight vs Rail Freight: Which Is Right for Your Shipment?",
+    "intro": "Choosing between road and rail depends on your priorities: flexibility, cost, speed, and cargo type. Here is a practical guide:",
+    "table": [
+      {
+        "factor": "Transit time",
+        "air": "Faster for short distances",
+        "sea": "Faster for long distances"
+      },
+      {
+        "factor": "Cost",
+        "air": "Higher per ton for long haul",
+        "sea": "Lower per ton for bulk"
+      },
+      {
+        "factor": "Best cargo weight",
+        "air": "Any volume, flexible",
+        "sea": "Very large volumes"
+      },
+      {
+        "factor": "Reliability",
+        "air": "Traffic-dependent",
+        "sea": "Fixed schedules"
+      },
+      {
+        "factor": "Cargo security",
+        "air": "High (direct delivery)",
+        "sea": "Moderate (terminal handling)"
+      },
+      {
+        "factor": "Best for",
+        "air": "Door-to-door, remote areas",
+        "sea": "Bulk, long-distance, fixed routes"
+      }
+    ]
+  },
+  "chooseSea": {
+    "title": "Choose rail freight when:",
+    "points": [
+      "Your cargo is heavy and needs to travel long distances overland",
+      "You are shipping large volumes where road freight costs would be prohibitive",
+      "The route has established rail infrastructure and terminals"
+    ],
+    "note": "For many shipments, a combination of road and rail offers the best balance of cost and flexibility. Our team can design a multimodal solution tailored to your needs."
+  },
+  "challenges": {
+    "title": "Addressing Road Freight Challenges with Freight Systems",
+    "paragraph": "While road freight is a reliable and flexible mode of transport, it comes with its own set of challenges — traffic congestion, weather, border delays, and regulatory compliance. Freight Systems has faced these head-on, ensuring your cargo experiences a smooth journey from pickup to delivery."
+  },
+  "freightSystemsAdvantages": [
+    {
+      "title": "Global Reach, Local Expertise",
+      "paragraph": "Freight Systems combines the advantages of a global network with a deep understanding of local road networks, customs, and regulations. Our expansive reach allows us to connect your business with regional and international markets, and our local expertise ensures that your shipments seamlessly navigate the complexities of each region.",
+      "imageSrc": "/blog.webp"
+    },
+    {
+      "title": "Speed and Reliability",
+      "paragraph": "Time sensitivity is often a priority in road freight. We recognize the value of swift cargo transit. Our strong partnerships with reliable carriers and our fleet of modern vehicles give us priority access to routes. This means your cargo takes the quickest paths to its destination. We provide real-time tracking and monitoring, ensuring you're always aware of your shipment's progress.",
+      "imageSrc": "/blog1.webp"
+    },
+    {
+      "title": "Tailored Solutions",
+      "paragraph": "No two shipments are the same, and we understand that. Our team works closely with you to create customized road freight solutions that meet your specific needs. Whether you're shipping perishable goods, valuable cargo, or oversized items, we design a plan that fits your requirements.",
+      "imageSrc": "/blog2.webp"
+    }
+  ],
+  "future": {
+    "title": "Embracing the Future with Freight Systems",
+    "intro": "Road freight is no longer just about moving goods from point A to point B — it has evolved into a sophisticated, technology-driven solution that powers the most critical supply chains. As trade lanes grow more complex and delivery expectations tighten, road transport has become an indispensable part of global commerce — connecting manufacturers, retailers, and buyers across regions and borders.",
+    "subtitle": "Our commitment to excellence in road freight is built on four pillars:",
+    "cards": [
+      {
+        "title": "Local teams within a global network",
+        "paragraph": "Freight Systems maintains a global presence through a network of local offices and agents. Our teams are strategically positioned to provide support and expertise in both origin and destination countries. This local-to-global approach allows us to deliver tailored solutions, leveraging our knowledge of regional nuances and regulations.",
+        "imageSrc": "/blog.webp"
+      },
+      {
+        "title": "Fixed schedules and defined lead times",
+        "paragraph": "Punctuality is essential in road freight. At Freight Systems, we offer fixed schedules and well-defined lead times for our services. This means you can rely on us to meet your time-sensitive demands consistently. By providing predictability and reliability in your road shipments, we help you plan your supply chain operations more effectively.",
+        "imageSrc": "/blog1.webp"
+      },
+      {
+        "title": "End-to-end transparency via Frescon",
+        "paragraph": "Monitor and track your shipments in real time from our digital platform, Frescon, enhancing visibility and control. Our technology provides automatic milestone updates — departure confirmation, transit hub status, and estimated arrival — without needing to chase your forwarder for updates.",
+        "imageSrc": "/blog2.webp"
+      },
+      {
+        "title": "Dedicated CFS at all major gateways",
+        "paragraph": "This infrastructure investment ensures increased reliability in the movement of your goods. Our dedicated Container Freight Stations and warehousing facilities at key locations provide safe storage and efficient handling for your road freight shipments.",
+        "imageSrc": "/blog3.webp"
+      }
+    ]
+  },
+  "conclusion": {
+    "title": "Conclusion",
+    "paragraph": "In the fast-paced world of domestic and cross-border trade, road freight is a lifeline. And Freight Systems is your dedicated partner, ensuring your cargo reaches its destination swiftly, securely, and with care. We understand the demands of a rapidly evolving world and are prepared to navigate the challenges of tomorrow's logistics landscape. With a global network and a reputation for excellence, we look forward to serving your road freight needs, today and into the future. At Freight Systems, your success is our priority."
+  },
+  "faqs": [
+    {
+      "question": "1. What is road freight?",
+      "answer": "Road freight is the transportation of goods via trucks and other road vehicles. It is a flexible and cost-effective mode for regional, domestic, and cross-border deliveries, offering door-to-door service."
+    },
+    {
+      "question": "2. How does road freight work?",
+      "answer": "It involves booking a vehicle (FTL or LTL), loading cargo at origin, transporting via road network to destination, and unloading. Cross-border shipments also include customs clearance at borders."
+    },
+    {
+      "question": "3. What is the difference between FTL and LTL?",
+      "answer": "FTL (Full Truckload) means your cargo fills the entire truck, ensuring direct and secure transport. LTL (Less Than Truckload) means your cargo shares space with other shipments, which is cost-effective for smaller loads."
+    },
+    {
+      "question": "4. How long does road freight take?",
+      "answer": "Transit time depends on distance and route. Domestic deliveries typically take 1-3 days, while cross-border shipments can take 3-7 days depending on customs and border crossings."
+    },
+    {
+      "question": "5. Is road freight suitable for all types of cargo?",
+      "answer": "Yes, road freight can handle a wide variety of cargo including general goods, perishables, hazardous materials, oversized equipment, and live animals with appropriate vehicles and permits."
+    },
+    {
+      "question": "6. Do you provide door-to-door road freight services?",
+      "answer": "Absolutely. We provide comprehensive door-to-door logistics, picking up from your warehouse and delivering directly to the final destination, reducing handling and transit time."
+    },
+    {
+      "question": "7. What documents are required for road freight?",
+      "answer": "Core documents include Commercial Invoice, Packing List, Road Waybill (CMR/Consignment Note), and Customs Declaration. Additional documents may be required for special cargo or cross-border shipments."
+    },
+    {
+      "question": "8. Can I track my road freight shipment?",
+      "answer": "Yes, you can track your shipment in real-time through our digital platform, Frescon, providing end-to-end visibility and automatic milestone updates."
+    },
+    {
+      "question": "9. What is the cost of road freight?",
+      "answer": "Cost depends on distance, cargo weight/volume, truck type (FTL/LTL), route, and any special handling requirements. Contact us for a transparent, itemized quote."
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "understanding": {
+    "title": "Understanding Air Freight",
+    "paragraph": "Air freight is a pivotal component of global logistics, rapidly transporting goods across borders and oceans with a speed no other mode of transport can match. Whether you’re shipping perishable goods, high-value products, or need to meet tight freight deadlines, air freight is the go-to solution for time-critical cargo. As an IATA-accredited freight forwarder, Freight Systems operates within the highest standards of the international air cargo industry — giving you the assurance that your shipments are handled by a certified, compliant, and globally recognised partner. Our extensive network connects your business to major trade hubs and remote destinations alike, with your cargo reaching another continent in a matter of hours and opening up endless possibilities for international trade.",
+    "imageSrc": "/airf1.webp",
+    "imageAlt": "Air Freight Cargo"
+  },
+  "welcome": {
+    "title": "Welcome to Freight Systems",
+    "subtitle": "Your Air Freight Partner",
+    "paragraph": "At Freight Systems, we take pride in being your dedicated air freight partner. We understand the complexities and nuances of air freight services, making us your trusted partner for seamless international shipping. Our unwavering commitment to excellence and a customer-centric approach has made us a leading force in the world of air cargo. Welcome aboard as we explore the benefits and intricacies of air freight.",
+    "imageSrc": "/meet.png",
+    "imageAlt": "Freight Systems Team"
+  },
+  "advantages": [
+    {
+      "title": "Speedy Delivery",
+      "paragraph": "One of the most notable advantages of air freight services is the speed of delivery. When time is of the essence, especially for perishable goods or time-sensitive shipments, air cargo is the quickest option. This swiftness can be a game-changer for businesses aiming to meet tight deadlines.",
+      "imageSrc": "/aira.webp"
+    },
+    {
+      "title": "Global Connectivity",
+      "paragraph": "Air freight services offer unparalleled global connectivity. With extensive networks and relationships with airlines, air cargo can get your goods to major trade hubs or remote locations all over the world.",
+      "imageSrc": "/aira3.webp"
+    },
+    {
+      "title": "Reduced Handling",
+      "paragraph": "Compared to other modes of transport, air cargo typically involves fewer touchpoints, reducing the risk of damage or loss during transit. Cargo often moves directly from the shipper to the consignee with minimal handling in between.",
+      "imageSrc": "/ari1.webp"
+    },
+    {
+      "title": "Flexibility and Customization",
+      "paragraph": "Air freight services offer a high degree of flexibility, allowing tailored solutions to meet specific requirements, whether it’s for temperature-sensitive goods, fragile items, or oversized cargo. Express options, charter flights, and more ensure personalized attention for your cargo.",
+      "imageSrc": "/air-freight.png"
+    }
+  ],
+  "serviceTypes": {
+    "title": "Air Freight Services Types",
+    "intro": "Not all air freight shipments are the same, and choosing the right service type affects both cost and delivery outcome. Freight Systems offers the full range of air cargo options across our global network.",
+    "types": [
+      {
+        "title": "Express Air Freight:",
+        "description": "For shipments where every hour counts — product recalls, critical spare parts, medical supplies, or missed ocean freight windows — express air freight provides the fastest possible door-to-door transit. Your cargo is prioritised at every stage: booking, handling, and customs. Express services typically offer next-flight-out options from all major origin markets."
+      },
+      {
+        "title": "Standard Air Freight (General Cargo):",
+        "description": "The most cost-effective air option for time-sensitive but non-urgent shipments. Standard air freight runs on fixed weekly schedules with defined transit times, making it ideal for businesses that need the speed of air over ocean freight without the premium cost of express handling."
+      },
+      {
+        "title": "Charter Flights:",
+        "description": "When your cargo is too large, too urgent, or too sensitive for a commercial flight, a dedicated charter gives you full control over the aircraft, routing, and schedule. Freight Systems arranges full and part charters for oversized cargo, project shipments, humanitarian relief, and high-value goods that require exclusive handling."
+      },
+      {
+        "title": "Consolidated Air Freight:",
+        "description": "Similar to LCL in ocean freight, consolidated air freight groups smaller shipments from multiple shippers onto the same aircraft. If your cargo doesn’t fill a full aircraft position, consolidation gives you access to competitive air rates while maintaining reliable transit times."
+      },
+      {
+        "title": "Temperature-Controlled Air Freight:",
+        "description": "For pharmaceuticals, perishables, biologics, and other temperature-sensitive cargo, we arrange shipments through IATA CEIV Pharma-certified lanes and GDP-compliant cold chain handling at both origin and destination airports. Temperature is monitored and logged throughout transit."
+      }
+    ]
+  },
+  "process": {
+    "title": "How Air Freight Works: Step by Step",
+    "intro": "Understanding the journey your cargo takes helps you plan your supply chain with confidence. Here is what happens at every stage of an air freight shipment with Freight Systems.",
+    "steps": [
+      {
+        "title": "1. Enquiry & Air Freight Quote:",
+        "description": "Share your cargo details — commodity, dimensions, weight, origin, destination, and required delivery date — and our team provides a transparent air freight quote. We account for chargeable weight, route options, service type (express vs standard), and any special handling requirements upfront."
+      },
+      {
+        "title": "2. Booking & Space Confirmation:",
+        "description": "Once confirmed, we book cargo space with the airline and issue a booking confirmation. For time-critical shipments, we leverage our airline partnerships to secure priority allocation — particularly important during peak seasons when capacity is tight."
+      },
+      {
+        "title": "3. Cargo Acceptance & Security Screening:",
+        "description": "Your cargo is collected from your warehouse or factory and delivered to the origin cargo terminal. All air freight undergoes mandatory IATA-compliant security screening before acceptance. Dangerous goods shipments require a Shipper’s Declaration and must meet IATA Dangerous Goods Regulations (DGR) packaging standards."
+      },
+      {
+        "title": "4. ULD Build-Up & Aircraft Loading:",
+        "description": "At the cargo terminal, your shipment is built into a Unit Load Device (ULD) — a standardised container or pallet designed to fit the aircraft hold precisely. Our team manages the build-up to ensure your cargo is positioned securely and weight is distributed correctly before the ULD is loaded onto the aircraft."
+      },
+      {
+        "title": "5. Departure & Transit:",
+        "description": "Your cargo departs on the confirmed flight. Through Frescon, our end to end data management platform, you receive automatic milestone updates — departure confirmation, transit hub status, and estimated arrival — without needing to chase your forwarder for updates."
+      },
+      {
+        "title": "6. Destination Cargo Terminal & Customs Clearance:",
+        "description": "On arrival, your cargo is offloaded and transferred to the destination cargo terminal. Our destination team files import customs documents — Entry Summary Declaration, commercial invoice, packing list, and any permits — and manages duty payment and customs release on your behalf. Swift customs handling at this stage is critical to avoiding airport storage charges, which accumulate quickly."
+      },
+      {
+        "title": "7. Last-Mile Delivery:",
+        "description": "Once customs releases your cargo, it is collected from the terminal and delivered to your warehouse or final address. Freight Systems manages the full door-to-door journey, giving you a single point of contact from origin pickup to final delivery."
+      }
+    ]
+  },
+  "rates": {
+    "title": "Air Freight Rates: How Chargeable Weight Works",
+    "intro": "Air freight pricing is different from ocean freight — you are charged based on chargeable weight, not just actual weight or volume alone. Understanding how this is calculated prevents billing surprises and helps you pack more efficiently.",
+    "ruleTitle": "The chargeable weight rule",
+    "ruleText": "Airlines charge based on whichever is greater — the actual gross weight of your shipment, or its volumetric (dimensional) weight. Both are calculated and the higher figure becomes the chargeable weight.",
+    "formula": "Volumetric weight formula: Length (cm) × Width (cm) × Height (cm) ÷ 6,000 = Volumetric weight in kg",
+    "example": "Example: A shipment measuring 80cm × 60cm × 50cm weighs 15kg actually. Volumetric weight = 80 × 60 × 50 ÷ 6,000 = 40kg Chargeable weight = 40kg (volumetric is higher than actual).",
+    "note": "This means bulky but lightweight cargo — foam products, clothing, packaged consumer goods — will be charged at the volumetric weight, not the scale weight. Dense, heavy cargo like machinery or metals will typically be charged at actual weight.",
+    "includedTitle": "What’s included in an air freight rate",
+    "includedText": "A complete air freight quote from Freight Systems covers: origin pickup, cargo terminal handling, export customs documentation, the air freight rate (per kg of chargeable weight), destination terminal handling, import customs clearance, and last-mile delivery. Fuel surcharges (FSC) and security surcharges (SSC) are applied in line with airline tariffs and are shown transparently in your quote.",
+    "quoteNote": "Use our E-Quote platform to get an itemised air freight quote in minutes — input your dimensions and weight and we calculate the chargeable weight automatically."
+  },
+  "specialCargo": {
+    "title": "Air Cargo Types & Special Handling",
+    "intro": "Certain commodities require handling beyond standard air freight procedures. Freight Systems is equipped to manage the full range of special cargo categories in compliance with IATA regulations.",
+    "types": [
+      {
+        "title": "Perishables (PER):",
+        "description": "Fresh produce, cut flowers, seafood, and chilled food products require temperature-controlled handling at every stage — from pre-cooling at origin to refrigerated storage at the destination terminal. We work with airlines operating dedicated perishable-friendly aircraft and cargo facilities to maintain cold chain integrity throughout."
+      },
+      {
+        "title": "Pharmaceuticals & Healthcare Products:",
+        "description": "Medicines, vaccines, biologics, and diagnostic equipment must comply with GDP (Good Distribution Practice) guidelines and IATA CEIV Pharma standards. We manage temperature-controlled lanes, provide data loggers, and ensure continuous chain of custody documentation for all pharmaceutical shipments."
+      },
+      {
+        "title": "Dangerous Goods (DGR):",
+        "description": "Hazardous materials — including lithium batteries, chemicals, flammable liquids, and infectious substances — can be shipped by air but require strict IATA DGR compliance. This includes proper classification, UN-certified packaging, labelling, and a Shipper’s Declaration for Dangerous Goods. Our team is DGR-trained and manages the documentation and compliance process on your behalf."
+      },
+      {
+        "title": "Valuable Cargo (VAL):",
+        "description": "High-value shipments — jewellery, electronics, currency, precious metals, and fine art — require enhanced security protocols including locked ULDs, bonded handling, and direct airline supervision. Freight Systems arranges dedicated secure handling and recommends appropriate cargo insurance for all VAL shipments."
+      },
+      {
+        "title": "Oversized & Out-of-Gauge Cargo:",
+        "description": "Cargo that exceeds standard ULD dimensions requires charter or specialised freighter aircraft with nose-loading capability. We manage the full planning process including aircraft selection, ground equipment, permits, and customs coordination for oversized air shipments."
+      },
+      {
+        "title": "Live Animals (AVI):",
+        "description": "The movement of live animals by air is governed by IATA Live Animals Regulations (LAR). We arrange IATA-compliant container specifications, airline approvals, veterinary health certificates, and CITES permits where applicable, ensuring the welfare and compliance of every live animal shipment."
+      }
+    ]
+  },
+  "documentation": {
+    "title": "Air Freight Documentation Checklist",
+    "intro": "Having the right documents ready before your cargo reaches the terminal avoids delays, holds, and airport storage charges. Here is what is required for a standard air freight shipment:",
+    "coreTitle": "Core documents for every air freight shipment:",
+    "coreDocs": [
+      {
+        "title": "Air Waybill (AWB):",
+        "description": "The primary contract between the shipper and the airline. It serves as a receipt of goods, a freight bill, and a customs declaration. Unlike a Bill of Lading in ocean freight, an AWB is non-negotiable and the consignee named on it receives the cargo directly."
+      },
+      {
+        "title": "Commercial Invoice:",
+        "description": "Issued by the exporter, stating the declared value, description, HS code, and quantity of all goods."
+      },
+      {
+        "title": "Packing List:",
+        "description": "Details dimensions, weight, and number of packages — must match the Commercial Invoice exactly."
+      },
+      {
+        "title": "Shipper’s Export Declaration:",
+        "description": "Filed for customs export clearance at the origin country."
+      },
+      {
+        "title": "Certificate of Origin:",
+        "description": "Required for certain commodities and trade lanes to qualify for preferential duty treatment."
+      }
+    ],
+    "additionalTitle": "Additional documents depending on cargo type:",
+    "additionalDocs": [
+      "Shipper’s Declaration for Dangerous Goods (for DGR cargo)",
+      "Temperature control instructions and data logger certificates (for pharma and perishables)",
+      "Health / Phytosanitary Certificate (for food and agricultural products)",
+      "CITES permit (for wildlife and protected species)",
+      "Import licence or permit (destination country specific)"
+    ],
+    "note": "Our team reviews your documentation at the point of booking and flags gaps before your cargo reaches the terminal — avoiding last-minute compliance holds."
+  },
+  "comparison": {
+    "title": "Air Freight vs Sea Freight: Which Is Right for Your Shipment?",
+    "intro": "Choosing between air and sea comes down to four factors: urgency, cargo value, volume, and cost tolerance. Here is a practical guide:",
+    "table": [
+      {
+        "factor": "Transit time",
+        "air": "1–7 days door-to-door",
+        "sea": "15–45 days door-to-door"
+      },
+      {
+        "factor": "Cost",
+        "air": "Higher per kg",
+        "sea": "Lower per kg/CBM"
+      },
+      {
+        "factor": "Best cargo weight",
+        "air": "Under 500kg ideally",
+        "sea": "Any volume"
+      },
+      {
+        "factor": "Reliability",
+        "air": "Very high (fixed flights)",
+        "sea": "Variable (port congestion)"
+      },
+      {
+        "factor": "Cargo security",
+        "air": "High (fewer touchpoints)",
+        "sea": "Moderate (multiple handling)"
+      },
+      {
+        "factor": "Best for",
+        "air": "High-value, time-critical, small volume",
+        "sea": "Bulk, standard, cost-sensitive"
+      }
+    ]
+  },
+  "chooseSea": {
+    "title": "Choose sea freight when:",
+    "points": [
+      "Your cargo is non-urgent and can absorb 3–6 weeks of transit",
+      "You are shipping large volumes where air freight costs would be prohibitive",
+      "The cargo is low value relative to its weight or volume"
+    ],
+    "note": "For borderline shipments, our team runs both air and sea quotes side by side so you can make a cost-versus-time decision based on real numbers."
+  },
+  "challenges": {
+    "title": "Addressing Air Freight Challenges with Freight Systems",
+    "paragraph": "While air freight is a marvel of efficiency, it’s not without its challenges. Freight Systems has faced these head-on, ensuring your cargo experiences a smooth journey from takeoff to touchdown."
+  },
+  "freightSystemsAdvantages": [
+    {
+      "title": "Global Reach, Local Expertise",
+      "paragraph": "Freight Systems combines the advantages of a global network with a deep understanding of local customs and regulations. Our expansive reach allows us to connect your business with international markets, and our local expertise ensures that your shipments seamlessly navigate the complexities of each region. With Freight Systems, you get the best of both worlds, expanding your global presence while avoiding the common pitfalls of international shipping.",
+      "imageSrc": "/blog.webp"
+    },
+    {
+      "title": "Speed and Reliability",
+      "paragraph": "Time sensitivity is often a priority in the world of international trade. We recognize the value of swift cargo transit. Our strong partnerships with world-renowned airlines give us priority access to flights. This means your cargo takes the quickest routes to its destination. We provide real-time tracking and monitoring, ensuring you’re always aware of your shipment’s progress. Freight Systems guarantees fast and reliable delivery, even for urgent or time-critical shipments.",
+      "imageSrc": "/blog1.webp"
+    },
+    {
+      "title": "Tailored Solutions",
+      "paragraph": "No two shipments are the same, and we understand that. Our team works closely with you to create customized air freight solutions that meet your specific needs. Whether you’re shipping perishable goods, valuable cargo, or oversized items, we design a plan that fits your requirements. We offer a range of services, from express options to charter flights, ensuring your cargo receives the tailored attention it deserves.",
+      "imageSrc": "/blog2.webp"
+    }
+  ],
+  "future": {
+    "title": "Embracing the Future with Freight Systems",
+    "intro": "Air freight is no longer just about speed — it has evolved into a sophisticated, technology-driven solution that powers the most time-critical supply chains in the world. As trade lanes grow more complex and delivery expectations tighten, air cargo has become an indispensable part of global commerce — connecting manufacturers, retailers, and buyers across continents in hours rather than weeks.",
+    "subtitle": "Our commitment to excellence in air freight is built on four pillars:",
+    "cards": [
+      {
+        "title": "Local teams within a global network",
+        "paragraph": "Freight Systems maintains a global presence through a network of local offices and agents. Our teams are strategically positioned to provide support and expertise in both origin and destination countries. This local-to-global approach allows us to deliver tailored solutions, leveraging our knowledge of regional nuances and regulations. With local experts who understand the unique challenges and opportunities in your target markets, we ensure a seamless air freight experience from start to finish.",
+        "imageSrc": "/blog.webp"
+      },
+      {
+        "title": "Fixed schedules and defined lead times",
+        "paragraph": "Punctuality is essential in air freight. At Freight Systems, we offer fixed schedules and well-defined lead times for our services. This means you can rely on us to meet your time-sensitive demands consistently. By providing predictability and reliability in your air shipments, we help you plan your supply chain operations more effectively, reduce lead time variability, and meet customer expectations with precision.",
+        "imageSrc": "/blog1.webp"
+      },
+      {
+        "title": "Fixed schedules and defined lead times",
+        "paragraph": "Punctuality is essential in air freight. At Freight Systems, we offer fixed schedules and well-defined lead times for our services. This means you can rely on us to meet your time-sensitive demands consistently. By providing predictability and reliability in your air shipments, we help you plan your supply chain operations more effectively, reduce lead time variability, and meet customer expectations with precision.",
+        "imageSrc": "/blog2.webp"
+      },
+      {
+        "title": "Fixed schedules and defined lead times",
+        "paragraph": "Punctuality is essential in air freight. At Freight Systems, we offer fixed schedules and well-defined lead times for our services. This means you can rely on us to meet your time-sensitive demands consistently. By providing predictability and reliability in your air shipments, we help you plan your supply chain operations more effectively, reduce lead time variability, and meet customer expectations with precision.",
+        "imageSrc": "/blog3.webp"
+      }
+    ]
+  },
+  "conclusion": {
+    "title": "Conclusion",
+    "paragraph": "In the fast-paced world of international trade, air freight is a lifeline. And Freight Systems is your dedicated partner, ensuring your cargo reaches its destination swiftly, securely, and with care. We understand the demands of a rapidly evolving world and are prepared to navigate the challenges of tomorrow’s logistics landscape. With a global network and a reputation for excellence, we look forward to serving your air freight needs, today and into the future. At Freight Systems, your success is our priority."
+  },
+  "faqs": [
+    {
+      "question": "1. What is air freight?",
+      "answer": "Air freight is a method of transporting goods via air carrier. It is often used for time-sensitive shipments, perishable items, and high-value products. Using air freight ensures rapid delivery and plays a crucial role in global trade and logistics."
+    },
+    {
+      "question": "2. How does air freight work?",
+      "answer": "It involves booking space on a flight, security screening, loading into ULDs, air transit, destination customs clearance, and final delivery."
+    },
+    {
+      "question": "3. What is chargeable weight in air freight?",
+      "answer": "Chargeable weight is the greater of the actual gross weight or the volumetric weight of a shipment, used for pricing."
+    },
+    {
+      "question": "4. How long does air freight take?",
+      "answer": "From Germany, UK, Italy, Belgium, or France to the UAE, standard air freight takes 3–6 days door-to-door. Express services can deliver within 2–3 days. Standard air freight from major Indian cities to Dubai or Abu Dhabi typically takes 2–4 days door-to-door."
+    },
+    {
+      "question": "5. What is an Air Waybill (AWB)?",
+      "answer": "It is the primary contract of carriage between the shipper and the airline, serving as a receipt and customs declaration."
+    },
+    {
+      "question": "6. Are there any restrictions on air freight?",
+      "answer": "Yes, hazardous materials and restricted items require special permits and compliance with IATA regulations."
+    },
+    {
+      "question": "7. What is the cost of air freight?",
+      "answer": "Cost depends on chargeable weight, route, service type (express/standard), and surcharges."
+    },
+    {
+      "question": "8. What is the difference between express and standard air freight?",
+      "answer": "Express is faster and prioritized but more expensive, while standard is cost-effective on fixed schedules."
+    },
+    {
+      "question": "9. What is the minimum shipment size for air freight?",
+      "answer": "There is no strict minimum, but air freight is most cost-effective for shipments under 500kg."
+    }
+  ]
+}
