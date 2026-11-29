@@ -23,6 +23,7 @@ export default function ContractLogisticsPage() {
             alt="Contract Logistics"
             fill
             className="object-cover object-[center_60%]"
+            sizes="100vw"
             priority
           />
           <div className="absolute inset-0 bg-black/40"></div>
@@ -45,6 +46,7 @@ export default function ContractLogisticsPage() {
                 alt={data.understanding.imageAlt}
                 fill
                 className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
               />
             </div>
             <div className="space-y-6 text-[#526477] text-base md:text-[17px] leading-[1.8] text-justify">
@@ -74,12 +76,13 @@ export default function ContractLogisticsPage() {
               alt={data.welcome.imageAlt}
               fill
               className="object-cover"
+              sizes="(max-width: 1024px) 100vw, 50vw"
             />
           </div>
         </div>
       </section>
 
-      {/* 4. ADVANTAGES SECTION (6 Cards) */}
+      {/* 4. ADVANTAGES (6 Cards) */}
       <section className="py-16 px-6 md:px-12 bg-white">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-12">{data.advantages.title}</h2>
@@ -93,6 +96,7 @@ export default function ContractLogisticsPage() {
                     alt={adv.title}
                     fill
                     className="object-cover"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   />
                 </div>
                 <div className="p-6 flex-1 flex flex-col">
@@ -107,7 +111,7 @@ export default function ContractLogisticsPage() {
         </div>
       </section>
 
-      {/* 5. FUTURE SECTION (Alternating) */}
+      {/* 5. FUTURE SECTION (4 Cards alternating) */}
       <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">{data.future.title}</h2>
@@ -126,6 +130,7 @@ export default function ContractLogisticsPage() {
                       alt={card.title}
                       fill
                       className="object-cover"
+                      sizes="(max-width: 1024px) 100vw, 50vw"
                     />
                   </div>
                   <div className="w-full lg:w-1/2 space-y-4">
@@ -141,10 +146,18 @@ export default function ContractLogisticsPage() {
         </div>
       </section>
 
-      {/* --- YAHAN SE NAYA CONTENT ADD HO RAHA HAI --- */}
-
-      {/* 6. WHAT IS 3PL */}
+      {/* 6. CHALLENGES */}
       <section className="py-16 px-6 md:px-12 bg-white">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-3xl md:text-4xl font-bold mb-6">{data.challenges.title}</h2>
+          <p className="text-[#526477] text-base md:text-[17px] leading-[1.8] text-justify">
+            {data.challenges.paragraph}
+          </p>
+        </div>
+      </section>
+
+      {/* 7. WHAT IS 3PL */}
+      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
         <div className="max-w-4xl mx-auto">
           <div className="w-16 h-1.5 bg-[#1677C8] mb-6"></div>
           <h2 className="text-3xl md:text-4xl font-bold mb-6">{data.whatIs3PL.title}</h2>
@@ -165,8 +178,8 @@ export default function ContractLogisticsPage() {
         </div>
       </section>
 
-      {/* 7. INFRASTRUCTURE */}
-      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
+      {/* 8. INFRASTRUCTURE */}
+      <section className="py-16 px-6 md:px-12 bg-white">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">{data.infrastructure.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-[1.8] mb-8">{data.infrastructure.paragraph}</p>
@@ -179,8 +192,8 @@ export default function ContractLogisticsPage() {
         </div>
       </section>
 
-      {/* 8. SERVICES */}
-      <section className="py-16 px-6 md:px-12 bg-white">
+      {/* 9. SERVICES */}
+      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-8">{data.services.title}</h2>
           <div className="space-y-6">
@@ -194,8 +207,8 @@ export default function ContractLogisticsPage() {
         </div>
       </section>
 
-      {/* 9. VALUE ADDED */}
-      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
+      {/* 10. VALUE ADDED SERVICES */}
+      <section className="py-16 px-6 md:px-12 bg-white">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">{data.valueAdded.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-8">{data.valueAdded.intro}</p>
@@ -210,8 +223,8 @@ export default function ContractLogisticsPage() {
         </div>
       </section>
 
-      {/* 10. TECHNOLOGY */}
-      <section className="py-16 px-6 md:px-12 bg-white">
+      {/* 11. TECHNOLOGY */}
+      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-8">{data.technology.title}</h2>
           <div className="space-y-6">
@@ -225,8 +238,8 @@ export default function ContractLogisticsPage() {
         </div>
       </section>
 
-      {/* 11. INDUSTRIES */}
-      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
+      {/* 12. INDUSTRIES */}
+      <section className="py-16 px-6 md:px-12 bg-white">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">{data.industries.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-8">{data.industries.intro}</p>
@@ -241,8 +254,8 @@ export default function ContractLogisticsPage() {
         </div>
       </section>
 
-      {/* 12. CERTIFICATIONS */}
-      <section className="py-16 px-6 md:px-12 bg-white">
+      {/* 13. CERTIFICATIONS */}
+      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">{data.certifications.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-6">{data.certifications.intro}</p>
@@ -255,8 +268,8 @@ export default function ContractLogisticsPage() {
         </div>
       </section>
 
-      {/* 13. SUSTAINABILITY */}
-      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
+      {/* 14. SUSTAINABILITY */}
+      <section className="py-16 px-6 md:px-12 bg-white">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">{data.sustainability.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-6">{data.sustainability.intro}</p>
@@ -268,14 +281,9 @@ export default function ContractLogisticsPage() {
         </div>
       </section>
 
-      {/* 14. CHALLENGES & CONCLUSION */}
-      <section className="py-16 px-6 md:px-12 bg-white">
+      {/* 15. CONCLUSION */}
+      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6">{data.challenges.title}</h2>
-          <p className="text-[#526477] text-base md:text-[17px] leading-[1.8] text-justify mb-8">
-            {data.challenges.paragraph}
-          </p>
-          
           <h2 className="text-3xl md:text-4xl font-bold mb-6">{data.conclusion.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-[1.8] text-justify mb-8">
             {data.conclusion.paragraph}
@@ -286,8 +294,8 @@ export default function ContractLogisticsPage() {
         </div>
       </section>
 
-      {/* 15. FAQ (On-Click) */}
-      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
+      {/* 16. FAQ (On-Click) */}
+      <section className="py-16 px-6 md:px-12 bg-white">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-8">FAQs</h2>
           

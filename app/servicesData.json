@@ -1,0 +1,203 @@
+{
+  "sidebarItems": [
+    "Ocean Freight",
+    "Air Freight",
+    "Road Freight",
+    "Multi Modal Services",
+    "Contract Logistics",
+    "Customs & Compliance",
+    "Fine Arts Logistics",
+    "Project Logistics",
+    "E-Commerce Solutions"
+  ],
+  "services": {
+    "Ocean Freight": {
+      "title": "Ocean Freight",
+      "image": "/blog2.webp",
+      "paragraphs": [
+        "Freight Systems provides a dependable and integrated ocean freight service that puts the customer first. With trained personnel on the ground at ports across the world and partnerships with best-in-class global and regional carriers, we offer a robust and flexible range of global and local Ocean Freight services for both Less-Than-Container Load (LCL) and Full-Container Load (FCL) shipments. With direct consolidation to 18 countries serving 200 ports, our LCL experts bring in a deep understanding of the markets and network to offer customized and innovative solutions with full accountability and transparency.",
+        "With dedicated Container Freight Stations (CFS) at all major Freight Systems gateways, we can adapt to your needs by offering multi-modal transport with door-to-door delivery if required. Speak to our team to get a customized, integrated solution that works for you."
+      ],
+      "ourServices": [
+        "LCL Consolidation",
+        "Exports and Imports",
+        "FCL Forwarding",
+        "Customs & Compliance",
+        "Multi Modal Transportation",
+        "Buyers Consolidation",
+        "Consolidation Cargo"
+      ],
+      "ourAdvantage": [
+        "Local teams within a global network",
+        "Fixed schedules and defined lead times to help forecast and plan",
+        "End-to-end transparency via our digital platform Frescon, which allows you to monitor and track your shipments in real time easily from a single tool",
+        "Dedicated CFS at all major gateways for increased reliability"
+      ]
+    },
+    "Air Freight": {
+      "title": "Air Freight",
+      "image": "/servies1.webp",
+      "paragraphs": [
+        "As a major global air freight forwarding company, Freight Systems offers a wide range of international air services and customized solutions to meet ever-changing customer needs and faster delivery requirements.",
+        "As an IATA-approved company, we have strategic alliances with prime carriers across all major commercial destinations. Our knowledgeable team is on the ground at both origin and destination to ensure your shipments arrive on time and safely to destinations across the world.",
+        "We are fully equipped to handle charters for special projects, oversized cargo, and dangerous goods. Each shipment is handled with care by our expert staff to ensure your goods reach you safely, no matter what."
+      ],
+      "ourServices": [
+        "Full/Part Charter Service",
+        "Door-to-Door Service",
+        "Customs & Compliance",
+        "Multi Modal Transportation",
+        "Weekly Console",
+        "Express Services"
+      ],
+      "ourAdvantage": [
+        "End-to-end transparency via our digital platform Frescon, which allows you to monitor and track your shipments in real time easily from a single tool",
+        "Dedicated services with defined lead time and sharp pricing",
+        "The dedicated and experienced team at origin and destination",
+        "Strategic alliances with prime carriers"
+      ]
+    },
+    "Road Freight": {
+      "title": "Road Freight",
+      "image": "/servires8.webp",
+      "paragraphs": [
+        "Road freight services, commonly referred to as road transport, are a vital component of the global logistics and transportation industry. These services involve the transportation of goods and cargo by road using various types of vehicles, including trucks, trailers, and other roadworthy carriers.",
+        "At Freight Systems, we take immense pride in being your trusted partner for all your road freight forwarding needs, whether you are operating in India, the UAE, or beyond."
+      ],
+      "ourServices": [
+        "Full Truckload (FTL)",
+        "Less Than Truckload (LTL)",
+        "Cross-Border Trucking",
+        "Temperature-Controlled Transport",
+        "Oversized and Heavy Haulage"
+      ],
+      "ourAdvantage": [
+        "Cost-Effective for Regional Transport",
+        "Door-to-Door Flexibility",
+        "Extensive Reach and Accessibility",
+        "Flexibility and Customization"
+      ]
+    },
+    "Multi Modal Services": {
+      "title": "Multi Modal Services",
+      "image": "/6.webp",
+      "paragraphs": [
+        "Multimodal transport is the movement of cargo from origin to destination using two or more different modes of transport — road, rail, sea, air, or inland waterway — under a single contract of carriage and one through Bill of Lading.",
+        "Freight Systems designs and manages the complete multimodal journey so your supply chain operates without interruption."
+      ],
+      "ourServices": [
+        "Sea + Road",
+        "Air + Road",
+        "Sea + Rail + Road",
+        "Sea + Air (Sea-Air Freight)",
+        "Road + Rail"
+      ],
+      "ourAdvantage": [
+        "Cost Optimization Across Every Leg",
+        "Single Point of Accountability",
+        "Speed Where It Matters",
+        "Reduced Carbon Footprint"
+      ]
+    },
+    "Contract Logistics": {
+      "title": "Contract Logistics",
+      "image": "/contact.webp",
+      "paragraphs": [
+        "Contract logistics is the outsourcing of supply chain functions — warehousing, inventory management, order fulfilment, distribution, and value-added services — to a specialist third-party logistics (3PL) provider.",
+        "With over 3 million square feet of warehouse space, Freight Systems manages everything from goods receipt to last-mile delivery."
+      ],
+      "ourServices": [
+        "Warehousing & Inventory Management",
+        "Order Fulfilment — B2B & B2C",
+        "Distribution & Last-Mile Delivery",
+        "Freight Transportation"
+      ],
+      "ourAdvantage": [
+        "Tailored Solutions",
+        "Global Reach",
+        "Seamless Communication",
+        "Cost Efficiency"
+      ]
+    },
+    "Customs & Compliance": {
+      "title": "Customs & Compliance",
+      "image": "/blog2.webp",
+      "paragraphs": [
+        "Navigating customs regulations can be complex. Freight Systems provides expert customs clearance and compliance services to ensure your goods move smoothly across borders.",
+        "We handle all documentation, duties, and regulatory requirements efficiently."
+      ],
+      "ourServices": [
+        "Import/Export Customs Clearance",
+        "Documentation Preparation",
+        "Duty Drawback",
+        "Compliance Consulting"
+      ],
+      "ourAdvantage": [
+        "Expert Knowledge of Local Regulations",
+        "Fast Clearance Times",
+        "Reduced Risk of Delays",
+        "End-to-End Support"
+      ]
+    },
+    "Fine Arts Logistics": {
+      "title": "Fine Arts Logistics",
+      "image": "/blog2.webp",
+      "paragraphs": [
+        "Transporting fine art requires specialized care and expertise. Freight Systems offers secure, climate-controlled logistics solutions for galleries, museums, and private collectors.",
+        "From crating to final installation, we ensure your valuable pieces are handled with the utmost care."
+      ],
+      "ourServices": [
+        "Museum-Quality Crating",
+        "Climate-Controlled Transport",
+        "Fine Art Insurance",
+        "Installation & Rigging"
+      ],
+      "ourAdvantage": [
+        "Specialized Handling Expertise",
+        "High-Security Transport",
+        "Global Network of Art Logistics Partners",
+        "End-to-End Project Management"
+      ]
+    },
+    "Project Logistics": {
+      "title": "Project Logistics",
+      "image": "/blog2.webp",
+      "paragraphs": [
+        "Managing complex, large-scale projects requires meticulous planning and coordination. Freight Systems provides end-to-end project logistics solutions for industries like oil & gas, construction, and energy.",
+        "We handle oversized cargo, special permits, and route surveys to ensure successful delivery."
+      ],
+      "ourServices": [
+        "Route Surveys & Permits",
+        "Heavy Lift & Oversized Cargo",
+        "Charter Services",
+        "On-Site Coordination"
+      ],
+      "ourAdvantage": [
+        "Experienced Project Management Team",
+        "Global Network of Specialized Carriers",
+        "Risk Management & Mitigation",
+        "Single Point of Contact"
+      ]
+    },
+    "E-Commerce Solutions": {
+      "title": "E-Commerce Solutions",
+      "image": "/blog2.webp",
+      "paragraphs": [
+        "In the fast-paced world of e-commerce, speed and reliability are key. Freight Systems offers integrated logistics solutions to help e-commerce businesses scale.",
+        "From warehousing to last-mile delivery, we optimize your supply chain for seamless customer experiences."
+      ],
+      "ourServices": [
+        "Fulfilment & Warehousing",
+        "Last-Mile Delivery",
+        "Returns Management",
+        "Inventory Visibility"
+      ],
+      "ourAdvantage": [
+        "Fast & Reliable Delivery",
+        "Seamless Integration with E-commerce Platforms",
+        "Scalable Solutions",
+        "Real-Time Tracking"
+      ]
+    }
+  }
+}

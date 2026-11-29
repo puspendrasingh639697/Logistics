@@ -1,0 +1,160 @@
+{
+  "hero": {
+    "title": "E-Commerce Logistics and Fulfilment",
+    "subtitle": "Expand globally, sell seamlessly, fulfil anywhere.",
+    "imageSrc": "/blog2.webp"
+  },
+  "about": {
+    "title": "About FSL Shop Easy",
+    "paragraphs": [
+      "Whether you’re an Indian brand expanding into the Middle East, a global label growing across the GCC, or a marketplace seller entering new markets, FSL Shop Easy provides a seamless gateway to international e-commerce.",
+      "Backed by the Freight Systems Group legacy and operating from Dubai’s premier e-commerce facility, we simplify global expansion with integrated logistics, fulfilment, and specialized Sea-Air solutions that balance speed and cost efficiency. By reducing sourcing lead times, optimizing inventory cycles, and lowering transportation costs, we help businesses scale confidently across borders."
+    ]
+  },
+  "keyAdvantages": {
+    "title": "Key Advantages",
+    "list": [
+      "Faster access to markets across the GCC, India, Africa, Europe, the UK, and the USA",
+      "Support for multi-market and marketplace growth",
+      "Simplified regulatory and compliance processes",
+      "Flexible and scalable fulfilment infrastructure that grows with your business",
+      "Optimized logistics costs through innovative Sea-Air solutions",
+      "End-to-end visibility and operational control from origin to delivery"
+    ]
+  },
+  "services": {
+    "title": "Our E-Commerce Services",
+    "intro": "End-to-end capabilities from origin warehouse to doorstep delivery, across every market you sell in.",
+    "list": [
+      {
+        "title": "1. End-to-end Supply Chain",
+        "description": "FSL Shop Easy acts as your dedicated cross-border logistics partner, managing international shipments, regulatory documentation, and country-specific compliance across every market where you sell.",
+        "subPoints": [
+          "Air Freight — Speed-driven global shipments for time-sensitive cargo",
+          "Sea Freight — Cost-efficient international cargo movement at scale",
+          "Road Transport — Reliable regional connectivity and last-mile delivery",
+          "Customs Clearance — Smooth, compliant import and export handling",
+          "Door-to-Door Delivery — Complete shipment ownership from origin to destination"
+        ]
+      },
+      {
+        "title": "2. Marketplace Enablement",
+        "description": "Get your brand live on the region’s top platforms. We manage end-to-end onboarding, account setup, API integration, and ongoing logistics support across:",
+        "subPoints": [
+          "Amazon | Noon | TikTok Shop | Namshi | Talabat | Trendyol | Walmart | Buy Mauzo (Africa) | Shopify | WooCommerce | Magento",
+          "Key Benefits: Faster time-to-market on major platforms",
+          "Integrated fulfilment synced with marketplace orders",
+          "Multi-platform management from a single partner",
+          "API connectivity with all leading e-commerce systems"
+        ]
+      },
+      {
+        "title": "3. Multi-Country Market Expansion",
+        "description": "Expanding into a new country requires local regulatory knowledge and an operational partner who knows the terrain. FSL Shop Easy provides full market entry support, including:",
+        "subPoints": [
+          "IOR / EOR (Importer / Exporter of Record) — We act as your legal entity on the ground",
+          "Regulatory & Market Entry Support — Navigate country-specific requirements with ease",
+          "Product Registration Assistance — Ensure your products meet local standards",
+          "Duty & Tax Advisory — Optimise landed costs across every market",
+          "Local and Cross-Border Distribution — Compliant movement from origin to shelf",
+          "Markets We Support: UAE | Saudi Arabia | Kuwait | Qatar | Bahrain | Oman | India | Kenya | Uganda | Rwanda | Congo | United Kingdom | Europe | USA | Canada | Australia | Singapore"
+        ]
+      },
+      {
+        "title": "4. Warehousing & Order Fulfilment",
+        "description": "Our network of 6+ strategically located warehouses across the Free Zone and Mainland Dubai, plus global locations, ensures your inventory is always where it needs to be.",
+        "subPoints": [
+          "Fulfillment Locations Include: UAE (Free Zone & Mainland) | Saudi Arabia | India | USA | Canada | UK | Europe | China | Singapore | Qatar | Kuwait | Bahrain | Oman | Australia",
+          "Secure Inventory Storage — Flexible, TAPA-compliant storage across multiple locations",
+          "Pick, Pack & Dispatch — Fast, accurate order processing for every SKU",
+          "B2B & B2C Order Fulfilment — Seamless handling regardless of order volume or channel",
+          "Returns & Reverse Logistics — Efficient returns management, inspection, and repackaging"
+        ]
+      },
+      {
+        "title": "5. Omnichannel Fulfilment",
+        "description": "Modern e-commerce doesn’t happen on a single channel. Our omnichannel solutions unify inventory and fulfilment across all platforms and storefronts, whether customers buy on Noon, walk into a retail store, or order via your website.",
+        "subPoints": [
+          "Unified inventory management across all channels",
+          "Online and offline order fulfilment",
+          "Retail store replenishment",
+          "Click & Collect and Ship-from-Store logistics",
+          "Multi-channel delivery coordination"
+        ]
+      },
+      {
+        "title": "6. Compliance & Documentation",
+        "description": "Cross-border e-commerce involves a maze of customs documentation and country-specific requirements. FSL Shop Easy manages it all so your shipments never get delayed.",
+        "subPoints": [
+          "Customs documentation preparation",
+          "Import and export compliance management",
+          "Product and regulatory verification",
+          "Duty and tax coordination",
+          "Licensing and compliance support"
+        ]
+      }
+    ]
+  },
+  "whyFSL": {
+    "title": "Why FSL Shop Easy",
+    "intro": "Backed by the strength and global infrastructure of Freight Systems Group, FSL Shop Easy enables brands, marketplaces, and retailers to scale e-commerce operations seamlessly across international markets.",
+    "points": [
+      "35+ years of global logistics and supply chain expertise",
+      "Strategic presence across 6 continents with an extensive partner and distribution network",
+      "350+ global destinations served through integrated freight, fulfilment, customs, and last-mile delivery",
+      "35 million+ sq. ft. of warehousing and fulfilment infrastructure supporting B2B and B2C worldwide",
+      "Specialised Sea-Air solutions combining ocean freight costs with air freight speed — reducing lead times and significantly lowering logistics costs",
+      "Dedicated fulfilment centres in Gurgaon (India), Ahmedabad (India), Dubai (UAE), Saudi Arabia, China, and the USA",
+      "End-to-end cross-border enablement including marketplace onboarding, IOR/EOR, compliance, warehousing, fulfilment, and returns",
+      "Single-window global commerce to enter, store, fulfil, and distribute across GCC, India, Africa, Europe, the UK, North America, and Asia through one trusted partner",
+      "Technology-driven operations with seamless API integrations, inventory visibility, order management, and real-time tracking across all channels"
+    ]
+  },
+  "whoWeServe": {
+    "title": "Who We Serve",
+    "intro": "Built for every business model from emerging D2C brands to established retail chains and global manufacturers.",
+    "list": [
+      "D2C Brands", "Marketplace Sellers", "Manufacturers", "Retail Chains", 
+      "Fashion & Apparel", "Beauty & Cosmetics", "Consumer Electronics", 
+      "Home & Furniture", "FMCG & Food Products", "Health & Wellness Brands"
+    ]
+  },
+  "network": {
+    "title": "Fulfilment & Distribution Network",
+    "intro": "Expand into new markets without setting up local infrastructure. IOR/EOR services, product registration, regulatory compliance, duty & tax advisory, and local distribution are all handled for you.",
+    "paragraph": "Our strategically located fulfilment centres and distribution network enable seamless inventory positioning, faster order processing, and efficient last-mile delivery across key global markets.",
+    "regions": [
+      { "region": "GCC", "desc": "United Arab Emirates (UAE), Saudi Arabia, Kuwait, Qatar, Bahrain, and Oman" },
+      { "region": "India", "desc": "Dedicated e-commerce fulfilment centres in Gurgaon and Ahmedabad" },
+      { "region": "Africa", "desc": "Kenya, Uganda, Rwanda, and the Democratic Republic of the Congo" },
+      { "region": "Europe & UK", "desc": "United Kingdom and major European markets" },
+      { "region": "North America", "desc": "United States and Canada" },
+      { "region": "Asia-Pacific", "desc": "China, Singapore, and Australia" }
+    ]
+  },
+  "technology": {
+    "title": "Technology-Driven E-Commerce Operations",
+    "intro": "Seamless integrations, real-time visibility, and intelligent automation across every sales channel and marketplace.",
+    "list": [
+      "OMS Integration – Unified order management across all sales channels and marketplaces.",
+      "WMS Integration – Real-time warehouse and inventory management for improved operational efficiency.",
+      "API Connectivity – Seamless integration with leading e-commerce platforms, marketplaces, and business systems.",
+      "Marketplace Integration – Direct connectivity with Amazon, Noon, Shopify, WooCommerce, Magento, and other major platforms.",
+      "Real-Time Inventory Visibility – Live inventory tracking across warehouses and fulfilment centres.",
+      "Order Tracking – End-to-end shipment visibility from order dispatch to final delivery.",
+      "Returns Management – Streamlined returns processing, inspection, repackaging, and restocking.",
+      "Business Intelligence Dashboards – Actionable insights through performance analytics and operational reporting."
+    ]
+  },
+  "faqs": [
+    { "question": "Q: What is e-commerce fulfilment?", "answer": "E-commerce fulfilment is the process of receiving, storing, picking, packing, and shipping orders to customers. It also includes managing returns and inventory." },
+    { "question": "Q: Does FSL Shop Easy offer cross-border logistics to India?", "answer": "Yes, we offer comprehensive cross-border logistics to India, including customs clearance, warehousing, and last-mile delivery." },
+    { "question": "Q: Which marketplaces can FSL Shop Easy onboard my brand onto?", "answer": "We can onboard your brand onto major platforms like Amazon, Noon, TikTok Shop, Namshi, Talabat, Trendyol, Walmart, Shopify, WooCommerce, Magento, and more." },
+    { "question": "Q: What is an Importer of Record (IOR), and do I need one?", "answer": "An IOR is a legal entity responsible for ensuring imported goods comply with local regulations and paying duties. If you are shipping into a new country, you likely need one. We can act as your IOR." },
+    { "question": "Q: Does FSL Shop Easy handle returns and reverse logistics?", "answer": "Yes, we manage returns processing, inspection, repackaging, and restocking to ensure a smooth reverse logistics process." },
+    { "question": "Q: Which countries does the FSL Shop Easy service?", "answer": "We serve the GCC (UAE, Saudi Arabia, etc.), India, Africa (Kenya, Uganda, etc.), Europe, UK, USA, Canada, Australia, Singapore, and China." },
+    { "question": "Q: How do I get started with FSL Shop Easy?", "answer": "Simply contact our e-commerce specialists via our contact page. We will discuss your requirements and create a customized plan." },
+    { "question": "Q: What is Order Fulfilment?", "answer": "Order fulfilment is the complete process from when a customer places an order to when they receive it. It includes picking, packing, and shipping." },
+    { "question": "Q: What is the order fulfilment process?", "answer": "The process includes: Receiving inventory, storing it, picking items for orders, packing them securely, shipping them via carriers, and handling any returns." }
+  ]
+}
