@@ -5,10 +5,32 @@ import Image from 'next/image';
 import Link from 'next/link';
 import servicesData from '@/app/servicesData.json'; // Path check kar lena
 
-export default function ServicesPage() {
-  const [activeTab, setActiveTab] = useState(servicesData.sidebarItems[0]);
-  const currentData = servicesData.services[activeTab];
+// TypeScript Types define karein
+type ServiceDetail = {
+  title: string;
+  image: string;
+  paragraphs: string[];
+  ourServices: string[];
+  ourAdvantage: string[];
+};
 
+type ServicesDataType = {
+  sidebarItems: string[];
+  services: {
+    [key: string]: ServiceDetail;
+  };
+};
+
+export default function ServicesPage() {
+  // Data ko type cast karein
+  const data = servicesData as ServicesDataType;
+  
+  // Sidebar ka state
+  const [activeTab, setActiveTab] = useState<string>(data.sidebarItems[0]);
+
+  const currentData = data.services[activeTab];
+
+  // Agar data na mile toh error se bachne ke liye check
   if (!currentData) {
     return <div className="text-center py-20 text-red-600">Service data not found.</div>;
   }
@@ -16,7 +38,7 @@ export default function ServicesPage() {
   return (
     <div className="min-h-screen bg-white font-sans text-[#102A43]">
       
-      {/* 1. TOP HERO BANNER (Jo aapne manga) */}
+      {/* 1. TOP HERO BANNER */}
       <section className="relative w-full h-[400px] md:h-[500px] flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
@@ -52,7 +74,7 @@ export default function ServicesPage() {
                 <h3 className="text-xl font-semibold mb-4 text-gray-600">Services</h3>
                 <div className="w-12 h-0.5 bg-gray-400 mb-6"></div>
                 <ul className="space-y-1">
-                  {servicesData.sidebarItems.map((item) => (
+                  {data.sidebarItems.map((item: string) => (
                     <li key={item}>
                       <button
                         onClick={() => setActiveTab(item)}
@@ -87,7 +109,7 @@ export default function ServicesPage() {
                 <h1 className="text-3xl md:text-4xl font-bold mb-6">{currentData.title}</h1>
 
                 <div className="space-y-4 text-gray-600 text-[15px] md:text-[16px] leading-relaxed mb-10">
-                  {currentData.paragraphs.map((para, index) => (
+                  {currentData.paragraphs.map((para: string, index: number) => (
                     <p key={index}>{para}</p>
                   ))}
                 </div>
@@ -97,7 +119,7 @@ export default function ServicesPage() {
                   <div>
                     <h2 className="text-2xl font-bold mb-6">Our Services</h2>
                     <ul className="space-y-3">
-                      {currentData.ourServices.map((service, index) => (
+                      {currentData.ourServices.map((service: string, index: number) => (
                         <li key={index} className="flex items-start gap-3">
                           <div className="mt-0.5 flex-shrink-0 w-5 h-5 bg-[#ea2b33] rounded-full flex items-center justify-center">
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={3} stroke="white" className="w-3 h-3">
@@ -113,7 +135,7 @@ export default function ServicesPage() {
                   <div>
                     <h2 className="text-2xl font-bold mb-6">Our Advantage</h2>
                     <ul className="space-y-3">
-                      {currentData.ourAdvantage.map((adv, index) => (
+                      {currentData.ourAdvantage.map((adv: string, index: number) => (
                         <li key={index} className="flex items-start gap-3">
                           <div className="mt-0.5 flex-shrink-0 w-5 h-5 bg-[#ea2b33] rounded-full flex items-center justify-center">
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={3} stroke="white" className="w-3 h-3">
