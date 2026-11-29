@@ -6,7 +6,7 @@ export default function RoadFreightPage() {
   return (
     <div className="min-h-screen bg-white font-sans text-[#102A43]">
       
-      {/* 1. HERO SECTION (Banner) - Aapke code se liya gaya */}
+     
      <section className="relative w-full h-[400px] md:h-[500px] bg-[#1a1a1a] overflow-hidden">
   <div className="absolute inset-0">
     <Image
