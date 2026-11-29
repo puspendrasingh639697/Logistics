@@ -9,24 +9,24 @@
     "title": "Welcome to Freight Systems",
     "subtitle": "Your Road Freight Partner",
     "paragraph": "At Freight Systems, we wholeheartedly welcome you to explore the world of road freight services with us. As a trusted and experienced logistics partner, we are dedicated to providing you with the finest road transport solutions that cater to your every need. Our journey as your road freight partner starts with a commitment to understanding your specific requirements. We firmly believe that each shipment is unique, and we approach it with the care and attention it deserves. Whether you are a small business looking to distribute products locally in India or a multinational corporation with complex road transport needs, we are here to assist you in making your logistics more efficient and cost-effective.",
-    "imageSrc": "/meet.png",
+    "imageSrc": "/welcome.jpeg",
     "imageAlt": "Freight Systems Team"
   },
   "advantages": [
     {
       "title": "Cost-Effective for Regional Transport",
       "paragraph": "For short to medium distances, road freight is often the most economical option. It eliminates the need for expensive air freight or the longer transit times of sea freight, making it ideal for regional distribution and cross-border trade within connected landmasses.",
-      "imageSrc": "/road1.webp"
+      "imageSrc": "/aira.webp"
     },
     {
       "title": "Door-to-Door Flexibility",
       "paragraph": "Unlike air or ocean freight which require transloading at terminals, road freight offers true door-to-door delivery. Goods are loaded at the origin warehouse and delivered directly to the destination, reducing handling, risk of damage, and total transit time.",
-      "imageSrc": "/road2.webp"
+      "imageSrc": "/aira.webp"
     },
     {
       "title": "Extensive Reach and Accessibility",
       "paragraph": "Road networks connect almost every corner of the world. Road freight can reach remote areas, industrial zones, and city centers that are inaccessible by other modes of transport. This makes it an indispensable part of the global supply chain.",
-      "imageSrc": "/road3.webp"
+      "imageSrc": "/aira.webp"
     },
     {
       "title": "Flexibility and Customization",

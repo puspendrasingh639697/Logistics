@@ -9,29 +9,29 @@
     "title": "Welcome to Freight Systems",
     "subtitle": "Your Air Freight Partner",
     "paragraph": "At Freight Systems, we take pride in being your dedicated air freight partner. We understand the complexities and nuances of air freight services, making us your trusted partner for seamless international shipping. Our unwavering commitment to excellence and a customer-centric approach has made us a leading force in the world of air cargo. Welcome aboard as we explore the benefits and intricacies of air freight.",
-    "imageSrc": "/meet.png",
+    "imageSrc": "/welcome.jpeg",
     "imageAlt": "Freight Systems Team"
   },
-  "advantages": [
+ "advantages": [
     {
       "title": "Speedy Delivery",
       "paragraph": "One of the most notable advantages of air freight services is the speed of delivery. When time is of the essence, especially for perishable goods or time-sensitive shipments, air cargo is the quickest option. This swiftness can be a game-changer for businesses aiming to meet tight deadlines.",
-      "imageSrc": "/aira.webp"
+      "imageSrc": "/welcome.jpeg"
     },
     {
       "title": "Global Connectivity",
       "paragraph": "Air freight services offer unparalleled global connectivity. With extensive networks and relationships with airlines, air cargo can get your goods to major trade hubs or remote locations all over the world.",
-      "imageSrc": "/aira3.webp"
+      "imageSrc": "/welcome.jpeg"
     },
     {
       "title": "Reduced Handling",
       "paragraph": "Compared to other modes of transport, air cargo typically involves fewer touchpoints, reducing the risk of damage or loss during transit. Cargo often moves directly from the shipper to the consignee with minimal handling in between.",
-      "imageSrc": "/ari1.webp"
+      "imageSrc": "/welcome.jpeg"
     },
     {
       "title": "Flexibility and Customization",
       "paragraph": "Air freight services offer a high degree of flexibility, allowing tailored solutions to meet specific requirements, whether it’s for temperature-sensitive goods, fragile items, or oversized cargo. Express options, charter flights, and more ensure personalized attention for your cargo.",
-      "imageSrc": "/air-freight.png"
+      "imageSrc": "/welcome.jpeg"
     }
   ],
   "serviceTypes": {

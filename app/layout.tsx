@@ -1,12 +1,9 @@
 // File: app/layout.tsx
 
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
-import Footer from "./components/Footer"; // Footer import kiya
-
-const inter = Inter({ subsets: ["latin"] });
+import Footer from "./components/Footer";
 
 export const metadata: Metadata = {
   title: "Continental Freight",
@@ -20,10 +17,21 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={inter.className}>
+      {/* Google Fonts Links yahan add kiye hain */}
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link 
+          href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" 
+          rel="stylesheet" 
+        />
+      </head>
+      
+      {/* Body par font family apply ki hai */}
+      <body style={{ fontFamily: "'Poppins', sans-serif" }}>
         <Navbar />
         <main className="min-h-[80vh]">{children}</main>
-        <Footer /> {/* Footer yahan add kiya */}
+        <Footer />
       </body>
     </html>
   );

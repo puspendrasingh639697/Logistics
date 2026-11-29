@@ -39,14 +39,7 @@ export default function InternationalFreightForwarding() {
             <p className="text-gray-200 text-lg md:text-xl leading-relaxed mb-8 max-w-xl drop-shadow-md">
               Seamless freight solutions for import and export cargo. Subject to route, carrier and service availability, we ensure your cargo navigates global borders safely and efficiently.
             </p>
-            <div className="flex flex-wrap gap-4">
-              <Link href="/contact" className="inline-flex items-center gap-2 bg-[#F28C28] hover:bg-[#d87a20] text-white px-8 py-3.5 rounded-tl-[16px] rounded-br-[16px] font-bold transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5">
-                Get a Quote <ArrowRight size={18} />
-              </Link>
-              <Link href="/tracking" className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 text-white px-8 py-3.5 rounded-tl-[16px] rounded-br-[16px] font-bold transition-all backdrop-blur-sm">
-                Track Cargo
-              </Link>
-            </div>
+            
           </div>
         </div>
       </section>

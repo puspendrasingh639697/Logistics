@@ -42,7 +42,7 @@ export default function Navbar() {
           Services <ChevronDown size={14} className="group-hover:rotate-180 transition-transform duration-300" />
           
           <div className="absolute top-full left-0 mt-2 w-[320px] bg-white text-gray-800 rounded shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 grid grid-cols-1 py-2 border-t-4 border-[#F28C28]">
-            <Link href="/services/international-freight-forwarding" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">International Freight Forwarding</Link>
+            <Link href="/services/international-freight-forwarding" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">LCF Freight</Link>
             <Link href="/fcl/freight" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">FCL Freight</Link>
             <Link href="/air-freight" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">Air Freight</Link>
             <Link href="/road-freight" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">Road Freight</Link>

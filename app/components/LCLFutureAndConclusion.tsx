@@ -41,13 +41,13 @@ const LCLFutureAndConclusion = () => {
         
         {/* Top Section: Heading and Intro */}
         <div className="mb-14">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-5">
+          <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-5">
             Embracing the Future with Freight Systems
           </h2>
-          <p className="text-gray-700 text-[17px] leading-relaxed mb-4">
+          <p className="text-black text-[17px] leading-relaxed mb-4">
             The logistics industry is ever-evolving, and LCL shipping continues to adapt and thrive. As global trade expands, LCL remains a vital component of door-to-door logistics solutions, offering accessibility, cost-efficiency, and sustainability.
           </p>
-          <p className="text-gray-700 text-[17px] leading-relaxed">
+          <p className="text-black text-[17px] leading-relaxed">
             Our commitment to excellence in LCL shipping includes:
           </p>
         </div>
@@ -69,10 +69,10 @@ const LCLFutureAndConclusion = () => {
               </div>
 
               {/* Title and Description - Text Center aligned as per reference */}
-              <h3 className="text-[22px] font-bold text-gray-900 mb-3 leading-tight px-2">
+              <h3 className="text-[22px] font-bold text-[#102A43] mb-3 leading-tight px-2">
                 {feature.title}
               </h3>
-              <p className="text-gray-600 text-[15px] leading-relaxed px-4">
+              <p className="text-black text-[15px] leading-relaxed px-4">
                 {feature.description}
               </p>
             </div>
@@ -81,11 +81,11 @@ const LCLFutureAndConclusion = () => {
 
         {/* Conclusion Section */}
         <div className="mb-12">
-          <h2 className="text-3xl font-bold text-gray-800 mb-5">
+          <h2 className="text-3xl font-bold text-[#102A43] mb-5">
             Conclusion
           </h2>
           {/* Justify text to match the block-like paragraph in reference */}
-          <p className="text-gray-700 text-[16px] leading-[1.8] mb-8 text-justify">
+          <p className="text-black text-[16px] leading-[1.8] mb-8 text-justify">
             In conclusion, LCL shipping, with its inherent flexibility and cost advantages, empowers businesses of all sizes to engage in international trade. From understanding the meaning of LCL shipment to appreciating its environmental benefits and role in global expansion, choosing Freight Systems ensures you have a trusted partner in navigating the complexities of international commerce. As the world continues to shrink due to globalization, Freight Systems stands as a beacon of efficiency and accessibility in the realm of international trade.
           </p>
           

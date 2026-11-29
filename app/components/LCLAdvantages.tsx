@@ -27,7 +27,7 @@ const LCLAdvantages = () => {
   ];
 
   return (
-    <section className="py-16 bg-gray-50"> {/* Background thoda grey taaki white cards pop karein */}
+    <section className="py-16 bg-white"> {/* Background thoda grey taaki white cards pop karein */}
       <div className="container mx-auto px-4 md:px-8">
         
         {/* Section Heading */}
@@ -58,10 +58,10 @@ const LCLAdvantages = () => {
 
               {/* Text Content */}
               <div className="p-6 flex flex-col gap-3">
-                <h3 className="text-xl font-bold text-gray-900 leading-snug">
+                <h3 className="text-xl font-bold text-[#102A43] leading-snug">
                   {item.title}
                 </h3>
-                <p className="text-gray-600 text-sm leading-relaxed text-left">
+                <p className="text-black text-sm leading-relaxed text-left">
                   {item.description}
                 </p>
               </div>
