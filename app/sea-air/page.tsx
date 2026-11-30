@@ -39,7 +39,7 @@ export default function SeaAirFreightPage() {
       </section>
 
       {/* 3. CUSTOMIZED SERVICES SECTION */}
-      <section className="w-full py-12 px-6 md:px-12 bg-[#F3F6FA]">
+      <section className="w-full py-12 px-6 md:px-12 bg-white">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-bold text-gray-800 mb-6">
             {seaAirData.customServices.title}
@@ -47,7 +47,7 @@ export default function SeaAirFreightPage() {
           <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {seaAirData.customServices.list.map((item, index) => (
               <li key={index} className="flex items-center text-[#526477] text-base">
-                <span className="w-2 h-2 bg-[#1677C8] rounded-full mr-3"></span>
+                <span className="w-2 h-2 bg-[#FF6B00]  rounded-full mr-3"></span>
                 {item}
               </li>
             ))}
@@ -74,14 +74,14 @@ export default function SeaAirFreightPage() {
 
       {/* 5. PROCESS SECTION (Image) */}
            {/* 5. PROCESS SECTION (Full Width Image) */}
-      <section className="w-full py-12 md:py-16 px-4 md:px-8 bg-[#F3F6FA]">
+      <section className="w-full py-12 md:py-16 px-4 md:px-8 bg-white">
         <div className="w-full max-w-[1400px] mx-auto"> {/* Width thodi aur badha di taaki bada dikhe */}
           <h2 className="text-2xl md:text-3xl font-bold text-gray-800 mb-8 text-center">
             {seaAirData.process.title}
           </h2>
           
           {/* Image Container: Full Width & Auto Height */}
-          <div className="relative w-full bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200 p-2 md:p-6">
+          <div className="relative w-full bg-white  overflow-hidden  p-2 md:p-6">
             <Image
               src={seaAirData.process.imageSrc}
               alt={seaAirData.process.imageAlt}

@@ -56,14 +56,14 @@ export default function ServicesPage() {
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-wide mb-4">
             Our Services
           </h1>
-          <p className="text-lg md:text-xl text-gray-200 max-w-3xl">
+          <p className="text-lg md:text-xl text-gray-500 max-w-3xl">
             Explore our comprehensive suite of freight forwarding services, meticulously designed to handle logistics complexities
           </p>
         </div>
       </section>
 
       {/* 2. MAIN CONTENT (Sidebar + JSON Data) */}
-      <div className="pt-10 pb-20 bg-gray-50">
+      <div className="pt-10 pb-20 bg-gray-0">
         <div className="max-w-7xl mx-auto px-4 md:px-8">
           
           <div className="flex flex-col lg:flex-row gap-8">
@@ -121,7 +121,7 @@ export default function ServicesPage() {
                     <ul className="space-y-3">
                       {currentData.ourServices.map((service: string, index: number) => (
                         <li key={index} className="flex items-start gap-3">
-                          <div className="mt-0.5 flex-shrink-0 w-5 h-5 bg-[#ea2b33] rounded-full flex items-center justify-center">
+                          <div className="mt-0.5 flex-shrink-0 w-5 h-5 bg-[#102A43] rounded-full flex items-center justify-center">
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={3} stroke="white" className="w-3 h-3">
                               <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                             </svg>
@@ -137,7 +137,7 @@ export default function ServicesPage() {
                     <ul className="space-y-3">
                       {currentData.ourAdvantage.map((adv: string, index: number) => (
                         <li key={index} className="flex items-start gap-3">
-                          <div className="mt-0.5 flex-shrink-0 w-5 h-5 bg-[#ea2b33] rounded-full flex items-center justify-center">
+                          <div className="mt-0.5 flex-shrink-0 w-5 h-5 bg-[#102A43] rounded-full flex items-center justify-center">
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={3} stroke="white" className="w-3 h-3">
                               <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                             </svg>
@@ -150,7 +150,7 @@ export default function ServicesPage() {
 
                 </div>
 
-                <Link href="/contact" className="inline-block bg-[#ea2b33] hover:bg-red-700 text-white font-semibold py-3 px-8 rounded transition duration-300">
+                <Link href="/contact" className="inline-block bg-[#102A43] hover:bg-red-700 text-white font-semibold py-3 px-8 rounded transition duration-300">
                   Learn More &gt;&gt;
                 </Link>
 
@@ -169,7 +169,7 @@ export default function ServicesPage() {
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
             Industry<br />Solutions
           </h2>
-          <Link href="/industries" className="bg-[#ea2b33] hover:bg-red-700 text-white font-medium py-3 px-8 w-max transition-colors">
+          <Link href="/industries" className="bg-[#102A43] hover:bg-red-700 text-white font-medium py-3 px-8 w-max transition-colors">
             Learn More
           </Link>
         </div>
@@ -179,7 +179,7 @@ export default function ServicesPage() {
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
             Technology<br />Solutions
           </h2>
-          <Link href="/technology" className="bg-[#ea2b33] hover:bg-red-700 text-white font-medium py-3 px-8 w-max transition-colors">
+          <Link href="/technology" className="bg-[#102A43] hover:bg-red-700 text-white font-medium py-3 px-8 w-max transition-colors">
             Learn More
           </Link>
         </div>

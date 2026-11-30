@@ -15,31 +15,31 @@ export default function MultimodalPage() {
   return (
     <div className="min-h-screen bg-white font-sans text-[#102A43]">
       
-      {/* 1. HERO BANNER */}
-      <section className="relative w-full h-[400px] md:h-[500px] flex items-center overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <Image
-            src={data.hero.imageSrc}
-            alt={data.hero.title}
-            fill
-            className="object-cover object-center"
-            priority
-          />
-          <div className="absolute inset-0 bg-black/50"></div>
-        </div>
-        <div className="relative z-10 container mx-auto px-6 md:px-12 max-w-7xl">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-wide">
-            {data.hero.title}
-          </h1>
-        </div>
-      </section>
+     <section className="relative w-full h-[400px] md:h-[500px] flex items-center overflow-hidden">
+  <div className="absolute inset-0 z-0">
+    <Image
+      src={data.hero.imageSrc}
+      alt={data.hero.title}
+      fill
+      className="object-cover object-top" // Top se align, bottom se cut
+      priority
+      sizes="100vw"
+    />
+    <div className="absolute inset-0 bg-black/50"></div>
+  </div>
+  <div className="relative z-10 container mx-auto px-6 md:px-12 max-w-7xl">
+    <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-wide">
+      {data.hero.title}
+    </h1>
+  </div>
+</section>
 
       {/* 2. WHAT IS MULTIMODAL */}
       <section className="py-16 px-6 md:px-12 bg-white">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-8">{data.whatIs.title}</h2>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
-            <div className="relative w-full h-[400px] md:h-[500px] rounded-lg overflow-hidden shadow-lg">
+            <div className="relative w-full h-[400px] md:h-[500px] overflow-hidden shadow-lg">
               <Image
                 src={data.whatIs.imageSrc}
                 alt={data.whatIs.imageAlt}
@@ -57,7 +57,7 @@ export default function MultimodalPage() {
       </section>
 
       {/* 3. WELCOME SECTION */}
-      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
+      <section className="py-16 px-6 md:px-12 bg-white">
         <div className="max-w-7xl mx-auto flex flex-col-reverse lg:flex-row items-center gap-12">
           <div className="w-full lg:w-1/2 space-y-6">
             <h2 className="text-3xl md:text-4xl font-bold">{data.welcome.title}</h2>
@@ -94,7 +94,7 @@ export default function MultimodalPage() {
           <div className="overflow-x-auto shadow-md rounded-lg border border-gray-200 mb-8">
             <table className="w-full text-left border-collapse">
               <thead>
-                <tr className="bg-gray-100 text-[#102A43]">
+                <tr className="bg-[#102A43] text-white">
                   <th className="p-4 border-b font-semibold w-1/4"></th>
                   <th className="p-4 border-b font-semibold w-3/8 text-center">Multimodal</th>
                   <th className="p-4 border-b font-semibold w-3/8 text-center">Intermodal</th>
@@ -116,14 +116,14 @@ export default function MultimodalPage() {
       </section>
 
       {/* 5. HOW IT WORKS */}
-      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
-        <div className="max-w-4xl mx-auto">
+      <section className="py-16 px-6 md:px-12 bg-white">
+        <div className="max-w-8xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">{data.howItWorks.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-10">{data.howItWorks.intro}</p>
 
           <div className="space-y-6">
             {data.howItWorks.steps.map((step, index) => (
-              <div key={index} className="bg-white p-6 rounded-lg shadow-sm border-l-4 border-[#1677C8]">
+              <div key={index} className="bg-white p-6 rounded-lg shadow-sm border-l-4 border-[#101A43]">
                 <h4 className="text-lg font-bold text-[#102A43] mb-2">{step.title}</h4>
                 <p className="text-[#526477] leading-relaxed">{step.description}</p>
               </div>
@@ -141,9 +141,9 @@ export default function MultimodalPage() {
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {data.combinations.list.map((item, index) => (
-              <div key={index} className="bg-[#F3F6FA] p-6 rounded-lg border border-gray-100">
-                <h4 className="text-xl font-bold text-[#102A43] mb-2">{item.title}</h4>
-                <p className="text-[#526477] text-sm leading-relaxed">{item.description}</p>
+              <div key={index} className="bg-[#102A43] p-6 rounded-md border border-gray-100">
+                <h4 className="text-xl font-bold text-white mb-2">{item.title}</h4>
+                <p className="text-white text-sm leading-relaxed">{item.description}</p>
               </div>
             ))}
           </div>
@@ -152,7 +152,7 @@ export default function MultimodalPage() {
 
       {/* 7. DOCUMENTATION */}
       <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-8xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">{data.documentation.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-8">{data.documentation.intro}</p>
 
@@ -177,12 +177,12 @@ export default function MultimodalPage() {
       </section>
 
       {/* 8. ADVANTAGES (3 per row) */}
-      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
+      <section className="py-16 px-6 md:px-12 bg-white">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">{data.advantages.title}</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {data.advantages.list.map((adv, index) => (
-              <div key={index} className="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
+              <div key={index} className="bg-white rounded-md shadow-md overflow-hidden flex flex-col">
                 <div className="relative w-full h-48">
                   <Image
                     src={adv.imageSrc}
@@ -205,7 +205,7 @@ export default function MultimodalPage() {
 
       {/* 9. KEY INDUSTRIES */}
       <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-8xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">{data.keyIndustries.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-10">{data.keyIndustries.intro}</p>
           
@@ -222,8 +222,8 @@ export default function MultimodalPage() {
       </section>
 
       {/* 10. WHY FREIGHT SYSTEMS */}
-      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
-        <div className="max-w-4xl mx-auto">
+      <section className="py-16 px-6 md:px-12 bg-white">
+        <div className="max-w-8xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-8">{data.whyFreightSystems.title}</h2>
           <div className="space-y-6 text-[#526477] text-base md:text-[17px] leading-relaxed">
             {data.whyFreightSystems.points.map((point, index) => (
@@ -237,7 +237,7 @@ export default function MultimodalPage() {
 
       {/* 11. CONCLUSION */}
       <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-8xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">{data.conclusion.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-[1.8] text-justify mb-8">
             {data.conclusion.paragraph}
@@ -249,7 +249,7 @@ export default function MultimodalPage() {
       </section>
 
       {/* 12. FAQ SECTION (On-Click) */}
-      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
+      <section className="py-16 px-6 md:px-12 bg-white">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-8">FAQs</h2>
           
@@ -257,7 +257,7 @@ export default function MultimodalPage() {
             {data.faqs.map((faq, index) => {
               const isOpen = openFaq === index;
               return (
-                <div key={index} className="border border-gray-200 bg-white rounded-lg overflow-hidden">
+                <div key={index} className="border border-gray-200 bg-white rounded-md overflow-hidden">
                   <button
                     onClick={() => toggleFaq(index)}
                     className="flex items-center justify-between w-full p-5 text-left cursor-pointer bg-white hover:bg-gray-50 transition-colors focus:outline-none"

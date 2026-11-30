@@ -47,7 +47,7 @@ export default function EcommerceLogisticsPage() {
 
       {/* 2. ABOUT SECTION */}
       <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-8xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-8">{data.about.title}</h2>
           <div className="space-y-6 text-[#526477] text-base md:text-[17px] leading-[1.8] text-justify mb-10">
             {data.about.paragraphs.map((para, index) => (
@@ -58,13 +58,13 @@ export default function EcommerceLogisticsPage() {
       </section>
 
       {/* 3. KEY ADVANTAGES */}
-      <section className="py-10 px-6 md:px-12 bg-[#F3F6FA]">
-        <div className="max-w-4xl mx-auto">
+      <section className="py-10 px-6 md:px-12 bg-white">
+        <div className="max-w-8xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-bold text-[#102A43] mb-6">{data.keyAdvantages.title}</h2>
           <ul className="space-y-3">
             {data.keyAdvantages.list.map((item, index) => (
               <li key={index} className="flex items-start gap-3">
-                <div className="mt-1.5 flex-shrink-0 w-2 h-2 bg-[#ea2b33] rounded-full"></div>
+                <div className="mt-1.5 flex-shrink-0 w-2 h-2 bg-[#102A43] rounded-full"></div>
                 <span className="text-gray-700 text-[15px] leading-relaxed">{item}</span>
               </li>
             ))}
@@ -74,19 +74,19 @@ export default function EcommerceLogisticsPage() {
 
       {/* 4. SERVICES SECTION */}
       <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-8xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">{data.services.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-10">{data.services.intro}</p>
 
           <div className="space-y-12">
             {data.services.list.map((service, index) => (
-              <div key={index} className="bg-white rounded-lg p-6 border border-gray-100 shadow-sm">
+              <div key={index} className="bg-white  p-2">
                 <h3 className="text-xl font-bold text-[#102A43] mb-3">{service.title}</h3>
                 <p className="text-[#526477] text-[15px] leading-relaxed mb-4">{service.description}</p>
                 <ul className="space-y-2">
                   {service.subPoints.map((point, idx) => (
                     <li key={idx} className="flex items-start gap-2 text-[#526477] text-sm">
-                      <span className="text-[#ea2b33] mt-1 font-bold">›</span>
+                      <span className="text-[#102A43] mt-1 font-bold">*</span>
                       {point}
                     </li>
                   ))}
@@ -98,14 +98,14 @@ export default function EcommerceLogisticsPage() {
       </section>
 
       {/* 5. WHY FSL SECTION */}
-      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
-        <div className="max-w-4xl mx-auto">
+      <section className="py-16 px-6 md:px-12 bg-white">
+        <div className="max-w-8xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-bold text-[#102A43] mb-4">{data.whyFSL.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-8">{data.whyFSL.intro}</p>
           <ul className="space-y-4">
             {data.whyFSL.points.map((point, index) => (
               <li key={index} className="flex items-start gap-3">
-                <div className="mt-1.5 flex-shrink-0 w-2 h-2 bg-[#ea2b33] rounded-full"></div>
+                <div className="mt-1.5 flex-shrink-0 w-2 h-2 bg-[#102A43] rounded-full"></div>
                 <span className="text-gray-700 text-[15px] leading-relaxed">{point}</span>
               </li>
             ))}
@@ -115,12 +115,12 @@ export default function EcommerceLogisticsPage() {
 
       {/* 6. WHO WE SERVE */}
       <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-8xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-bold text-[#102A43] mb-4">{data.whoWeServe.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-8">{data.whoWeServe.intro}</p>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             {data.whoWeServe.list.map((item, index) => (
-              <div key={index} className="bg-[#F3F6FA] p-4 rounded text-center text-[#102A43] font-medium text-sm">
+              <div key={index} className="bg-[#102A43] p-4 rounded text-center text-white font-medium text-sm">
                 {item}
               </div>
             ))}
@@ -129,17 +129,17 @@ export default function EcommerceLogisticsPage() {
       </section>
 
       {/* 7. NETWORK SECTION */}
-      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
-        <div className="max-w-4xl mx-auto">
+      <section className="py-16 px-6 md:px-12 bg-white">
+        <div className="max-w-8xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-bold text-[#102A43] mb-4">{data.network.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-6">{data.network.intro}</p>
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-8">{data.network.paragraph}</p>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {data.network.regions.map((region, index) => (
-              <div key={index} className="bg-white p-5 rounded-lg shadow-sm border border-gray-100">
-                <h3 className="text-lg font-bold text-[#102A43] mb-2">{region.region}</h3>
-                <p className="text-[#526477] text-sm leading-relaxed">{region.desc}</p>
+              <div key={index} className=" bg-[#102A43] p-5 rounded-md shadow-sm border border-gray-100">
+                <h3 className="text-lg font-bold text-white mb-2">{region.region}</h3>
+                <p className="text-white text-sm leading-relaxed">{region.desc}</p>
               </div>
             ))}
           </div>
@@ -148,13 +148,13 @@ export default function EcommerceLogisticsPage() {
 
       {/* 8. TECHNOLOGY SECTION */}
       <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-8xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-bold text-[#102A43] mb-4">{data.technology.title}</h2>
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-8">{data.technology.intro}</p>
           <ul className="space-y-3">
             {data.technology.list.map((tech, index) => (
               <li key={index} className="flex items-start gap-3">
-                <div className="mt-1.5 flex-shrink-0 w-2 h-2 bg-[#ea2b33] rounded-full"></div>
+                <div className="mt-1.5 flex-shrink-0 w-2 h-2 bg-[#102A43] rounded-full"></div>
                 <span className="text-gray-700 text-[15px] leading-relaxed">{tech}</span>
               </li>
             ))}
@@ -163,7 +163,7 @@ export default function EcommerceLogisticsPage() {
       </section>
 
       {/* 9. FAQ SECTION (On-Click) */}
-      <section className="py-16 px-6 md:px-12 bg-[#F3F6FA]">
+      <section className="py-16 px-6 md:px-12 bg-white">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-8">FAQs</h2>
           
@@ -204,10 +204,10 @@ export default function EcommerceLogisticsPage() {
       </section>
 
       {/* 10. CTA / CONTACT SECTION */}
-      <section className="py-16 px-6 md:px-12 bg-white">
+      <section className="py-16 px-6 md:px-12 bg-[#102A43]">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready to Expand Your E-Commerce Business Globally?</h2>
-          <p className="text-[#526477] text-lg mb-8">
+          <h2 className="text-3xl md:text-4xl font-bold  text-white mb-6">Ready to Expand Your E-Commerce Business Globally?</h2>
+          <p className="text-white text-lg mb-8">
             Speak with our e-commerce specialists to build a customized solution.
           </p>
           <Link href="/contact" className="inline-block bg-[#ea2b33] hover:bg-red-700 text-white font-bold py-3 px-8 rounded transition duration-300">
