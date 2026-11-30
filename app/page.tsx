@@ -113,7 +113,7 @@ export default function Home() {
             preload="auto"
             className="w-full h-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-black/40"></div>
+          
         </div>
 
         {/* Content Above Video */}
