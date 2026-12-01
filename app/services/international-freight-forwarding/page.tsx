@@ -13,36 +13,36 @@ export default function InternationalFreightForwarding() {
   return (
     <div className="w-full min-h-screen bg-white">
       
-      {/* 1. TOP HERO BANNER (Top Image Add Kar Di Hai) */}
-      <section className="relative w-full h-[50vh] md:h-[65vh] flex items-center justify-start overflow-hidden bg-[#102A43]">
-        
-        {/* Background Image */}
-        <div className="absolute inset-0 w-full h-full">
-          <Image
-            src="/clickbnaer.png" // <-- Tumhari top banner image
-            alt="International Freight Forwarding Banner"
-            fill
-            className="object-cover object-center"
-            priority
-          />
-        </div>
+     <section className="relative w-full h-[50vh] md:h-[65vh] flex items-center justify-start overflow-hidden bg-[#102A43]">
+  
+  {/* Background Image */}
+  <div className="absolute inset-0 w-full h-full">
+    <Image
+      src="/fclimages.png" // Aapki banner image
+      alt="International Freight Forwarding Banner"
+      fill
+      className="object-cover object-center"
+      priority
+    />
+    {/* Dark Overlay (Yeh add kiya hai) */}
+    <div className="absolute inset-0 bg-black/60"></div>
+  </div>
 
-        {/* Dark Overlay - Taaki text image ke upar clear dikhe */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#102A43]/95 via-[#102A43]/80 to-transparent"></div>
-
-        {/* Banner Content */}
-        <div className="max-w-7xl mx-auto w-full px-6 md:px-20 relative z-10 pt-16">
-          <div className="w-full lg:w-3/5 text-white">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-6 drop-shadow-lg">
-              International <br /> Freight Forwarding
-            </h1>
-            <p className="text-gray-200 text-lg md:text-xl leading-relaxed mb-8 max-w-xl drop-shadow-md">
-              Seamless freight solutions for import and export cargo. Subject to route, carrier and service availability, we ensure your cargo navigates global borders safely and efficiently.
-            </p>
-            
-          </div>
-        </div>
-      </section>
+  {/* Banner Content */}
+  <div className="max-w-7xl mx-auto w-full px-6 md:px-20 relative z-10">
+    <div className="w-full lg:w-3/5 text-white">
+      {/* Heading (Khali h1 theek kiya) */}
+      <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold leading-tight mb-4 drop-shadow-lg">
+        LCL Shipping & Consolidation
+      </h1>
+      
+      {/* Subheading/Text */}
+      <p className="text-base md:text-lg lg:text-xl font-medium text-gray-200 leading-relaxed drop-shadow-md">
+        LCL SHIPPING | CARGO CONSOLIDATION | CONTAINER STUFFING | INTERNATIONAL LOGISTICS
+      </p>
+    </div>
+  </div>
+</section>
 
      
       {/* <WelcomeSection/> */}
