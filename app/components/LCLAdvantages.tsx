@@ -14,21 +14,21 @@ const LCLAdvantages = () => {
       id: 2,
       title: "Cargo measurement",
       description: "Measuring CBM and verifying gross weight.",
-      image: "/stuffing1.jpeg",
+      image: "/stuffing2.jpeg",
       alt: "Cargo measurement"
     },
     {
       id: 3,
       title: "Palletization",
       description: "Protecting and securing cargo for transportation.",
-      image: "/stuffing2.jpeg",
+      image: "/stuffing3.jpeg",
       alt: "Palletization"
     },
     {
       id: 4,
       title: "Container stuffing",
       description: "Loading and securing cargo inside the container.",
-      image: "/stuffing3.jpeg",
+      image: "/stuffing1.jpeg",
       alt: "Container stuffing"
     }
   ];

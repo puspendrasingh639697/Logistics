@@ -48,6 +48,7 @@ export default function InternationalFreightForwarding() {
       {/* <WelcomeSection/> */}
       <LCLContent/>
       <LCLAdvantages/>
+
       <LCLFutureAndConclusion/>
       <LCLFAQ/>
 
