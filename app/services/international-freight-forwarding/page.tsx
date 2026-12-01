@@ -13,7 +13,7 @@ export default function InternationalFreightForwarding() {
   return (
     <div className="w-full min-h-screen bg-white">
       
-     <section className="relative w-full h-[50vh] md:h-[65vh] flex items-center justify-start overflow-hidden bg-[#102A43]">
+     <section className="relative w-full h-[65vh] md:h-[75vh] flex items-center justify-start overflow-hidden bg-[#102A43]">
   
   {/* Background Image */}
   <div className="absolute inset-0 w-full h-full">
