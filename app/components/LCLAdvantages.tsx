@@ -228,9 +228,7 @@ const LCLAdvantages = () => {
         </div>
 
         {/* CONTACT REFERENCE */}
-        <div className="text-[#1677C8] font-semibold text-base md:text-[17px]">
-          Landed-Cost Checker+2
-        </div>
+        
 
       </div>
     </section>

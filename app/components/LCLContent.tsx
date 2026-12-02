@@ -389,7 +389,7 @@ export default function LCLContent() {
             <div className="absolute top-0 right-0 w-[95%] h-full bg-[#F28C28] z-0 translate-x-4 -translate-y-4 sm:translate-x-6 sm:-translate-y-6"></div>
             <div className="relative z-10 w-full max-w-[600px] h-[400px] sm:h-[500px] bg-white">
               <Image
-                src="/lcfbaner.jpeg"
+                src="/huge.jpg"
                 alt="Business meeting"
                 fill
                 className="object-cover object-center"
@@ -575,16 +575,15 @@ export default function LCLContent() {
         LCL vs FCL – What Is the Break-Even Point?
       </h2>
 
-      {/* BANNER IMAGE */}
-      <div className="relative w-full h-[220px] sm:h-[320px] md:h-[400px] rounded-md overflow-hidden shadow-sm mb-8">
-        <Image
-          src="/homebaner1.png"
-          alt="LCL vs FCL break-even point"
-          fill
-          className="object-cover object-center"
-          sizes="100vw"
-        />
-      </div>
+   <div className="relative w-full h-[260px] sm:h-[380px] md:h-[480px] rounded-md overflow-hidden shadow-sm mb-8 bg-white">
+  <Image
+    src="/mota.png"
+    alt="LCL vs FCL break-even point"
+    fill
+    className="object-contain object-center"
+    sizes="100vw"
+  />
+</div>
 
       {/* INTRO PARAGRAPH */}
       <div className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-10">
@@ -640,9 +639,9 @@ export default function LCLContent() {
       </div>
 
       {/* IMPORTANT NOTE BOX */}
-      <div className="bg-[#FFF7ED] border-l-4 border-[#F28C28] rounded-md p-5 md:p-6">
-        <p className="text-[#102A43] text-base md:text-[17px] leading-relaxed">
-          <strong className="text-[#F28C28]">Important:</strong> The 12–15 CBM figure is an indicative industry rule of thumb, not a fixed international standard. Depending on the shipping route, cargo weight, origin and destination charges, the actual break-even point can be lower or higher.
+      <div className="bg-[#102A43]   p-5 md:p-6">
+        <p className="text-white text-base md:text-[17px] leading-relaxed">
+          <strong className="text-white">Important:</strong> The 12–15 CBM figure is an indicative industry rule of thumb, not a fixed international standard. Depending on the shipping route, cargo weight, origin and destination charges, the actual break-even point can be lower or higher.
         </p>
       </div>
     </div>

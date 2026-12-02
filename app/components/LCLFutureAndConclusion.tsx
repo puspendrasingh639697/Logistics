@@ -6,7 +6,7 @@ import Image from 'next/image';
 const LCLFutureAndConclusion = () => {
   return (
     <section className="py-16 bg-white">
-      <div className="container mx-auto px-4 md:px-8 max-w-[1200px]">
+      <div className="container mx-auto px-4 md:px-8 max-w-[1400px]">
 
         {/* =========================================
             OUR LCL EXPORT & IMPORT SERVICES
@@ -17,23 +17,26 @@ const LCLFutureAndConclusion = () => {
             Our LCL Export & Import Services
           </h2>
 
-          {/* 3 CARDS */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-            {[1, 2, 3].map((i) => (
-              <div
-                key={i}
-                className="relative w-full h-[220px] md:h-[260px] rounded-md overflow-hidden shadow-sm border border-gray-200"
-              >
-                <Image
-                  src="/cont3.webp"
-                  alt={`LCL service ${i}`}
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 768px) 100vw, 33vw"
-                />
-              </div>
-            ))}
-          </div>
+  {[
+    { src: "/lcls.jpg", alt: "LCL service 1" },
+    { src: "/lcls1.jpg", alt: "LCL service 2" },
+    { src: "/lcls2.jpg", alt: "LCL service 3" },
+  ].map((item, idx) => (
+    <div
+      key={item.src}
+      className="relative w-full h-[220px] md:h-[260px] rounded-md overflow-hidden shadow-sm border border-gray-200"
+    >
+      <Image
+        src={item.src}
+        alt={item.alt}
+        fill
+        className="object-cover"
+        sizes="(max-width: 768px) 100vw, 33vw"
+      />
+    </div>
+  ))}
+</div>
 
           <h3 className="text-xl md:text-2xl font-bold text-[#102A43] mb-4">
             At Continental Freight India Pvt. Ltd., we provide complete LCL logistics solutions:
@@ -133,7 +136,7 @@ const LCLFutureAndConclusion = () => {
             {/* LEFT: IMAGE */}
             <div className="relative w-full h-[300px] md:h-[420px] rounded-md overflow-hidden shadow-md">
               <Image
-                src="/air_services.webp"
+                src="/lclba.png"
                 alt="Why choose Continental Freight India"
                 fill
                 className="object-cover"
@@ -162,46 +165,56 @@ const LCLFutureAndConclusion = () => {
           </div>
         </div>
 
-        {/* =========================================
-            REQUEST AN LCL FREIGHT QUOTATION
-        ========================================= */}
-        <div className="mb-16">
-          <div className="w-16 h-1.5 bg-[#1677C8] mb-6"></div>
-          <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-6">
-            Request an LCL Freight Quotation
-          </h2>
+      <div className="mb-16">
+  {/* TOP BANNER */}
+  <div className="relative w-full h-[220px] sm:h-[320px] md:h-[400px] rounded-md overflow-hidden shadow-sm mb-8">
+    <Image
+      src="/iplbaner.jpg"
+      alt="Request an LCL Freight Quotation"
+      fill
+      className="object-cover object-center"
+      sizes="100vw"
+    />
+  </div>
 
-          <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-4">
-            Looking for the best LCL sea freight rates for your export or import shipments?
-          </p>
-          <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-6">
-            Connect with Continental Freight India Pvt. Ltd. for competitive freight costs, reliable
-            transit schedules and worldwide LCL shipping solutions.
-          </p>
+  <div className="w-16 h-1.5 bg-[#1677C8] mb-6"></div>
+  <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-6">
+    Request an LCL Freight Quotation
+  </h2>
 
-          <h3 className="text-lg md:text-xl font-bold text-[#102A43] mb-3">
-            Share your shipment details with us:
-          </h3>
-          <ul className="list-disc pl-6 text-[#526477] text-base md:text-[17px] leading-relaxed space-y-2 mb-8">
-            <li>Origin city / port</li>
-            <li>Destination city / port</li>
-            <li>Number of packages</li>
-            <li>Cargo dimensions (L × W × H)</li>
-            <li>Total gross weight</li>
-            <li>Commodity description</li>
-            <li>Pickup and delivery requirements</li>
-          </ul>
+  <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-4">
+    Looking for the best LCL sea freight rates for your export or import shipments?
+  </p>
+  <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-6">
+    Connect with Continental Freight India Pvt. Ltd. for competitive freight costs, reliable
+    transit schedules and worldwide LCL shipping solutions.
+  </p>
 
-          {/* TAGLINE CARD */}
-          <div className="bg-[#102A43] rounded-md p-6 md:p-8 mb-8">
-            <p className="text-white text-lg md:text-xl font-semibold mb-2">
-              Continental Freight India Pvt. Ltd. – Your Trusted Partner for Worldwide LCL Sea Freight Services.
-            </p>
-            <p className="text-[#F28C28] text-xl md:text-2xl font-bold">
-              Share the Space. Save the Cost. Ship Worldwide.
-            </p>
-          </div>
-        </div>
+  <h3 className="text-lg md:text-xl font-bold text-[#102A43] mb-3">
+    Share your shipment details with us:
+  </h3>
+  <ul className="list-disc pl-6 text-[#526477] text-base md:text-[17px] leading-relaxed space-y-2 mb-8">
+    <li>Origin city / port</li>
+    <li>Destination city / port</li>
+    <li>Number of packages</li>
+    <li>Cargo dimensions (L × W × H)</li>
+    <li>Total gross weight</li>
+    <li>Commodity description</li>
+    <li>Pickup and delivery requirements</li>
+  </ul>
+
+  {/* TAGLINE CARD */}
+  <div className="bg-[#102A43] rounded-md p-6 md:p-8 mb-8">
+    <p className="text-white text-lg md:text-xl font-semibold mb-2">
+      Continental Freight India Pvt. Ltd. – Your Trusted Partner for Worldwide LCL Sea Freight Services.
+    </p>
+    <p className="text-[#F28C28] text-xl md:text-2xl font-bold">
+      Share the Space. Save the Cost. Ship Worldwide.
+    </p>
+  </div>
+
+  Continental Freight India Pvt. Ltd. – Your Trusted Partner for Worldwide LCL Sea Freight Services.
+</div>
 
         {/* =========================================
             SEO SECTION
