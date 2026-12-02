@@ -10,7 +10,7 @@ export default function FCLFreightPage() {
       <div
         className="relative flex items-center justify-center h-[450px] md:h-[500px] w-full"
         style={{
-          backgroundImage: "url('/fclbaner.jpg')",
+          backgroundImage: "url('/fclbaner1.jpeg')",
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}

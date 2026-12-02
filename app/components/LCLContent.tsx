@@ -1,348 +1,57 @@
-// // File: app/components/LCLContent.tsx
-
-// import Image from "next/image";
-// import Link from "next/link";
-// import { ArrowRight } from "lucide-react";
-
-// export default function LCLContent() {
-//   return (
-//     <div className="w-full bg-white">
-
-//       <section className="w-full py-8 md:py-14 px-4 md:px-10 bg-white">
-//   <div className="max-w-7xl mx-auto">
-//     <h2 className="text-xl md:text-2xl font-medium text-[#102A43] mb-8 md:mb-12">
-//       Continental Freight India Pvt Ltd 
-//     </h2>
-
-//     <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-      
-//       {/* Image Side - Badha diya hai */}
-//       <div className="relative w-full aspect-[4/3] flex justify-center">
-//         <Image
-//           src="/fclhome.jpeg"
-//           alt="LCL Container Shipment"
-//           width={600}
-//           height={450}
-//           className="object-contain w-full h-auto"
-//           priority
-//         />
-//       </div>
-
-//       {/* Text Side - Ab 2 columns mein fit hoga */}
-//       <div className="w-full">
-//         <p className="text-[#102A43] text-base md:text-[17px] leading-[1.8] text-justify">
-//           LCL (Less than Container Load) freight shipping is an economical international shipping solution for importers and exporters who do not have enough cargo to fill an entire shipping container.
-//           With LCL shipping, cargo from multiple customers is consolidated into one container. Each customer pays for the space occupied by their own cargo rather than paying for the entire container.
-//         </p>
-//       </div>
-
-//     </div>
-//   </div>
-// </section>
-      
-     
-//    <section className="w-full bg-white py-20 px-6 md:px-16 lg:px-24 overflow-hidden">
-//   <div className="max-w-8xl mx-auto flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
-    
-//     {/* LEFT CONTENT */}
-//     <div className="w-full lg:w-1/2 flex flex-col items-start">
-//       <div className="w-16 h-1.5 bg-[#1677C8] mb-8"></div>
-//       <h2 className="text-2xl md:text-3xl font-bold text-[#102A43] mb-4">
-//         What is LCL freight shipment?
-//       </h2>
-//       <h3 className="text-lg md:text-xl font-medium text-[#102A43] mb-6">
-//         LCL stands for Less than Container Load.
-//       </h3>
-      
-//       <div className="text-black text-base md:text-[17px]  mb-8 text-justify">
-//         <p className="mb-4">
-//           It is a sea freight service in which smaller shipments from different exporters or importers are combined into one shared container.
-//         </p>
-//         <p className="font-semibold text-[#102A43] mb-2">For example:</p>
-//         <ul className="list-disc pl-5 space-y-2 mb-4 ">
-//           <li>Customer A has 3 CBM of cargo.</li>
-//           <li>Customer B has 4 CBM of cargo.</li>
-//           <li>Customer C has 5 CBM of cargo.</li>
-//         </ul>
-//         <p className="mb-2">
-//           All three shipments can be consolidated into one container, subject to cargo compatibility and loading requirements.
-//         </p>
-//         <p>
-//           This process is called LCL cargo consolidation.
-//         </p>
-//       </div>
-
-//       <Link 
-//         href="/contact" 
-//         className="bg-[#F28C28] hover:bg-[#d87a20] text-white px-8 py-3.5 rounded-sm font-bold text-sm transition-colors duration-300 uppercase tracking-wide shadow-md"
-//       >
-//         Contact Us
-//       </Link>
-//     </div>
-
-//     {/* RIGHT IMAGE WITH ORANGE BOX (Badi Width) */}
-//     <div className="w-full lg:w-1/2 relative flex justify-center lg:justify-end mt-10 lg:mt-0">
-      
-//       {/* Orange Background Box - Thoda bada kiya */}
-//       <div className="absolute top-0 right-0 w-[95%] h-full bg-[#F28C28] z-0 translate-x-4 -translate-y-4 sm:translate-x-6 sm:-translate-y-6"></div>
-      
-//       {/* Image Container - Width badha di (max-w-[600px]) taaki image full dikhe */}
-//       <div className="relative z-10 w-full max-w-[600px] h-[400px] sm:h-[500px] bg-white">
-//         <Image
-//           src="/meting1.png"
-//           alt="Business meeting"
-//           fill
-//           className="object-cover object-center" // object-cover se image container bhar degi
-//           sizes="(max-width: 768px) 100vw, 50vw"
-//         />
-//       </div>
-//     </div>
-
-//   </div>
-// </section>
-
-//     <section className="w-full bg-[#FFFFFF] py-16 md:py-24 px-6 md:px-16 lg:px-24">
-//   <div className="max-w-7xl mx-auto text-[#526477] text-base md:text-[17px] leading-[1.8] text-left sm:text-justify space-y-16">
-    
-//     {/* --- NEW SECTION: LCL BLOG CARDS (Your Images) --- */}
-//     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
-      
-//       {/* Card 1: Cost-effective shipping */}
-//       <div className="bg-white rounded-md shadow-md overflow-hidden border border-gray-100">
-//         <div className="relative w-full h-48">
-//           <Image src="/fclblog.jpeg" alt="Cost-effective shipping" fill className="object-cover" />
-//         </div>
-//         <div className="p-6">
-//           <h3 className="text-lg font-bold text-[#102A43] mb-2">1. Cost-effective shipping</h3>
-//           <p className="text-sm text-[#526477]">Pay only for the space occupied by your cargo instead of booking an entire container.</p>
-//         </div>
-//       </div>
-
-//       {/* Card 2: Ideal for small shipments */}
-//       <div className="bg-white rounded-md shadow-md overflow-hidden border border-gray-100">
-//         <div className="relative w-full h-48">
-//           <Image src="/fclblog1.jpeg" alt="Ideal for small shipments" fill className="object-cover" />
-//         </div>
-//         <div className="p-6">
-//           <h3 className="text-lg font-bold text-[#102A43] mb-2">2. Ideal for small shipments</h3>
-//           <p className="text-sm text-[#526477]">Suitable for businesses shipping smaller quantities internationally.</p>
-//         </div>
-//       </div>
-
-//       {/* Card 3: Flexible shipping */}
-//       <div className="bg-white rounded-md shadow-md overflow-hidden border border-gray-100">
-//         <div className="relative w-full h-48">
-//           <Image src="/fclblog2.jpeg" alt="Flexible shipping" fill className="object-cover" />
-//         </div>
-//         <div className="p-6">
-//           <h3 className="text-lg font-bold text-[#102A43] mb-2">3. Flexible shipping</h3>
-//           <p className="text-sm text-[#526477]">Access international sea freight without requiring a 20-foot or 40-foot container booking.</p>
-//         </div>
-//       </div>
-
-//       {/* Card 4: International market access */}
-//       <div className="bg-white rounded-md shadow-md overflow-hidden border border-gray-100">
-//         <div className="relative w-full h-48">
-//           <Image src="/fclblog3.jpeg" alt="International market access" fill className="object-cover" />
-//         </div>
-//         <div className="p-6">
-//           <h3 className="text-lg font-bold text-[#102A43] mb-2">4. International market access</h3>
-//           <p className="text-sm text-[#526477]">Helps small and medium-sized businesses reach overseas suppliers and customers.</p>
-//         </div>
-//       </div>
-
-//       {/* Card 5: LCL Cargo Stuffing Process */}
-//       <div className="bg-white rounded-md shadow-md overflow-hidden border border-gray-100">
-//         <div className="relative w-full h-48">
-//           <Image src="/fclblog4.jpeg" alt="LCL cargo stuffing process" fill className="object-cover" />
-//         </div>
-//         <div className="p-6">
-//           <h3 className="text-lg font-bold text-[#102A43] mb-2">LCL Cargo Stuffing Process Chart</h3>
-//           <p className="text-sm text-[#526477]">The following chart explains the complete LCL export stuffing process handled through a freight forwarder and origin Container Freight Station (CFS).</p>
-//         </div>
-//       </div>
-
-//       {/* Card 6: Placeholder (Optional) */}
-//       <div className="bg-white rounded-md shadow-md overflow-hidden border border-gray-100">
-//         <div className="relative w-full h-48">
-//           <Image src="/fclblog5.jpeg" alt="LCL Logistics" fill className="object-cover" />
-//         </div>
-//         <div className="p-6">
-//           <h3 className="text-lg font-bold text-[#102A43] mb-2">Global Logistics</h3>
-//           <p className="text-sm text-[#526477]">Seamless supply chain solutions for your business.</p>
-//         </div>
-//       </div>
-//       <p>The following chart explains the complete LCL export stuffing process handled through a freight forwarder and origin Container Freight Station (CFS).</p>
-
-//     </div>
-
-//     {/* --- PURANA CONTENT (Jaisa tha waisa) --- */}
-//     <div>
-//       <div className="w-16 h-1.5 bg-[#1677C8] mb-6"></div>
-//       <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-6">LCL stuffing workflow</h2>
-
-//       {/* 1. Booking confirmation */}
-//       <div className="mb-4 text-black">
-//         <span className="text-[#102A43] font-semibold cursor-pointer hover:underline">Booking confirmation</span> 
-//         <p className="text-sm text-[#526477] mt-1">Shipper shares origin, destination, cargo details, dimensions, weight and shipping documents.</p>
-//       </div>
-      
-//       {/* 2. Cargo pickup / receiving */}
-//       <div className="mb-4 text-black">
-//         <span className="text-[#102A43] font-semibold cursor-pointer hover:underline">Cargo pickup / receiving</span> 
-//         <p className="text-sm text-black mt-1">Cargo is collected from the shipper or received at the designated CFS warehouse.</p>
-//       </div>
-
-//       {/* 3. Cargo inspection and measurement */}
-//       <div className="mb-4 text-black">
-//         <span className="text-[#102A43] font-semibold cursor-pointer hover:underline">Cargo inspection and measurement</span> 
-//         <p className="text-sm text-black mt-1">Check package condition, quantity, dimensions, gross weight, markings and shipping documents.</p>
-//       </div>
-
-//       {/* 4. Cargo labelling and segregation */}
-//       <div className="mb-4 text-black">
-//         <span className="text-[#102A43] font-semibold cursor-pointer hover:underline">Cargo labelling and segregation</span> 
-//         <p className="text-sm text-black mt-1">Identify each shipment and segregate cargo according to destination, handling and compatibility.</p>
-//       </div>
-
-//       {/* 5. Palletization and packing */}
-//       <div className="mb-4 text-black">
-//         <span className="text-[#102A43] font-semibold cursor-pointer hover:underline">Palletization and packing</span> 
-//         <p className="text-sm text-black mt-1">Secure cargo using pallets, stretch wrapping, strapping and protective packing where required.</p>
-//       </div>
-
-//       {/* 6. Container stuffing */}
-//       <div className="mb-4 text-black">
-//         <span className="text-[#102A43] font-semibold cursor-pointer hover:underline">Container stuffing</span> 
-//         <p className="text-sm text-black mt-1">Load different customers' shipments into a shared container, optimizing space and securing cargo.</p>
-//       </div>
-
-//       {/* 7. Container sealing and documentation */}
-//       <div className="mb-4 text-black">
-//         <span className="text-[#102A43] font-semibold cursor-pointer hover:underline">Container sealing and documentation</span> 
-//         <p className="text-sm text-black mt-1">Complete loading checks, record container and seal details, and prepare shipping documentation.</p>
-//       </div>
-
-//       {/* 8. Port movement and vessel loading */}
-//       <div className="mb-4 text-black">
-//         <span className="text-[#102A43] font-semibold cursor-pointer hover:underline">Port movement and vessel loading</span> 
-//         <p className="text-sm text-black mt-1">Move the container to the port for customs/export formalities and vessel loading.</p>
-//       </div>
-
-//       {/* 9. Destination de-stuffing */}
-//       <div className="mb-4 text-black">
-//         <span className="text-[#102A43] font-semibold cursor-pointer hover:underline">Destination de-stuffing</span> 
-//         <p className="text-sm text-black mt-1">At destination, the container is opened and individual shipments are separated at the destination CFS.</p>
-//       </div>
-
-//       {/* 10. Customs clearance and final delivery */}
-//       <div className="mb-4 text-black">
-//         <span className="text-[#102A43] font-semibold cursor-pointer hover:underline">Customs clearance and final delivery</span> 
-//         <p className="text-sm text-black mt-1">Complete import formalities, release the cargo and arrange delivery to the consignee.</p>
-//       </div>
-      
-//     </div>
-
-
-
-
-
-//   </div>
-// </section>
-
-//     </div>
-//   );
-// }
-
-
-// File: app/components/LCLContent.tsx
 "use client";
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import { useState } from "react";
-
 
 export default function LCLContent() {
   const [activeStep, setActiveStep] = useState(1);
   return (
     <div className="w-full bg-white">
-
       {/* =========================================
           SECTION 1 (Top Image & Text)
       ========================================= */}
-      {/* Padding kam ki hai taaki neeche gap na bache */}
       <section className="w-full pt-10 pb-4 px-4 md:px-10 bg-white">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-xl md:text-2xl font-bold text-[#102A43] mb-6">
-            Continental Freight India Pvt Ltd 
+            LCL Sea Freight Services – Export & Import
           </h2>
-
-          {/* items-start kiya hai taaki text image ke top se align ho */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
-            
-            {/* Image Side */}
-            <div className="relative w-full aspect-[4/3] flex justify-center">
-              <Image
-                src="/fclhome.jpeg"
-                alt="LCL Container Shipment"
-                width={600}
-                height={450}
-                className="object-contain w-full h-auto rounded-lg"
-                priority
-              />
-            </div>
-
-            {/* Text Side */}
-            <div className="w-full">
-              <p className="text-[#102A43] text-base md:text-[17px] leading-relaxed text-justify mt-2">
-                LCL (Less than Container Load) freight shipping is an economical international shipping solution for importers and exporters who do not have enough cargo to fill an entire shipping container.
-                With LCL shipping, cargo from multiple customers is consolidated into one container. Each customer pays for the space occupied by their own cargo rather than paying for the entire container.
-              </p>
-            </div>
-
-          </div>
         </div>
       </section>
-      
+
       {/* =========================================
           SECTION 2 (What is LCL Freight)
       ========================================= */}
-      {/* Yahan bhi top padding bilkul kam kar di hai (pt-4) */}
       <section className="w-full bg-white pt-4 pb-12 px-4 md:px-10 overflow-hidden">
         <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-start gap-8 lg:gap-12">
-          
           {/* LEFT CONTENT */}
           <div className="w-full lg:w-1/2 flex flex-col items-start">
             <div className="w-16 h-1.5 bg-[#1677C8] mb-4 mt-2"></div>
             <h2 className="text-2xl md:text-3xl font-bold text-[#102A43] mb-3">
-              What is LCL freight shipment?
+              Less Than Container Load (LCL) – Smart, Economical & Reliable Shipping
             </h2>
             <h3 className="text-lg md:text-xl font-medium text-[#102A43] mb-4">
-              LCL stands for Less than Container Load.
+              At Continental Freight India Pvt. Ltd
             </h3>
-            
+
             <div className="text-black text-base md:text-[17px] leading-relaxed mb-6 text-justify">
               <p className="mb-2">
-                It is a sea freight service in which smaller shipments from different exporters or importers are combined into one shared container.
+                we offer comprehensive Less than Container Load (LCL) sea freight services for both export and import shipments worldwide.
+                Our LCL services provide a cost-effective and flexible shipping solution for businesses that do not require a full shipping container. We consolidate your cargo with shipments from other customers, allowing you to pay only for the space your cargo occupies.
+                We work with a worldwide network of shipping partners and consolidation agents to provide competitive freight costs, reliable transit schedules and complete logistics support from pickup to final delivery
               </p>
-              <p className="font-semibold text-[#102A43] mb-1 mt-2">For example:</p>
-              <ul className="list-disc pl-5 space-y-1 mb-2">
-                <li>Customer A has 3 CBM of cargo.</li>
-                <li>Customer B has 4 CBM of cargo.</li>
-                <li>Customer C has 5 CBM of cargo.</li>
-              </ul>
-              <p className="mb-1 mt-2">
-                All three shipments can be consolidated into one container, subject to cargo compatibility and loading requirements.
-              </p>
-              <p>
-                This process is called LCL cargo consolidation.
-              </p>
+              <strong>Our commitment</strong>
+              <p>Competitive LCL freight rates.
+                Reliable and scheduled worldwide services.
+                Export and import cargo handling.
+                Door-to-door logistics solutions.
+                Professional customs clearance support.
+                Safe cargo handling and timely delivery.
+                Complete shipment tracking and documentation.</p>
             </div>
 
-            <Link 
-              href="/contact" 
+            <Link
+              href="/contact"
               className="bg-[#F28C28] hover:bg-[#d87a20] text-white px-8 py-3.5 rounded-sm font-bold text-sm transition-colors duration-300 uppercase tracking-wide shadow-md"
             >
               Contact Us
@@ -351,12 +60,10 @@ export default function LCLContent() {
 
           {/* RIGHT IMAGE WITH ORANGE BOX */}
           <div className="w-full lg:w-1/2 relative flex justify-center lg:justify-end mt-4 lg:mt-0">
-            
             <div className="absolute top-0 right-0 w-[95%] h-full bg-[#F28C28] z-0 translate-x-4 -translate-y-4 sm:translate-x-6 sm:-translate-y-6"></div>
-            
             <div className="relative z-10 w-full max-w-[600px] h-[400px] sm:h-[500px] bg-white">
               <Image
-                src="/meting1.png"
+                src="/lcfbaner.jpeg"
                 alt="Business meeting"
                 fill
                 className="object-cover object-center"
@@ -364,7 +71,6 @@ export default function LCLContent() {
               />
             </div>
           </div>
-
         </div>
       </section>
 
@@ -373,17 +79,17 @@ export default function LCLContent() {
       ========================================= */}
       <section className="w-full bg-[#FFFFFF] py-8 md:py-12 px-4 md:px-10">
         <div className="max-w-7xl mx-auto text-[#526477] text-base md:text-[17px] leading-relaxed text-left sm:text-justify space-y-12">
-          
           {/* --- LCL BLOG CARDS --- */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 mb-12">
-            
+            <h1>Types of LCL Shipments We Handle</h1>
+
             <div className="bg-white rounded-md shadow-sm overflow-hidden border border-gray-100">
               <div className="relative w-full h-48">
                 <Image src="/fclblog.jpeg" alt="Cost-effective shipping" fill className="object-cover" />
               </div>
               <div className="p-5">
-                <h3 className="text-lg font-bold text-[#102A43] mb-2">1. Cost-effective shipping</h3>
-                <p className="text-sm text-[#526477]">Pay only for the space occupied by your cargo instead of booking an entire container.</p>
+                <h3 className="text-lg font-bold text-[#102A43] mb-2">General Cargo LCL</h3>
+                <p className="text-sm text-[#526477]">Cartons, boxes, pallets, machinery parts, consumer products, industrial goods and commercial cargo</p>
               </div>
             </div>
 
@@ -392,8 +98,8 @@ export default function LCLContent() {
                 <Image src="/fclblog1.jpeg" alt="Ideal for small shipments" fill className="object-cover" />
               </div>
               <div className="p-5">
-                <h3 className="text-lg font-bold text-[#102A43] mb-2">2. Ideal for small shipments</h3>
-                <p className="text-sm text-[#526477]">Suitable for businesses shipping smaller quantities internationally.</p>
+                <h3 className="text-lg font-bold text-[#102A43] mb-2">Industrial & Machinery Cargo</h3>
+                <p className="text-sm text-[#526477]">Engineering goods, machine parts, automotive components, tools, equipment and spare parts.</p>
               </div>
             </div>
 
@@ -402,8 +108,8 @@ export default function LCLContent() {
                 <Image src="/fclblog2.jpeg" alt="Flexible shipping" fill className="object-cover" />
               </div>
               <div className="p-5">
-                <h3 className="text-lg font-bold text-[#102A43] mb-2">3. Flexible shipping</h3>
-                <p className="text-sm text-[#526477]">Access international sea freight without requiring a 20-foot or 40-foot container booking.</p>
+                <h3 className="text-lg font-bold text-[#102A43] mb-2">Textile & Garment Shipments</h3>
+                <p className="text-sm text-[#526477]">Fabrics, garments, apparel, footwear, accessories and textile products</p>
               </div>
             </div>
 
@@ -412,8 +118,8 @@ export default function LCLContent() {
                 <Image src="/fclblog3.jpeg" alt="International market access" fill className="object-cover" />
               </div>
               <div className="p-5">
-                <h3 className="text-lg font-bold text-[#102A43] mb-2">4. International market access</h3>
-                <p className="text-sm text-[#526477]">Helps small and medium-sized businesses reach overseas suppliers and customers.</p>
+                <h3 className="text-lg font-bold text-[#102A43] mb-2">Electronics & Electrical Goods</h3>
+                <p className="text-sm text-[#526477]">Electronic equipment, electrical components, accessories and other approved commercial products</p>
               </div>
             </div>
 
@@ -422,8 +128,8 @@ export default function LCLContent() {
                 <Image src="/fclblog4.jpeg" alt="LCL cargo stuffing process" fill className="object-cover" />
               </div>
               <div className="p-5">
-                <h3 className="text-lg font-bold text-[#102A43] mb-2">LCL Cargo Stuffing Process Chart</h3>
-                <p className="text-sm text-[#526477]">The following chart explains the complete LCL export stuffing process handled through a freight forwarder and origin Container Freight Station (CFS).</p>
+                <h3 className="text-lg font-bold text-[#102A43] mb-2">Fragile & Special Cargo</h3>
+                <p className="text-sm text-[#526477]">Glassware, ceramics, furniture, wooden crates and sensitive cargo requiring special packing and handling</p>
               </div>
             </div>
 
@@ -432,140 +138,185 @@ export default function LCLContent() {
                 <Image src="/fclblog5.jpeg" alt="LCL Logistics" fill className="object-cover" />
               </div>
               <div className="p-5">
-                <h3 className="text-lg font-bold text-[#102A43] mb-2">Global Logistics</h3>
-                <p className="text-sm text-[#526477]">Seamless supply chain solutions for your business.</p>
+                <h3 className="text-lg font-bold text-[#102A43] mb-2">Temperature-Controlled Cargo</h3>
+                <p className="text-sm text-[#526477]">Eligible temperature-sensitive products requiring specialized consolidation and reefer handling, subject to route and carrier availability.</p>
               </div>
             </div>
-            
           </div>
 
+          {/* =========================================
+              NEW SECTION: Why Choose LCL Instead of FCL?
+          ========================================= */}
+          <div className="pt-4">
+            <div className="w-16 h-1.5 bg-[#1677C8] mb-6"></div>
+            <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-4">
+              Why Choose LCL Instead of FCL?
+            </h2>
+            <p className="text-base md:text-[17px] text-[#526477] mb-8 max-w-4xl">
+              LCL is generally more economical when your cargo volume is too small to justify paying for an entire container.
+            </p>
 
+            {/* COMPARISON TABLE */}
+            <div className="overflow-x-auto rounded-md border border-gray-200 shadow-sm mb-8">
+              <table className="w-full text-left border-collapse">
+                <thead>
+                  <tr className="bg-[#102A43] text-white">
+                    <th className="px-4 md:px-6 py-3 md:py-4 text-sm md:text-base font-semibold">Comparison</th>
+                    <th className="px-4 md:px-6 py-3 md:py-4 text-sm md:text-base font-semibold">LCL Shipping</th>
+                    <th className="px-4 md:px-6 py-3 md:py-4 text-sm md:text-base font-semibold">FCL Shipping</th>
+                  </tr>
+                </thead>
+                <tbody className="text-[#526477] text-sm md:text-base">
+                  <tr className="border-b border-gray-200 bg-white">
+                    <td className="px-4 md:px-6 py-3 md:py-4 font-semibold text-[#102A43]">Container space</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">Shared</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">Dedicated</td>
+                  </tr>
+                  <tr className="border-b border-gray-200 bg-gray-50">
+                    <td className="px-4 md:px-6 py-3 md:py-4 font-semibold text-[#102A43]">Freight payment</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">Based on chargeable cargo</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">Full container rate</td>
+                  </tr>
+                  <tr className="border-b border-gray-200 bg-white">
+                    <td className="px-4 md:px-6 py-3 md:py-4 font-semibold text-[#102A43]">Best suited for</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">Small and medium shipments</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">Large shipments</td>
+                  </tr>
+                  <tr className="border-b border-gray-200 bg-gray-50">
+                    <td className="px-4 md:px-6 py-3 md:py-4 font-semibold text-[#102A43]">Minimum cargo</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">Subject to minimum billing</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">No need to share container</td>
+                  </tr>
+                  <tr className="border-b border-gray-200 bg-white">
+                    <td className="px-4 md:px-6 py-3 md:py-4 font-semibold text-[#102A43]">Flexibility</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">High for small consignments</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">Best for bulk shipments</td>
+                  </tr>
+                  <tr className="border-b border-gray-200 bg-gray-50">
+                    <td className="px-4 md:px-6 py-3 md:py-4 font-semibold text-[#102A43]">Handling</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">Consolidation and deconsolidation</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">Fewer cargo handling stages</td>
+                  </tr>
+                  <tr className="border-b border-gray-200 bg-white">
+                    <td className="px-4 md:px-6 py-3 md:py-4 font-semibold text-[#102A43]">Cargo security</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">Shared container</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">Dedicated container</td>
+                  </tr>
+                  <tr className="bg-gray-50">
+                    <td className="px-4 md:px-6 py-3 md:py-4 font-semibold text-[#102A43]">Cost advantage</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">Smaller cargo volumes</td>
+                    <td className="px-4 md:px-6 py-3 md:py-4">Larger cargo volumes</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
 
-<div>
+            {/* OUR RECOMMENDATION BOX */}
+            <div className="bg-[#F0F7FD] border-l-4 border-[#1677C8] rounded-md p-5 md:p-6 mb-10">
+              <p className="text-[#102A43] text-base md:text-[17px] leading-relaxed">
+                <strong className="text-[#1677C8]">Our recommendation:</strong> Choose LCL for smaller shipments where you want to save freight costs. Choose FCL when your shipment volume is high, cargo requires dedicated container space or faster handling is important.
+              </p>
+            </div>
+
+            {/* CONTACT CTA */}
+            <div className="flex justify-center mb-8">
+              <Link
+                href="/contact"
+                className="bg-[#F28C28] hover:bg-[#d87a20] text-white px-8 py-3.5 rounded-sm font-bold text-sm transition-colors duration-300 uppercase tracking-wide shadow-md"
+              >
+                Contact Us
+              </Link>
+            </div>
+          </div>
+
+          {/* =========================================
+              BENEFITS SECTION (unchanged content)
+          ========================================= */}
+         <div>
+  {/* =========================================
+      LCL vs FCL – Break-Even Point
+  ========================================= */}
   <div className="w-16 h-1.5 bg-[#1677C8] mb-6"></div>
-  <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-6">LCL stuffing workflow</h2>
+  <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-6">
+    LCL vs FCL – What Is the Break-Even Point?
+  </h2>
 
-  {/* 1. Booking confirmation */}
-  <div onClick={() => setActiveStep(1)} className="mb-4 text-black cursor-pointer">
-    <span className={`group flex items-center gap-2 font-semibold transition-colors ${activeStep === 1 ? "text-[#1677C8]" : "text-[#102A43] hover:text-[#1677C8]"}`}>
-      Booking confirmation
-      <svg xmlns="http://www.w3.org/2000/svg" className={`w-4 h-4 transition-opacity ${activeStep === 1 ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-      </svg>
-    </span> 
-    <p className="text-sm text-[#526477] mt-1">Shipper shares origin, destination, cargo details, dimensions, weight and shipping documents.</p>
-  </div>
-  
-  {/* 2. Cargo pickup / receiving */}
-  <div onClick={() => setActiveStep(2)} className="mb-4 text-black cursor-pointer">
-    <span className={`group flex items-center gap-2 font-semibold transition-colors ${activeStep === 2 ? "text-[#1677C8]" : "text-[#102A43] hover:text-[#1677C8]"}`}>
-      Cargo pickup / receiving
-      <svg xmlns="http://www.w3.org/2000/svg" className={`w-4 h-4 transition-opacity ${activeStep === 2 ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-      </svg>
-    </span> 
-    <p className="text-sm text-black mt-1">Cargo is collected from the shipper or received at the designated CFS warehouse.</p>
+  {/* BANNER IMAGE */}
+  <div className="relative w-full h-[220px] sm:h-[320px] md:h-[400px] rounded-md overflow-hidden shadow-sm mb-8">
+    <Image
+      src="/homebaner1.png"
+      alt="LCL vs FCL break-even point"
+      fill
+      className="object-cover object-center"
+      sizes="100vw"
+    />
   </div>
 
-  {/* 3. Cargo inspection and measurement */}
-  <div onClick={() => setActiveStep(3)} className="mb-4 text-black cursor-pointer">
-    <span className={`group flex items-center gap-2 font-semibold transition-colors ${activeStep === 3 ? "text-[#1677C8]" : "text-[#102A43] hover:text-[#1677C8]"}`}>
-      Cargo inspection and measurement
-      <svg xmlns="http://www.w3.org/2000/svg" className={`w-4 h-4 transition-opacity ${activeStep === 3 ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-      </svg>
-    </span> 
-    <p className="text-sm text-black mt-1">Check package condition, quantity, dimensions, gross weight, markings and shipping documents.</p>
+  {/* INTRO PARAGRAPH */}
+  <div className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-10">
+    <p className="mb-3">
+      One of the most important factors when selecting sea freight is understanding the break-even point between LCL and FCL shipping.
+    </p>
+    <p>
+      The break-even point is the cargo volume at which the total cost of LCL shipping becomes equal to the total cost of booking an FCL container.
+    </p>
   </div>
 
-  {/* 4. Cargo labelling and segregation */}
-  <div onClick={() => setActiveStep(4)} className="mb-4 text-black cursor-pointer">
-    <span className={`group flex items-center gap-2 font-semibold transition-colors ${activeStep === 4 ? "text-[#1677C8]" : "text-[#102A43] hover:text-[#1677C8]"}`}>
-      Cargo labelling and segregation
-      <svg xmlns="http://www.w3.org/2000/svg" className={`w-4 h-4 transition-opacity ${activeStep === 4 ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-      </svg>
-    </span> 
-    <p className="text-sm text-black mt-1">Identify each shipment and segregate cargo according to destination, handling and compatibility.</p>
+  {/* TABLE HEADING */}
+  <h3 className="text-xl md:text-2xl font-bold text-[#102A43] mb-4">
+    Typical LCL and FCL volume guide
+  </h3>
+
+  {/* VOLUME GUIDE TABLE */}
+  <div className="overflow-x-auto rounded-md border border-gray-200 shadow-sm mb-8">
+    <table className="w-full text-left border-collapse">
+      <thead>
+        <tr className="bg-[#102A43] text-white">
+          <th className="px-4 md:px-6 py-3 md:py-4 text-sm md:text-base font-semibold">Cargo volume</th>
+          <th className="px-4 md:px-6 py-3 md:py-4 text-sm md:text-base font-semibold">Suggested shipping option</th>
+        </tr>
+      </thead>
+      <tbody className="text-[#526477] text-sm md:text-base">
+        <tr className="border-b border-gray-200 bg-white">
+          <td className="px-4 md:px-6 py-3 md:py-4 font-semibold text-[#102A43]">1–5 CBM</td>
+          <td className="px-4 md:px-6 py-3 md:py-4">LCL generally economical</td>
+        </tr>
+        <tr className="border-b border-gray-200 bg-gray-50">
+          <td className="px-4 md:px-6 py-3 md:py-4 font-semibold text-[#102A43]">5–10 CBM</td>
+          <td className="px-4 md:px-6 py-3 md:py-4">LCL generally preferred</td>
+        </tr>
+        <tr className="border-b border-gray-200 bg-white">
+          <td className="px-4 md:px-6 py-3 md:py-4 font-semibold text-[#102A43]">10–12 CBM</td>
+          <td className="px-4 md:px-6 py-3 md:py-4">Compare LCL and FCL rates</td>
+        </tr>
+        <tr className="border-b border-gray-200 bg-gray-50">
+          <td className="px-4 md:px-6 py-3 md:py-4 font-semibold text-[#102A43]">12–15 CBM</td>
+          <td className="px-4 md:px-6 py-3 md:py-4">Important break-even comparison zone</td>
+        </tr>
+        <tr className="border-b border-gray-200 bg-white">
+          <td className="px-4 md:px-6 py-3 md:py-4 font-semibold text-[#102A43]">15–20 CBM</td>
+          <td className="px-4 md:px-6 py-3 md:py-4">FCL may become economical</td>
+        </tr>
+        <tr className="bg-gray-50">
+          <td className="px-4 md:px-6 py-3 md:py-4 font-semibold text-[#102A43]">Above 20 CBM</td>
+          <td className="px-4 md:px-6 py-3 md:py-4">Compare 20 FT FCL rates</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
 
-  {/* 5. Palletization and packing */}
-  <div onClick={() => setActiveStep(5)} className="mb-4 text-black cursor-pointer">
-    <span className={`group flex items-center gap-2 font-semibold transition-colors ${activeStep === 5 ? "text-[#1677C8]" : "text-[#102A43] hover:text-[#1677C8]"}`}>
-      Palletization and packing
-      <svg xmlns="http://www.w3.org/2000/svg" className={`w-4 h-4 transition-opacity ${activeStep === 5 ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-      </svg>
-    </span> 
-    <p className="text-sm text-black mt-1">Secure cargo using pallets, stretch wrapping, strapping and protective packing where required.</p>
+  {/* IMPORTANT NOTE BOX */}
+  <div className="bg-[#FFF7ED] border-l-4 border-[#F28C28] rounded-md p-5 md:p-6">
+    <p className="text-[#102A43] text-base md:text-[17px] leading-relaxed">
+      <strong className="text-[#F28C28]">Important:</strong> The 12–15 CBM figure is an indicative industry rule of thumb, not a fixed international standard. Depending on the shipping route, cargo weight, origin and destination charges, the actual break-even point can be lower or higher.
+    </p>
   </div>
-
-  {/* 6. Container stuffing */}
-  <div onClick={() => setActiveStep(6)} className="mb-4 text-black cursor-pointer">
-    <span className={`group flex items-center gap-2 font-semibold transition-colors ${activeStep === 6 ? "text-[#1677C8]" : "text-[#102A43] hover:text-[#1677C8]"}`}>
-      Container stuffing
-      <svg xmlns="http://www.w3.org/2000/svg" className={`w-4 h-4 transition-opacity ${activeStep === 6 ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-      </svg>
-    </span> 
-    <p className="text-sm text-black mt-1">Load different customers' shipments into a shared container, optimizing space and securing cargo.</p>
-  </div>
-
-  {/* 7. Container sealing and documentation */}
-  <div onClick={() => setActiveStep(7)} className="mb-4 text-black cursor-pointer">
-    <span className={`group flex items-center gap-2 font-semibold transition-colors ${activeStep === 7 ? "text-[#1677C8]" : "text-[#102A43] hover:text-[#1677C8]"}`}>
-      Container sealing and documentation
-      <svg xmlns="http://www.w3.org/2000/svg" className={`w-4 h-4 transition-opacity ${activeStep === 7 ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-      </svg>
-    </span> 
-    <p className="text-sm text-black mt-1">Complete loading checks, record container and seal details, and prepare shipping documentation.</p>
-  </div>
-
-  {/* 8. Port movement and vessel loading */}
-  <div onClick={() => setActiveStep(8)} className="mb-4 text-black cursor-pointer">
-    <span className={`group flex items-center gap-2 font-semibold transition-colors ${activeStep === 8 ? "text-[#1677C8]" : "text-[#102A43] hover:text-[#1677C8]"}`}>
-      Port movement and vessel loading
-      <svg xmlns="http://www.w3.org/2000/svg" className={`w-4 h-4 transition-opacity ${activeStep === 8 ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-      </svg>
-    </span> 
-    <p className="text-sm text-black mt-1">Move the container to the port for customs/export formalities and vessel loading.</p>
-  </div>
-
-  {/* 9. Destination de-stuffing */}
-  <div onClick={() => setActiveStep(9)} className="mb-4 text-black cursor-pointer">
-    <span className={`group flex items-center gap-2 font-semibold transition-colors ${activeStep === 9 ? "text-[#1677C8]" : "text-[#102A43] hover:text-[#1677C8]"}`}>
-      Destination de-stuffing
-      <svg xmlns="http://www.w3.org/2000/svg" className={`w-4 h-4 transition-opacity ${activeStep === 9 ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-      </svg>
-    </span> 
-    <p className="text-sm text-black mt-1">At destination, the container is opened and individual shipments are separated at the destination CFS.</p>
-  </div>
-
-  {/* 10. Customs clearance and final delivery */}
-  <div onClick={() => setActiveStep(10)} className="mb-4 text-black cursor-pointer">
-    <span className={`group flex items-center gap-2 font-semibold transition-colors ${activeStep === 10 ? "text-[#1677C8]" : "text-[#102A43] hover:text-[#1677C8]"}`}>
-      Customs clearance and final delivery
-      <svg xmlns="http://www.w3.org/2000/svg" className={`w-4 h-4 transition-opacity ${activeStep === 10 ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-      </svg>
-    </span> 
-    <p className="text-sm text-black mt-1">Complete import formalities, release the cargo and arrange delivery to the consignee.</p>
-  </div>
-  
 </div>
-
         </div>
       </section>
-
     </div>
   );
 }
-
-
-
 
 
 
