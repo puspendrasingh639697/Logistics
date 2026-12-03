@@ -31,7 +31,7 @@ export default function About() {
       <div className="absolute inset-0 -z-10 bg-white/80 sm:bg-white/70"></div>
 
       {/* 3. MAIN CONTENT CONTAINER */}
-      <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 md:px-14 lg:px-20">
+      <div className="relative z-10 max-w-8xl mx-auto px-5 sm:px-8 md:px-14 lg:px-20">
         <div className="flex flex-col lg:flex-row items-center lg:items-start gap-10 lg:gap-12">
           
           {/* LEFT SIDE: TEXT CONTENT */}

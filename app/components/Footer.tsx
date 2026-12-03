@@ -26,9 +26,20 @@ export default function Footer() {
           {/* Column 1: Company Info */}
           <div>
             <div className="flex items-center space-x-3 mb-6">
-              <div className="w-12 h-12 border-2 border-white rounded-full flex items-center justify-center text-xl font-bold italic bg-blue-900">
-                CF
-              </div>
+              <Link href="/" className="flex items-center space-x-3">
+        {/* Logo ke liye relative wrapper zaroori hai */}
+        <div className="relative w-12 h-12 flex-shrink-0">
+          <Image
+            src="/logocampany.png"
+            alt="Continental Freight Logo"
+            fill
+            className="object-contain"
+            priority
+            sizes="48px"
+          />
+        </div>
+       
+      </Link> 
               <div className="flex flex-col leading-tight">
                 <span className="text-lg font-bold tracking-wider uppercase">Continental Freight</span>
                 <span className="text-[10px] text-gray-400">India Pvt. Ltd.</span>

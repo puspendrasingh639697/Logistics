@@ -20,40 +20,62 @@ export default function FCLFreightPage() {
           Full Container Load (FCL) Shipping Services
         </h1>
       </div>
+<section className="w-full pt-5 pb-16 md:pt-14 md:pb-24 px-4 sm:px-6 lg:px-8 bg-white border-b border-gray-100">
+  <div className="w-full mx-auto">
+    
+    {/* Top Centered Heading */}
+    <div className="text-center max-w-3xl mx-auto mb-10 md:mb-12">
+     
+      <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] tracking-tight">
+        Understanding FCL Shipment
+      </h2>
+      <div className="w-16 h-1 bg-[#102A43] mx-auto mt-4"></div>
+    </div>
 
-      {/* 2. HEADING & BACK BUTTON */}
-      <div className="max-w-7xl mx-auto py-16 px-6 md:px-12">
-        <div className="flex flex-col md:flex-row justify-between items-start gap-10">
-          <div className="md:w-1/2">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#102A43]">
-              Understanding FCL Shipment
-            </h2>
-          </div>
-
+    {/* Bottom Grid: Left Image & Right Content */}
+    <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+      
+      {/* Left Image */}
+      <div className="lg:col-span-6 relative group w-full">
+        <div className="relative w-full aspect-[4/3] overflow-hidden shadow-lg border border-slate-200/80 bg-slate-50">
+          <Image
+            src={fclData.understanding.imageSrc}
+            alt={fclData.understanding.imageAlt}
+            fill
+            priority
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
+          />
         </div>
       </div>
 
-      {/* 3. UNDERSTANDING SECTION */}
-      <section className="w-full pb-16 px-6 md:px-16 lg:px-24 bg-white border-b border-gray-100">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center">
-            <div className="relative w-full aspect-[4/3] flex justify-center lg:justify-start">
-              <Image
-                src={fclData.understanding.imageSrc}
-                alt={fclData.understanding.imageAlt}
-                width={600}
-                height={450}
-                className="object-contain object-center w-full h-auto"
-              />
-            </div>
-            <div className="w-full">
-              <p className="text-black text-base md:text-[17px] leading-[1.8] text-justify">
-                {fclData.understanding.paragraph}
-              </p>
-            </div>
+      {/* Right Content */}
+      <div className="lg:col-span-6 flex flex-col justify-start space-y-5">
+        <p className="text-slate-700 text-base md:text-[17px] leading-[1.8] text-left">
+          {fclData.understanding.paragraph}
+        </p>
+
+        {/* Interactive Highlight Cards */}
+        <div className="grid grid-cols-3 gap-3 pt-2">
+          <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/70 hover:border-amber-400 hover:bg-white hover:shadow-sm transition-all">
+            <p className="text-[11px] text-slate-400 font-semibold uppercase">Space</p>
+            <p className="text-sm font-bold text-[#102A43] mt-0.5">100% Dedicated</p>
+          </div>
+          <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/70 hover:border-amber-400 hover:bg-white hover:shadow-sm transition-all">
+            <p className="text-[11px] text-slate-400 font-semibold uppercase">Security</p>
+            <p className="text-sm font-bold text-[#102A43] mt-0.5">Factory Sealed</p>
+          </div>
+          <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/70 hover:border-amber-400 hover:bg-white hover:shadow-sm transition-all">
+            <p className="text-[11px] text-slate-400 font-semibold uppercase">Delivery</p>
+            <p className="text-sm font-bold text-[#102A43] mt-0.5">Direct Transit</p>
           </div>
         </div>
-      </section>
+      </div>
+
+    </div>
+
+  </div>
+</section>
 
       {/* 4. WELCOME SECTION */}
       <section className="w-full bg-white py-20 px-6 md:px-16 lg:px-24 overflow-hidden">

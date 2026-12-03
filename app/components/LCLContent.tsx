@@ -470,7 +470,7 @@ export default function LCLContent() {
               <Image src="/cardgocard.png" alt="LCL Logistics" fill className="object-cover" />
             </div>
             <div className="p-5">
-              <h3 className="text-lg font-bold text-white mb-2">Temperature-Controlled Cargo</h3>
+              <h3 className="text-lg font-bold text-white mb-2">hazardous cargo</h3>
               <p className="text-sm text-white">Eligible temperature-sensitive products requiring specialized consolidation and reefer handling, subject to route and carrier availability.</p>
             </div>
           </div>
