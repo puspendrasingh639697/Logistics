@@ -463,18 +463,26 @@ export default function LCLContent() {
           </div>
         </div>
 
-        {/* ✅ TEMPERATURE-CONTROLLED CARGO CARD WITH LINK */}
-        <Link href="/temperature-controlled-cargo">
-          <div className="bg-[#102A43] rounded-md shadow-sm overflow-hidden border border-gray-100 cursor-pointer hover:shadow-md transition-shadow">
-            <div className="relative w-full h-48">
-              <Image src="/cardgocard.png" alt="LCL Logistics" fill className="object-cover" />
-            </div>
-            <div className="p-5">
-              <h3 className="text-lg font-bold text-white mb-2">hazardous cargo</h3>
-              <p className="text-sm text-white">Eligible temperature-sensitive products requiring specialized consolidation and reefer handling, subject to route and carrier availability.</p>
-            </div>
-          </div>
-        </Link>
+       <Link href="/temperature-controlled-cargo">
+  <div className="bg-white rounded-md shadow-sm overflow-hidden border border-gray-200 cursor-pointer hover:shadow-md transition-shadow flex flex-col justify-between h-full">
+    <div>
+      <div className="relative w-full h-48">
+        <Image src="/cardgocard.png" alt="LCL Logistics" fill className="object-cover" />
+      </div>
+      <div className="p-5 pb-3">
+        <h3 className="text-lg font-bold text-[#102A43] mb-2">hazardous cargo</h3>
+        <p className="text-sm text-gray-700">
+          Eligible temperature-sensitive products requiring specialized consolidation and reefer handling, subject to route and carrier availability.
+        </p>
+      </div>
+    </div>
+    <div className="px-5 pt-2 pb-6 mt-2 flex justify-center">
+      <span className="inline-block px-8 py-2.5 text-xs font-semibold text-white bg-red-500 rounded hover:bg-[#071537] transition-colors">
+        More
+      </span>
+    </div>
+  </div>
+</Link>
       </div>
     </div>
 
