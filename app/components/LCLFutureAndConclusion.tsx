@@ -59,82 +59,66 @@ const LCLFutureAndConclusion = () => {
         {/* =========================================
             OUR LCL SHIPPING PROCESS
         ========================================= */}
-        <div className="mb-16">
-          <div className="w-16 h-1.5 bg-[#1677C8] mb-6"></div>
-          <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-8">
-            Our LCL Shipping Process
-          </h2>
+   <div className="mb-16 w-full text-left">
+  <h2 className="text-2xl md:text-4xl font-bold text-[#102A43] mb-8 tracking-tight">
+    Our LCL Shipping Process
+  </h2>
 
-          <div className="space-y-6">
-            {[
-              {
-                step: 1,
-                title: "Cargo Details & Quotation",
-                desc: "Receive cargo dimensions, gross weight, pickup and delivery details to provide a competitive quotation.",
-              },
-              {
-                step: 2,
-                title: "Cargo Pickup",
-                desc: "Arrange collection from your factory, supplier or warehouse.",
-              },
-              {
-                step: 3,
-                title: "Cargo Receiving & Consolidation",
-                desc: "Receive cargo at the designated warehouse and consolidate it with other shipments.",
-              },
-              {
-                step: 4,
-                title: "Export Customs & Documentation",
-                desc: "Coordinate required export documents and customs procedures.",
-              },
-              {
-                step: 5,
-                title: "Ocean Freight Transportation",
-                desc: "Ship consolidated cargo through the selected international shipping route.",
-              },
-              {
-                step: 6,
-                title: "Destination Deconsolidation",
-                desc: "Arrange unloading, segregation and cargo release at the destination warehouse.",
-              },
-              {
-                step: 7,
-                title: "Final Delivery",
-                desc: "Coordinate customs clearance and delivery to the consignee's premises, as per the agreed service scope.",
-              },
-            ].map((item) => (
-              <div
-                key={item.step}
-                className="flex gap-4 bg-white border border-gray-200 rounded-md p-5 shadow-sm"
-              >
-                <div className="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 rounded-full bg-[#1677C8] text-white flex items-center justify-center font-bold text-lg md:text-xl">
-                  {item.step}
-                </div>
-                <div>
-                  <h3 className="text-lg md:text-xl font-bold text-[#102A43] mb-1">
-                    {item.title}
-                  </h3>
-                  <p className="text-[#526477] text-sm md:text-base leading-relaxed">
-                    {item.desc}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
+  <div className="flex flex-col space-y-5 text-left">
+    {[
+      {
+        title: "Cargo Details & Quotation",
+        desc: "Receive cargo dimensions, gross weight, pickup and delivery details to provide a competitive quotation.",
+      },
+      {
+        title: "Cargo Pickup",
+        desc: "Arrange collection from your factory, supplier or warehouse.",
+      },
+      {
+        title: "Cargo Receiving & Consolidation",
+        desc: "Receive cargo at the designated warehouse and consolidate it with other shipments.",
+      },
+      {
+        title: "Export Customs & Documentation",
+        desc: "Coordinate required export documents and customs procedures.",
+      },
+      {
+        title: "Ocean Freight Transportation",
+        desc: "Ship consolidated cargo through the selected international shipping route.",
+      },
+      {
+        title: "Destination Deconsolidation",
+        desc: "Arrange unloading, segregation and cargo release at the destination warehouse.",
+      },
+      {
+        title: "Final Delivery",
+        desc: "Coordinate customs clearance and delivery to the consignee's premises, as per the agreed service scope.",
+      },
+    ].map((item, index) => (
+      <div key={index} className="bg-white py-2">
+        <h3 className="text-base md:text-lg font-bold text-[#102A43] mb-1">
+          {item.title}
+        </h3>
+        <p className="text-slate-600 text-sm md:text-[15px] leading-relaxed">
+          {item.desc}
+        </p>
+      </div>
+    ))}
+  </div>
+</div>
 
         {/* =========================================
             WHY CHOOSE CONTINENTAL FREIGHT INDIA PVT. LTD.?
         ========================================= */}
         <div className="mb-16">
-          <div className="w-16 h-1.5 bg-[#1677C8] mb-6"></div>
+        
           <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-8">
             Why Choose Continental Freight India Pvt. Ltd.?
           </h2>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
             {/* LEFT: IMAGE */}
-            <div className="relative w-full h-[300px] md:h-[420px] rounded-md overflow-hidden shadow-md">
+            <div className="relative w-full h-[300px] md:h-[420px] overflow-hidden shadow-md">
               <Image
                 src="/lclba.png"
                 alt="Why choose Continental Freight India"
@@ -177,7 +161,7 @@ const LCLFutureAndConclusion = () => {
     />
   </div>
 
-  <div className="w-16 h-1.5 bg-[#1677C8] mb-6"></div>
+ 
   <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-6">
     Request an LCL Freight Quotation
   </h2>

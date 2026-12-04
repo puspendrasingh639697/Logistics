@@ -18,7 +18,7 @@ export default function InternationalFreightForwarding() {
   {/* Background Image */}
   <div className="absolute inset-0 w-full h-full">
     <Image
-      src="/fclimages.png" // Aapki banner image
+      src="/fclimages1.png" // Aapki banner image
       alt="International Freight Forwarding Banner"
       fill
       className="object-cover object-center"
