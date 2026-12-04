@@ -1,172 +1,307 @@
 {
   "understanding": {
-    "title": "Understanding FCL Shipment",
-    "paragraph": "Let’s explore the realm of FCL shipment. FCL, which stands for Full Container Load, is a shipping method that offers unparalleled cargo capacity. In FCL shipping, an entire container is exclusively reserved for your cargo, providing maximum space utilization, security, and control over your shipment. With Full Container Load shipping, you have the freedom to maximize container space, ensuring your freight travels securely and efficiently to its destination.",
-    "imageSrc": "/fclcontainer12.png",
+    "title": "puspendra ",
+    "paragraph": "Below is professionally written website content for your FCL (Full Container Load) Sea Freight Services page. It covers different container types, their dimensions, payload capacities, worldwide shipping network, and complete door-to-door logistics services.The page can feature your uploaded photograph of a logistics professional inspecting a shipping container, along with photographs of actual containers, vessels, ports, warehouses and cargo-handling operations.",
+    "imageSrc": "/fclcontainer.png",
     "imageAlt": "FCL Container"
   },
   "welcome": {
-    "title": "Welcome to Freight Systems",
-    "subtitle": "Your FCL Shipping Partner",
-    "paragraph": "At Freight Systems, we have a profound understanding of international shipping and logistics, and we specialize in delivering tailored solutions to meet your business needs. FCL, or Full Container Load, is one of our core areas of expertise. FCL shipping is a cornerstone of global trade, and we are here to guide you through its intricacies and demonstrate how it can elevate your business operations.",
-    "imageSrc": "/meet.png",
-    "imageAlt": "Freight Systems Team"
+    "title": "FCL Sea Freight Services",
+    "subtitle": "Reliable Global Full Container Load (FCL) Shipping Solutions",
+    "paragraph": "At Continental Freight India Pvt. Ltd., we provide comprehensive Full Container Load (FCL) sea freight services for businesses across all types of industries. Our global logistics network enables us to manage shipments from the shipper's pickup location to the final delivery destination worldwide.Whether you are shipping industrial machinery, automotive components, textiles, chemicals, pharmaceuticals, electronics, consumer goods, project cargo or other commercial products, we offer customized FCL shipping solutions to meet your cargo requirements",
+    "imageSrc": "/fclwec.jpg",
+     "imageAlt": "Freight Systems Team"
+    
   },
-  "advantages": [
-    {
-      "title": "FCL Empowering Your Business",
-      "paragraph": "The essence of FCL shipping lies in its reliability and capacity. Unlike LCL (Less than Container Load) shipments, where cargo space is shared, FCL grants your business exclusive use of a shipping container. Whether you have a large shipment of goods or require extra space for delicate cargo, FCL ensures that your goods are shipped securely.",
-      "imageSrc": "/Advantages.webp"
-    },
-    {
-      "title": "Efficiency and Security through FCL",
-      "paragraph": "With FCL, your cargo is not just another item in a container. It enjoys the benefits of dedicated space, reducing the risk of damage or contamination.",
-      "imageSrc": "/Advantages1.webp"
-    },
-    {
-      "title": "Swift Transit with FCL Shipping",
-      "paragraph": "The dedicated container space in FCL ensures that loading and unloading processes are streamlined, reducing wait times and expediting cargo transit for maximum efficiency.",
-      "imageSrc": "/Advantages3.webp"
-    }
-  ],
-  "process": {
-    "title": "FCL Shipping Process",
-    "intro": "Shipping your cargo via FCL involves a clear sequence of steps, and at Freight Systems, we manage every stage so you don’t have to piece it together yourself.",
-    "steps": [
-      {
-        "title": "1. Enquiry & FCL Quote:",
-        "description": "Share your cargo details — origin, destination, commodity type, and volume — and our team provides a precise FCL freight quote tailored to your shipment. We factor in container type, routing options, and lead times upfront so there are no surprises later."
-      },
-      {
-        "title": "2. Container Booking & Allocation:",
-        "description": "Once you confirm, we book the container with the carrier and allocate the right equipment for your cargo. Whether you need a standard dry container, a reefer unit, or an open-top, we secure the right fit on your preferred sailing schedule."
-      },
-      {
-        "title": "3. Documentation:",
-        "description": "We assist with all required shipping documents, including the Bill of Lading, Commercial Invoice, Packing List, and Certificate of Origin. For shipments into or out of the UAE, our team handles customs declarations, import licenses, and tariff classification to keep your cargo compliant."
-      },
-      {
-        "title": "4. Cargo Stuffing & Pickup:",
-        "description": "For FCL shipments, cargo is loaded directly at the factory or warehouse — no consolidation point, no shared handling. Our local teams coordinate the stuffing, sealing, and pickup, reducing touchpoints and the risk of damage."
-      },
-      {
-        "title": "5. Export Customs & Port Handling:",
-        "description": "Your sealed container moves to the port of origin, where our team manages export customs clearance and shipping bill filing. Once customs approves, the container is loaded onto the vessel."
-      },
-      {
-        "title": "6. Ocean Transit:",
-        "description": "Your container sails on a fixed schedule to the destination port. Through Frescon, our digital platform, you can track your shipment in real time — from vessel departure to estimated arrival — giving you full visibility throughout the transit."
-      },
-      {
-        "title": "7. Import Customs Clearance:",
-        "description": "On arrival, our destination team files the necessary import documents and manages customs clearance on your behalf. We handle duty assessment, bill of entry filing, and liaison with port authorities to minimise dwell time."
-      },
-      {
-        "title": "8. Last-Mile Delivery:",
-        "description": "Once customs releases your container, we arrange inland haulage to your warehouse or final delivery address. Our door-to-door FCL service means your cargo moves seamlessly from point of origin to final destination without you having to coordinate multiple vendors."
-      }
+"advantages": [
+  {
+    "title": "20 Feet Standard Dry Container (20' GP)",
+    "paragraph": "Suitable for heavy cargo, machinery, industrial products, engineering goods and general merchandise",
+    "imageSrc": "/feetimage.png",
+    "specs": [
+      "Internal dimensions: 5.90 × 2.35 × 2.39 m",
+      "Volume: approximately 33.2 CBM",
+      "Maximum payload: approximately 28,180 kg"
     ]
   },
-  "containerTypes": {
-    "title": "FCL Container Types & Sizes",
-    "intro": "Choosing the right container is as important as choosing the right route. Freight Systems gives you access to the full range of standard and specialised equipment across our global network.",
-    "table": [
-      {
-        "type": "20′ Standard (20GP)",
-        "dimensions": "6.1m × 2.4m × 2.6m",
-        "payload": "~28,000 kg",
-        "bestFor": "Dense, heavy cargo; chemicals; machinery"
-      },
-      {
-        "type": "40′ Standard (40GP)",
-        "dimensions": "12.2m × 2.4m × 2.6m",
-        "payload": "~26,500 kg",
-        "bestFor": "General cargo; consumer goods; furniture"
-      },
-      {
-        "type": "40′ High Cube (40HC)",
-        "dimensions": "12.2m × 2.4m × 2.9m",
-        "payload": "~26,300 kg",
-        "bestFor": "Voluminous, lightweight cargo; e-commerce"
-      },
-      {
-        "type": "20′ Reefer (20RF)",
-        "dimensions": "6.1m × 2.3m × 2.2m (internal)",
-        "payload": "~27,400 kg",
-        "bestFor": "Perishables; pharma; temperature-sensitive goods"
-      },
-      {
-        "type": "40′ Reefer (40RF)",
-        "dimensions": "12.2m × 2.3m × 2.2m (internal)",
-        "payload": "~29,000 kg",
-        "bestFor": "Large-volume cold chain shipments"
-      },
-      {
-        "type": "Open Top (OT)",
-        "dimensions": "20′ or 40′ variants",
-        "payload": "~28,000 kg",
-        "bestFor": "Oversized cargo; machinery; project loads"
-      },
-      {
-        "type": "Flat Rack (FR)",
-        "dimensions": "20′ or 40′ variants",
-        "payload": "~40,000 kg",
-        "bestFor": "Out-of-gauge cargo; heavy equipment; vehicles"
-      }
-    ],
-    "note": "Not sure which container fits your cargo? Our team evaluates your cargo dimensions, weight, and commodity type and recommends the most cost-efficient option. For borderline shipments where FCL and LCL are close in cost, we’ll run both quotes so you can make an informed decision."
-  },
-  "challenges": {
-    "title": "Addressing FCL Challenges with Freight Systems",
-    "paragraph": "While FCL shipping offers numerous advantages, we understand the importance of addressing potential challenges effectively. With our expertise, we recognize that the exclusive use of a container requires careful cargo optimization to maximize space and cost-efficiency. At Freight Systems, we are committed to helping you navigate these challenges and ensure a seamless shipping experience."
-  },
-  "expertise": [
-    {
-      "title": "Expert Guidance and Support",
-      "paragraph": "Choosing Freight Systems as your FCL shipping partner means you gain access to our expertise in global logistics. We offer precise FCL freight quotes to help you plan and manage your shipping operations effectively. No matter what type of cargo you need to move, our FCL services can be tailored to your specific needs.",
-      "imageSrc": "/fclblog.png"
-    },
-    {
-      "title": "FCL Door to Door: Seamlessly Connecting Global Markets",
-      "paragraph": "FCL shipping provides a door-to-door solution to ensure your cargo travels efficiently from the point of origin to its final destination. Freight Systems’ FCL door-to-door services simplify logistics, reducing handling points, and ensuring the integrity of your shipment.",
-      "imageSrc": "/fclblog1.png"
-    },
-    {
-      "title": "Customizable FCL Solutions",
-      "paragraph": "At Freight Systems, we understand that every cargo is unique. That’s why we offer customizable FCL solutions to cater to your specific requirements. Whether you need standard containers, temperature-controlled units, or specialized containers for oversized cargo, we have you covered.",
-      "imageSrc": "/fclblog2.png"
-    }
-  ],
-  "future": {
-    "title": "Embracing the Future with Freight Systems",
-    "intro": "The logistics industry is constantly evolving, with FCL shipping remaining a dynamic and indispensable aspect of door-to-door logistics solutions, offering accessibility, cost-efficiency, and sustainability.",
-    "cards": [
-      {
-        "title": "Local teams within a global network",
-        "paragraph": "We leverage local expertise worldwide to ensure the smooth handling of your shipments.",
-        "imageSrc": "/ai.png"
-      },
-      {
-        "title": "Fixed schedules and defined lead times",
-        "paragraph": "These help you forecast and plan effectively, reducing uncertainty in your supply chain.",
-        "imageSrc": "/ai1.png"
-      },
-      {
-        "title": "End-to-end transparency via Frescon",
-        "paragraph": "Monitor and track your shipments in real time from our digital platform, Frescon, enhancing visibility and control.",
-        "imageSrc": "/air-freight.png"
-      },
-      {
-        "title": "Dedicated facilities at all major gateways",
-        "paragraph": "This infrastructure investment ensures increased reliability in the movement of your goods.",
-        "imageSrc": "/acquisition.png"
-      }
+  {
+    "title": "40 Feet Standard Dry Container (40' GP)",
+    "paragraph": "Ideal for large-volume shipments, commercial cargo, textiles, furniture, consumer goods and industrial materials",
+    "imageSrc": "/containe2.jpg",
+    "specs": [
+      "Internal dimensions: 12.03 × 2.35 × 2.39 m",
+      "Volume: approximately 67.7 CBM",
+      "Maximum payload: approximately 28,750 kg"
     ]
   },
-  "conclusion": {
-    "title": "Conclusion",
-    "paragraph": "In conclusion, FCL shipping, with its inherent benefits, empowers businesses of all sizes to participate in international trade. From grasping the essence of FCL shipments to recognizing their environmental advantages and contributions to global expansion, selecting Freight Systems means choosing a reliable partner for navigating the intricacies of international commerce. In a world characterized by ongoing globalization, Freight Systems stands as a beacon of efficiency and accessibility in international trade."
+  {
+    "title": "40 Feet High Cube Container (40' HC)",
+    "paragraph": "Extra-height container for bulky and lightweight cargo, furniture, automotive parts, packaging materials and oversized-volume shipments",
+    "imageSrc": "/containe3.jpg",
+    "specs": [
+      "Internal dimensions: 12.03 × 2.35 × 2.70 m",
+      "Volume: approximately 76.4 CBM",
+      "Maximum payload: approximately 28,600 kg"
+    ]
   },
+  {
+    "title": "45 Feet High Cube Container (45' HC)",
+    "paragraph": "Designed for larger-volume cargo and shipments requiring additional loading space",
+    "imageSrc": "/containe4.jpg",
+    "specs": [
+      "Internal dimensions: approximately 13.56 × 2.35 × 2.70 m",
+      "Volume: approximately 86 CBM",
+      "Maximum payload: approximately 27,700 kg"
+    ]
+  },
+  {
+    "title": "Refrigerated Container (Reefer – 20' / 40' HC)",
+    "paragraph": "Temperature-controlled transportation for perishable and temperature-sensitive goods.",
+    "imageSrc": "/containe1.jpg",
+    "specs": [
+      "20' reefer volume: approximately 28 CBM",
+      "40' HC reefer volume: approximately 59–67 CBM",
+      "Payload depends on the refer model and equipment specification"
+    ]
+  },
+  {
+    "title": "Open Top Container (20' / 40')",
+    "paragraph": "Suitable for heavy or tall cargo that needs to be loaded from the top using cranes, such as machinery, industrial equipment and metal products",
+    "imageSrc": "/containe5.jpg",
+     "specs": [
+      "20' volume: approximately 32.5 CBM",
+      "40' volume: approximately 66 CBM",
+      "Payload varies by equipment."
+    ]
+  },
+  {
+    "title": "Flat Rack Container (20' / 40')",
+    "paragraph": "Designed for oversized, heavy-lift and out-of-gauge cargo, including construction equipment, generators, vehicles and industrial machinery",
+    "imageSrc": "/containe.jpg",
+    "specs": [
+      "Available in 20' and 40' configurations",
+      "Open sides and ends on many models",
+      "Cargo dimensions and permissible payload must be checked for each unit"
+    ]
+  },
+  {
+    "title": "ISO Tank Container (20' Tank)",
+    "paragraph": "For transportation of suitable liquid cargo, including food-grade liquids and approved industrial chemicals",
+    "imageSrc": "/containe6.jpg",
+    "specs": [
+      "Standard 20' tank frame",
+      "Tank capacity depends on the tank model; approximately 24,000 litres is one common reference.",
+      "Cargo compatibility and safety requirements must be verified."
+    ]
+  }
+],
+ 
+ "containerTypes": {
+  "title": "Container Dimensions & Capacity Reference Chart",
+  "intro": "The following table can be added to your website as a quick reference for customers.",
+  "table": [
+    {
+      "type": "20' GP",
+      "dimensions": "5.90 × 2.35 × 2.39 m",
+      "volume": "33.2 CBM",
+      "payload": "28,180 kg"
+    },
+    {
+      "type": "40' GP",
+      "dimensions": "12.03 × 2.35 × 2.39 m",
+      "volume": "67.7 CBM",
+      "payload": "28,750 kg"
+    },
+    {
+      "type": "40' HC",
+      "dimensions": "12.03 × 2.35 × 2.70 m",
+      "volume": "76.4 CBM",
+      "payload": "28,600 kg"
+    },
+    {
+      "type": "45' HC",
+      "dimensions": "13.56 × 2.35 × 2.70 m",
+      "volume": "86 CBM",
+      "payload": "27,700 kg"
+    },
+    {
+      "type": "20' Reefer",
+      "dimensions": "5.44 × 2.29 × 2.26 m",
+      "volume": "28 CBM",
+      "payload": "27,400 kg"
+    },
+    {
+      "type": "40' HC Reefer",
+      "dimensions": "11.56 × 2.29 × 2.50 m",
+      "volume": "59.3 CBM",
+      "payload": "26,700 kg"
+    },
+    {
+      "type": "20' Open Top",
+      "dimensions": "5.90 × 2.34 × 2.34 m",
+      "volume": "32.5 CBM",
+      "payload": "28,030 kg"
+    },
+    {
+      "type": "40' Open Top",
+      "dimensions": "12.03 × 2.34 × 2.34 m",
+      "volume": "65.9 CBM",
+      "payload": "28,600 kg"
+    }
+  ],
+  "note": "CBM = cubic metres. Dimensions and payload figures are indicative reference values, not guaranteed loading limits. Actual specifications, maximum gross weight, payload, tare weight and availability vary by shipping line and equipment. Flat racks and tank containers require individual specifications. Always verify the container's CSC plate and carrier's equipment sheet before loading."
+},
+  
+"expertise": [
+  {
+    "title": "Expert Guidance and Support",
+    "paragraph": "Choosing Freight Systems as your FCL shipping partner means you gain access to our expertise in global logistics. We offer precise FCL freight quotes to help you plan and manage your shipping operations effectively. No matter what type of cargo you need to move, our FCL services can be tailored to your specific needs.",
+    "imageSrc": "/fclshipping1.jpg"
+  },
+  {
+    "title": "FCL Door to Door: Seamlessly Connecting Global Markets",
+    "paragraph": "FCL shipping provides a door-to-door solution to ensure your cargo travels efficiently from the point of origin to its final destination. Freight Systems’ FCL door-to-door services simplify logistics, reducing handling points, and ensuring the integrity of your shipment.",
+    "imageSrc": "/fclshipping.jpg"
+  },
+  {
+    "title": "Customizable FCL Solutions",
+    "paragraph": "At Freight Systems, we understand that every cargo is unique. That’s why we offer customizable FCL solutions to cater to your specific requirements. Whether you need standard containers, temperature-controlled units, or specialized containers for oversized cargo, we have you covered.",
+    "imageSrc": "/fclshipping2.jpg"
+  }
+],
+"industriesHeading": "We provide FCL shipping solutions for a wide range of industries:",
+"industries": [
+  "Automotive and automobile spare parts.",
+  "Pharmaceuticals and healthcare products.",
+  "Chemicals and petrochemical products, subject to applicable regulations.",
+  "Textiles, garments and fashion products.",
+  "Electronics and electrical equipment.",
+  "Engineering and industrial machinery.",
+  "Steel, metals and metal products.",
+  "Food and beverage products.",
+  "FMCG and consumer goods.",
+  "Furniture and home furnishings.",
+  "Construction and infrastructure materials.",
+  "Agricultural and agro-based products.",
+  "Plastic, rubber and packaging materials.",
+  "Paper, printing and publishing materials.",
+  "Project cargo and heavy-lift equipment"
+],
+"future": {
+  "title": "Our Complete FCL Door-to-Door Shipping Solutions",
+  "intro": "Continental Freight India Pvt. Ltd. provides end-to-end FCL shipping management through a coordinated logistics network.",
+  "images": [
+    "/doorshiping.jpg",
+    "/doorshiping1.jpg",
+    "/doorshiping2.jpg",
+    "/doorshiping3.jpg",
+    "/doorshiping5.jpg",
+    "/doorshiping6.jpg",
+    "/doorshiping8.jpg"
+  ],
+  "processHeading": "Our shipment process:",
+  "steps": [
+    {
+      "title": "Cargo Pickup",
+      "paragraph": "Collection of cargo directly from the exporter's factory, warehouse or designated premises."
+    },
+    {
+      "title": "Container Arrangement",
+      "paragraph": "Selection and allocation of suitable 20', 40', High Cube, Reefer, Open Top, Flat Rack or Tank containers."
+    },
+    {
+      "title": "Stuffing & Loading",
+      "paragraph": "Container stuffing, cargo positioning, lashing and securing as required."
+    },
+    {
+      "title": "Export Customs Clearance",
+      "paragraph": "Coordination of export documentation and customs formalities."
+    },
+    {
+      "title": "Port Handling & Ocean Freight",
+      "paragraph": "Terminal handling, vessel loading and international sea transportation."
+    },
+    {
+      "title": "Destination Customs Clearance",
+      "paragraph": "Coordination with destination agents for import clearance and release."
+    },
+    {
+      "title": "Final Delivery",
+      "paragraph": "Transportation from the destination port to the consignee's warehouse, factory or requested delivery location."
+    }
+  ]
+},
+
+
+"worldwide": {
+  "bannerImage": "/worldwide.jpg",
+  "title": "Our Worldwide Logistics Network",
+  "intro": "Through our worldwide logistics network and international shipping partners, we coordinate FCL shipments between major international trade routes and destinations.",
+  "supportText": "We support import and export shipments connecting India with:",
+  "regions": [
+    "Asia-Pacific",
+    "Europe",
+    "Middle East",
+    "Africa",
+    "North America",
+    "South America",
+    "Australia and New Zealand"
+  ],
+  "focusText": "Our focus is to provide reliable coordination, competitive freight solutions, shipment visibility and smooth communication from origin to destination.",
+  "whyChooseHeading": "Why Choose Continental Freight India Pvt. Ltd.?",
+  "whyChoosePoints": [
+    "Worldwide freight forwarding network.",
+    "FCL solutions for all major industries.",
+    "Multiple container sizes and specialized equipment.",
+    "Factory-to-port and door-to-door services.",
+    "Professional export and import coordination.",
+    "Customized logistics solutions.",
+    "Cargo handling and documentation support.",
+    "End-to-end shipment coordination."
+  ]
+},
+
+
+
+"operationsGallery": {
+  "heading": "FCL Operations – Realistic Website Photo Gallery",
+  "intro": "Use these photographs in the FCL services page to make it visually attractive and professional.",
+  "images": [
+    {
+      "src": "/pclperations1.jpg",
+      "title": "Container Inspection & Supervision"
+    },
+    {
+      "src": "/pclperations2.jpg",
+      "title": "Container Stuffing & Loading"
+    },
+    {
+      "src": "/pclperations3.jpg",
+      "title": "International Sea Transportation"
+    },
+    {
+      "src": "/pclperations4.jpg",
+      "title": "Door-to-Door Delivery"
+    },
+    {
+      "src": "/fclwhite.jpg",
+      "title": "Warehouse Cargo Management"
+    },
+    {
+      "src": "/pclperations.jpg",
+      "title": "Port Handling & Operations"
+    }
+  ]
+},
+"requestQuote": {
+  "bannerImage": "/pclrequest.jpg",
+  "heading": "Request an FCL Freight Quote",
+  "subheading": "Looking for a Reliable FCL Sea Freight Partner?",
+  "paragraph": "Let Continental Freight India Pvt. Ltd. handle your international container shipments with dependable logistics coordination, worldwide connectivity and complete transportation support.",
+  "ctaText": "Contact our team today for competitive FCL sea freight rates and customized shipping solutions.",
+  "companyName": "CONTINENTAL FREIGHT INDIA PVT. LTD.",
+  "tagline": "Your Trusted Partner in Global Freight Forwarding & Logistics."
+},
   "faqs": [
     {
       "question": "1. What is FCL Shipping?",
@@ -214,3 +349,6 @@
     }
   ]
 }
+
+
+
