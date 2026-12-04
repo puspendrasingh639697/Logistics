@@ -444,71 +444,87 @@ export default function FCLFreightPage() {
 </section>
 
       {/* 10. REQUEST QUOTE SECTION */}
-      <section className="w-full bg-white py-16 md:py-24 px-6 md:px-12 lg:px-20">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-            
-            <div className="relative w-full h-72 md:h-[450px] rounded-md overflow-hidden shadow-lg border border-gray-100">
-              <Image
-                src={fclData.requestQuote.bannerImage}
-                alt={fclData.requestQuote.heading}
-                fill
-                className="object-cover object-center"
-              />
-            </div>
+     <section className="w-full bg-white py-16 md:py-24 px-4 md:px-8 lg:px-12">
+  <div className="w-full text-left">
+    <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center w-full">
+      <div className="relative w-full h-64 md:h-[380px] rounded-md overflow-hidden shadow-sm border border-slate-200/90">
+        <Image
+          src={fclData.requestQuote.bannerImage}
+          alt={fclData.requestQuote.heading}
+          fill
+          className="object-cover object-center"
+        />
+      </div>
 
-            <div>
-              <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#102A43]">
-                {fclData.requestQuote.heading}
-              </h2>
+      <div className="w-full text-left">
+        <h2 className="text-2xl md:text-4xl font-bold mb-3 text-slate-700 tracking-tight">
+          {fclData.requestQuote.heading}
+        </h2>
 
-              <h3 className="text-xl md:text-2xl font-semibold mb-4 text-[#102A43]">
-                {fclData.requestQuote.subheading}
-              </h3>
+        <h3 className="text-lg md:text-xl font-semibold mb-4 text-slate-600">
+          {fclData.requestQuote.subheading}
+        </h3>
 
-              <p className="text-slate-700 text-base md:text-[17px] leading-[1.8] text-justify mb-4">
-                {fclData.requestQuote.paragraph}
-              </p>
+        <p className="text-slate-600 text-base md:text-[17px] leading-[1.75] mb-4">
+          {fclData.requestQuote.paragraph}
+        </p>
 
-              <p className="text-slate-700 text-base md:text-[17px] leading-[1.8] text-justify mb-8">
-                {fclData.requestQuote.ctaText}
-              </p>
+        <p className="text-slate-600 text-base md:text-[17px] leading-[1.75] mb-6">
+          {fclData.requestQuote.ctaText}
+        </p>
 
-              <div className="border-l-4 border-[#102A43] pl-5 py-2 bg-white rounded-r-lg">
-                <p className="text-lg font-bold text-[#102A43] mb-1">
-                  {fclData.requestQuote.companyName}
-                </p>
-                <p className="text-sm md:text-base text-slate-600 italic">
-                  {fclData.requestQuote.tagline}
-                </p>
-              </div>
-            </div>
-          </div>
+        <div className="border-l-4 border-[#102A43] pl-4 py-2 bg-slate-50/70 rounded-r-lg">
+          <p className="text-base md:text-lg font-bold text-slate-700 mb-0.5">
+            {fclData.requestQuote.companyName || "Continental Freight India Pvt. Ltd."}
+          </p>
+          <p className="text-sm md:text-base text-slate-600 italic">
+            {fclData.requestQuote.tagline}
+          </p>
         </div>
-      </section>
+      </div>
+    </div>
+  </div>
+</section>
 
-      {/* 11. FAQ SECTION */}
-      <section className="w-full bg-gray-50 border-t border-gray-200 py-16 md:py-24 px-6 md:px-12 lg:px-20">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-8 text-center text-[#102A43]">FAQs</h2>
+  <section className="w-full bg-white py-16 md:py-24 px-4 md:px-8 lg:px-12">
+  <div className="max-w-6xl text-left">
+    <h2 className="text-2xl md:text-4xl font-bold mb-8 text-left text-[#102A43] tracking-tight">
+      FAQs
+    </h2>
 
-          <div className="space-y-4">
-            {fclData.faqs.map((faq, index) => (
-              <details key={index} className="group bg-white rounded-lg shadow-sm border border-gray-200 p-5 [&_summary::-webkit-details-marker]:hidden cursor-pointer transition-all duration-300 hover:shadow-md">
-                <summary className="flex items-center justify-between font-bold text-[#102A43] text-lg">
-                  {faq.question}
-                  <span className="transition group-open:rotate-180 text-[#F28C28]">
-                    <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-                  </span>
-                </summary>
-                <p className="text-slate-700 mt-4 leading-[1.8] text-base md:text-[17px]">
-                  {faq.answer}
-                </p>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
+    <div className="space-y-4 w-full">
+      {fclData.faqs.map((faq, index) => (
+        <details
+          key={index}
+          open={index === 0}
+          className="group bg-slate-50/70 rounded-xl p-5 [&_summary::-webkit-details-marker]:hidden cursor-pointer transition-colors duration-300"
+        >
+          <summary className="flex items-center justify-between gap-4 font-bold text-[#102A43] text-base md:text-lg">
+            <span>{faq.question}</span>
+            <span className="transition-transform duration-300 group-open:rotate-180 text-[#F28C28] shrink-0">
+              <svg
+                fill="none"
+                height="24"
+                shapeRendering="geometricPrecision"
+                stroke="currentColor"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                viewBox="0 0 24 24"
+                width="24"
+              >
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </span>
+          </summary>
+          <p className="text-slate-700 mt-4 leading-[1.8] text-sm md:text-[16px]">
+            {faq.answer}
+          </p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
 
     </div>
   );
