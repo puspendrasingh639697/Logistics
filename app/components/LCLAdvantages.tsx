@@ -119,28 +119,18 @@ const LCLAdvantages = () => {
       <div className="container mx-auto px-4 md:px-8">
 
         {/* =========================================
-            TOP IMAGES (2 images side-by-side)
-        ========================================= */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 mb-16">
-          <div className="relative w-full h-[300px] md:h-[400px] overflow-hidden">
-            <Image
-              src="/lcfpro.jpeg"
-              alt="LCL Freight 1"
-              fill
-              className="object-cover"
-              sizes="(max-width: 768px) 100vw, 50vw"
-            />
-          </div>
-          <div className="relative w-full h-[300px] md:h-[400px] overflow-hidden">
-            <Image
-              src="/lcfpro1.jpeg"
-              alt="LCL Freight 2"
-              fill
-              className="object-cover"
-              sizes="(max-width: 768px) 100vw, 50vw"
-            />
-          </div>
-        </div>
+{/* ========================================= */}
+<div className="mb-16 w-full">
+  <div className="relative w-full h-[300px] md:h-[400px] overflow-hidden">
+    <Image
+      src="/lcfpro1.png"
+      alt="LCL Freight Banner"
+      fill
+      className="object-cover"
+      sizes="100vw"
+    />
+  </div>
+</div>
 
         {/* Section Heading */}
         <h2 className="text-2xl md:text-3xl font-bold text-gray-800 mb-8">

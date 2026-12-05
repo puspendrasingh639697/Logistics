@@ -56,17 +56,18 @@ export default function LCLContent() {
       {/* =========================================
           SECTION 3 (Cards & Workflow)
       ========================================= */}
-  <section className="w-full bg-[#FFFFFF] py-8 md:py-12 px-4 md:px-10">
-  <div className="max-w-7xl mx-auto text-[#526477] text-base md:text-[17px] leading-relaxed text-left sm:text-justify space-y-12">
+<section className="w-full bg-[#FFFFFF] pt-0 pb-8 md:pb-12 px-4 md:px-10">
+  <div className="max-w-7xl mx-auto text-[#526477] text-base md:text-[17px] leading-relaxed text-left sm:text-justify space-y-8">
+    
     {/* --- LCL BLOG CARDS --- */}
     <div>
-      <div className="w-16 h-1.5 bg-[#1677C8] mb-6"></div>
-      <h1 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-8 text-left">
+      <div className="w-16 h-1.5 bg-[#1677C8] mb-4"></div>
+      <h1 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-6 text-left">
         Types of LCL Shipments We Handle
       </h1>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 mb-12">
-        <div className="bg-white rounded-md shadow-sm overflow-hidden border border-gray-100">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 md:gap-4 mb-10">
+        <div className="bg-white rounded-sm shadow-sm overflow-hidden border border-gray-100">
           <div className="relative w-full h-48">
             <Image src="/fclblog.jpeg" alt="Cost-effective shipping" fill className="object-cover" />
           </div>
@@ -76,7 +77,7 @@ export default function LCLContent() {
           </div>
         </div>
 
-        <div className="bg-white rounded-md shadow-sm overflow-hidden border border-gray-100">
+        <div className="bg-white rounded-sm shadow-sm overflow-hidden border border-gray-100">
           <div className="relative w-full h-48">
             <Image src="/machineryargo.jpeg" alt="Ideal for small shipments" fill className="object-cover" />
           </div>
@@ -86,7 +87,7 @@ export default function LCLContent() {
           </div>
         </div>
 
-        <div className="bg-white rounded-md shadow-sm overflow-hidden border border-gray-100">
+        <div className="bg-white rounded-sm shadow-sm overflow-hidden border border-gray-100">
           <div className="relative w-full h-48">
             <Image src="/textile.jpeg" alt="Flexible shipping" fill className="object-cover" />
           </div>
@@ -96,7 +97,7 @@ export default function LCLContent() {
           </div>
         </div>
 
-        <div className="bg-white rounded-md shadow-sm overflow-hidden border border-gray-100">
+        <div className="bg-white rounded-sm shadow-sm overflow-hidden border border-gray-100">
           <div className="relative w-full h-48">
             <Image src="/electricalgoods.jpeg" alt="International market access" fill className="object-cover" />
           </div>
@@ -106,7 +107,7 @@ export default function LCLContent() {
           </div>
         </div>
 
-        <div className="bg-white rounded-md shadow-sm overflow-hidden border border-gray-100">
+        <div className="bg-white rounded-sm shadow-sm overflow-hidden border border-gray-100">
           <div className="relative w-full h-48">
             <Image src="/fragile.jpeg" alt="LCL cargo stuffing process" fill className="object-cover" />
           </div>
@@ -117,37 +118,37 @@ export default function LCLContent() {
         </div>
 
        <Link href="/temperature-controlled-cargo">
-  <div className="bg-white rounded-md shadow-sm overflow-hidden border border-gray-200 cursor-pointer hover:shadow-md transition-shadow flex flex-col justify-between h-full">
-    <div>
-      <div className="relative w-full h-48">
-        <Image src="/cardgocard.png" alt="LCL Logistics" fill className="object-cover" />
-      </div>
-      <div className="p-5 pb-3">
-        <h3 className="text-lg font-bold text-[#102A43] mb-2">hazardous cargo</h3>
-        <p className="text-sm text-gray-700">
-          Eligible temperature-sensitive products requiring specialized consolidation and reefer handling, subject to route and carrier availability.
-        </p>
-      </div>
-    </div>
-    <div className="px-5 pt-2 pb-6 mt-2 flex justify-center">
-      <span className="inline-block px-8 py-2.5 text-xs font-semibold text-white bg-red-500 rounded hover:bg-[#071537] transition-colors">
-        More
-      </span>
-    </div>
-  </div>
-</Link>
+        <div className="bg-white rounded-sm shadow-sm overflow-hidden border border-gray-200 cursor-pointer hover:shadow-md transition-shadow flex flex-col justify-between h-full">
+          <div>
+            <div className="relative w-full h-48">
+              <Image src="/cardgocard.png" alt="LCL Logistics" fill className="object-cover" />
+            </div>
+            <div className="p-5 pb-3">
+              <h3 className="text-lg font-bold text-[#102A43] mb-2">hazardous cargo</h3>
+              <p className="text-sm text-gray-700">
+                Eligible temperature-sensitive products requiring specialized consolidation and reefer handling, subject to route and carrier availability.
+              </p>
+            </div>
+          </div>
+         <div className="px-5 pb-5 mt-auto">
+  <span className="block w-full text-center px-4 py-2.5 text-xs font-semibold text-white bg-red-500 rounded hover:bg-[#071537] transition-colors cursor-pointer">
+    More
+  </span>
+</div>
+        </div>
+      </Link>
       </div>
     </div>
 
     {/* =========================================
         NEW SECTION: Why Choose LCL Instead of FCL?
     ========================================= */}
-    <div className="pt-4">
-      <div className="w-16 h-1.5 bg-[#1677C8] mb-6"></div>
+    <div className="pt-2">
+      <div className="w-16 h-1.5 bg-[#1677C8] mb-4"></div>
       <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-4">
         Why Choose LCL Instead of FCL?
       </h2>
-      <p className="text-base md:text-[17px] text-[#526477] mb-8 max-w-4xl">
+      <p className="text-base md:text-[17px] text-[#526477] mb-6 max-w-4xl">
         LCL is generally more economical when your cargo volume is too small to justify paying for an entire container.
       </p>
 
@@ -207,21 +208,14 @@ export default function LCLContent() {
       </div>
 
       {/* OUR RECOMMENDATION BOX */}
-      <div className="bg-[#F0F7FD]  p-5 md:p-6 mb-10">
+      <div className="bg-[#F0F7FD] p-5 md:p-6 mb-8">
         <p className="text-[#102A43] text-base md:text-[17px] leading-relaxed">
           <strong className="text-[#1677C8]">Our recommendation:</strong> Choose LCL for smaller shipments where you want to save freight costs. Choose FCL when your shipment volume is high, cargo requires dedicated container space or faster handling is important.
         </p>
       </div>
 
       {/* CONTACT CTA */}
-      <div className="flex justify-center mb-8">
-        <Link
-          href="/contact"
-          className="bg-[#F28C28] hover:bg-[#d87a20] text-white px-8 py-3.5 rounded-sm font-bold text-sm transition-colors duration-300 uppercase tracking-wide shadow-md"
-        >
-          Contact Us
-        </Link>
-      </div>
+     
     </div>
 
     {/* =========================================
@@ -231,7 +225,7 @@ export default function LCLContent() {
       {/* =========================================
           LCL vs FCL – Break-Even Point
       ========================================= */}
-      <div className="w-16 h-1.5 bg-[#1677C8] mb-6"></div>
+      <div className="w-16 h-1.5 bg-[#1677C8] mb-4"></div>
       <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-6">
         LCL vs FCL – What Is the Break-Even Point?
       </h2>
@@ -247,7 +241,7 @@ export default function LCLContent() {
 </div>
 
       {/* INTRO PARAGRAPH */}
-      <div className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-10">
+      <div className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-8">
         <p className="mb-3">
           One of the most important factors when selecting sea freight is understanding the break-even point between LCL and FCL shipping.
         </p>
@@ -300,7 +294,7 @@ export default function LCLContent() {
       </div>
 
       {/* IMPORTANT NOTE BOX */}
-      <div className="bg-[#102A43]   p-5 md:p-6">
+      <div className="bg-[#102A43] p-5 md:p-6">
         <p className="text-white text-base md:text-[17px] leading-relaxed">
           <strong className="text-white">Important:</strong> The 12–15 CBM figure is an indicative industry rule of thumb, not a fixed international standard. Depending on the shipping route, cargo weight, origin and destination charges, the actual break-even point can be lower or higher.
         </p>

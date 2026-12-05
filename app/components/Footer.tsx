@@ -223,8 +223,9 @@ export default function Footer() {
           <div className="flex flex-col">
             <h4 className="text-base font-bold mb-4 text-white uppercase tracking-wider">Our Services</h4>
             <div className="flex flex-col space-y-2 text-sm text-gray-300">
-              <Link href="#" className="hover:text-white transition">International Freight</Link>
+              <Link href="#" className="hover:text-white transition">Logistics</Link>
               <Link href="#" className="hover:text-white transition">Domestic Logistics</Link>
+               <Link href="#" className="hover:text-white transition">Transportation and Warehouse</Link>
               <Link href="#" className="hover:text-white transition">Project & ODC Cargo</Link>
               <Link href="#" className="hover:text-white transition">Customs Clearance</Link>
               <Link href="#" className="hover:text-white transition">DGFT Consultancy</Link>

@@ -140,13 +140,14 @@ export default function FCLFreightPage() {
   </div>
 </section>    
 
-     <section className="w-full py-14 md:py-20 px-4 md:px-8 lg:px-12 bg-white">
+    <section className="w-full pt-0 pb-14 md:pb-20 px-4 md:px-8 lg:px-12 bg-white -mt-6 md:-mt-8">
   <div className="w-full">
-    <div className="mb-8 text-left w-full">
+    {/* Heading Center Align */}
+    <div className="mb-8 text-center w-full">
       <h2 className="text-2xl md:text-4xl font-bold mb-3 text-[#0F172A] tracking-tight">
         Types of FCL Shipping Containers We Offer
       </h2>
-      <p className="text-slate-600 text-sm md:text-base leading-relaxed max-w-4xl">
+      <p className="text-slate-600 text-sm md:text-base leading-relaxed max-w-4xl mx-auto">
         We arrange different types of shipping containers according to cargo size, weight, volume, handling requirements and transportation conditions.
       </p>
     </div>
@@ -198,57 +199,58 @@ export default function FCLFreightPage() {
   </div>
 </section>
 
-      {/* 5. CONTAINER TYPES TABLE SECTION */}
-      <section className="w-full py-16 md:py-24 px-6 md:px-12 lg:px-20 bg-white">
-        <div className="max-w-8xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#102A43]">
-            {fclData.containerTypes.title}
-          </h2>
-          <p className="text-slate-700 text-base md:text-[17px] leading-relaxed mb-8">
-            {fclData.containerTypes.intro}
-          </p>
+    <section className="w-full pt-0 pb-16 md:pb-24 px-6 md:px-12 lg:px-20 bg-white -mt-6 md:-mt-8">
+  <div className="max-w-8xl mx-auto">
+    <h2 className="text-3xl md:text-4xl font-bold mb-3 text-[#102A43]">
+      {fclData.containerTypes.title}
+    </h2>
+    <p className="text-slate-700 text-base md:text-[17px] leading-relaxed mb-6">
+      {fclData.containerTypes.intro}
+    </p>
 
-          <div className="overflow-x-auto bg-white rounded-lg shadow-md border border-gray-200">
-            <table className="w-full text-left border-collapse">
-              <thead>
-                <tr className="bg-[#102A43] text-white text-sm md:text-base">
-                  <th className="py-4 px-6 font-semibold">Container type</th>
-                  <th className="py-4 px-6 font-semibold">Internal dimensions (L × W × H)</th>
-                  <th className="py-4 px-6 font-semibold">Volume</th>
-                  <th className="py-4 px-6 font-semibold">Approx. payload</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-200 text-slate-800 text-sm md:text-base">
-                {fclData.containerTypes.table.map((row, index) => (
-                  <tr key={index} className="hover:bg-slate-50 transition-colors">
-                    <td className="py-3.5 px-6 font-semibold text-[#102A43]">{row.type}</td>
-                    <td className="py-3.5 px-6">{row.dimensions}</td>
-                    <td className="py-3.5 px-6">{row.volume}</td>
-                    <td className="py-3.5 px-6">{row.payload}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+    <div className="overflow-x-auto bg-white rounded-lg shadow-md border border-gray-200">
+      <table className="w-full text-left border-collapse">
+        <thead>
+          <tr className="bg-[#102A43] text-white text-sm md:text-base">
+            <th className="py-4 px-6 font-semibold">Container type</th>
+            <th className="py-4 px-6 font-semibold">Internal dimensions (L × W × H)</th>
+            <th className="py-4 px-6 font-semibold">Volume</th>
+            <th className="py-4 px-6 font-semibold">Approx. payload</th>
+          </tr>
+        </thead>
+        <tbody className="divide-y divide-gray-200 text-slate-800 text-sm md:text-base">
+          {fclData.containerTypes.table.map((row, index) => (
+            <tr key={index} className="hover:bg-slate-50 transition-colors">
+              <td className="py-3.5 px-6 font-semibold text-[#102A43]">{row.type}</td>
+              <td className="py-3.5 px-6">{row.dimensions}</td>
+              <td className="py-3.5 px-6">{row.volume}</td>
+              <td className="py-3.5 px-6">{row.payload}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
 
-          <p className="text-slate-600 text-sm leading-relaxed mt-6">
-            {fclData.containerTypes.note}
-          </p>
-        </div>
-      </section>
+    <p className="text-slate-600 text-sm leading-relaxed mt-4">
+      {fclData.containerTypes.note}
+    </p>
+  </div>
+</section>
 
-      {/* 6. INDUSTRIES SECTION */}
-      <section className="w-full py-16 md:py-24 px-4 md:px-8 lg:px-12">
+    {/* 6. INDUSTRIES SECTION */}
+<section className="w-full pb-16 md:pb-24 pt-0 -mt-6 md:-mt-10 px-4 md:px-8 lg:px-12">
   <div className="w-full text-left">
-    <h2 className="text-3xl md:text-4xl font-bold mb-10 text-[#102A43]">
+    {/* Heading */}
+    <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-6">
       FCL Shipping Services for All Industries
     </h2>
 
+    {/* Images Grid */}
     <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10 w-full">
       {fclData.expertise.slice(0, 3).map((item, index) => (
         <div
           key={index}
-          className="relative w-full h-56 md:h-64 rounded-lg overflow-hidden shadow-md border border-gray-200"
+          className="relative w-full h-56 md:h-64 rounded-sm overflow-hidden shadow-md border border-gray-200"
         >
           <Image
             src={item.imageSrc}
@@ -261,6 +263,7 @@ export default function FCLFreightPage() {
       ))}
     </div>
 
+    {/* Text Content */}
     <div className="space-y-4 w-full text-left">
       <p className="text-[#102A43] font-semibold text-lg md:text-xl leading-relaxed">
         {fclData.industriesHeading}
@@ -274,7 +277,7 @@ export default function FCLFreightPage() {
   </div>
 </section>
 
-  <section className="w-full bg-white py-16 md:py-24 px-6 md:px-12 lg:px-20">
+<section className="w-full bg-white pt-0 pb-16 md:pb-24 px-6 md:px-12 lg:px-20 -mt-10 md:-mt-16">
   <div className="max-w-7xl mx-auto text-center">
     <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#102A43]">
       {fclData.future.title}
@@ -406,11 +409,11 @@ export default function FCLFreightPage() {
 </div>
 </section>
 
-      {/* 9. OPERATIONS GALLERY */}
-     <section className="w-full bg-white py-16 md:py-24 px-6 md:px-12 lg:px-20">
+   <section className="w-full bg-white pt-0 pb-16 md:pb-24 px-6 md:px-12 lg:px-20 -mt-8 md:-mt-12">
   <div className="max-w-8xl mx-auto">
-    <div className="text-center mb-12">
-      <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#102A43]">
+    
+    <div className="text-center mb-8">
+      <h2 className="text-3xl md:text-4xl font-bold mb-3 text-[#102A43]">
         {fclData.operationsGallery.heading}
       </h2>
       <p className="text-slate-600 text-base md:text-[17px] leading-relaxed max-w-3xl mx-auto">
@@ -422,7 +425,7 @@ export default function FCLFreightPage() {
       {fclData.operationsGallery.images.map((item, index) => (
         <div
           key={index}
-          className="group w-full  overflow-hidden"
+          className="group w-full rounded-lg overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300"
         >
           {/* Image wrapper */}
           <div className="relative w-full h-64 overflow-hidden">
@@ -436,7 +439,7 @@ export default function FCLFreightPage() {
           </div>
 
           {/* Title BELOW image */}
-          <div className="px-5 py-4 border-t border-gray-100">
+          <div className="px-5 py-4 bg-white">
             <h3 className="text-[#102A43] text-lg font-semibold">
               {item.title}
             </h3>
@@ -446,11 +449,11 @@ export default function FCLFreightPage() {
     </div>
   </div>
 </section>
-
-      {/* 10. REQUEST QUOTE SECTION */}
-     <section className="w-full bg-white py-16 md:py-24 px-4 md:px-8 lg:px-12">
+   <section className="w-full bg-white pt-0 pb-16 md:pb-24 px-4 md:px-8 lg:px-12 -mt-8 md:-mt-12">
   <div className="w-full text-left">
     <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center w-full">
+      
+      {/* Left Side: Image */}
       <div className="relative w-full h-64 md:h-[380px] rounded-md overflow-hidden shadow-sm border border-slate-200/90">
         <Image
           src={fclData.requestQuote.bannerImage}
@@ -461,6 +464,7 @@ export default function FCLFreightPage() {
         />
       </div>
 
+      {/* Right Side: Content */}
       <div className="w-full text-left">
         <h2 className="text-2xl md:text-4xl font-bold mb-3 text-slate-700 tracking-tight">
           {fclData.requestQuote.heading}
@@ -478,7 +482,8 @@ export default function FCLFreightPage() {
           {fclData.requestQuote.ctaText}
         </p>
 
-        <div className="border-l-4 border-[#102A43] pl-4 py-2 bg-slate-50/70 rounded-r-lg">
+        {/* Tagline Box */}
+        <div className="border-l-4 border-[#102A43] pl-4 py-2 bg-slate-50/70 rounded-r-lg mb-6">
           <p className="text-base md:text-lg font-bold text-slate-700 mb-0.5">
             {fclData.requestQuote.companyName || "Continental Freight India Pvt. Ltd."}
           </p>
@@ -486,47 +491,18 @@ export default function FCLFreightPage() {
             {fclData.requestQuote.tagline}
           </p>
         </div>
+
+        {/* Contact Us Button */}
+        <div className="flex justify-start">
+          <Link
+            href="/contact"
+            className="bg-[#F28C28] hover:bg-[#d87a20] text-white px-8 py-3.5 rounded-sm font-bold text-sm transition-colors duration-300 uppercase tracking-wide shadow-md"
+          >
+            Contact Us
+          </Link>
+        </div>
+        
       </div>
-    </div>
-  </div>
-</section>
-
-  <section className="w-full bg-white py-16 md:py-24 px-4 md:px-8 lg:px-12">
-  <div className="max-w-6xl text-left">
-    <h2 className="text-2xl md:text-4xl font-bold mb-8 text-left text-[#102A43] tracking-tight">
-      FAQs
-    </h2>
-
-    <div className="space-y-4 w-full">
-      {fclData.faqs.map((faq, index) => (
-        <details
-          key={index}
-          open={index === 0}
-          className="group bg-slate-50/70 rounded-xl p-5 [&_summary::-webkit-details-marker]:hidden cursor-pointer transition-colors duration-300"
-        >
-          <summary className="flex items-center justify-between gap-4 font-bold text-[#102A43] text-base md:text-lg">
-            <span>{faq.question}</span>
-            <span className="transition-transform duration-300 group-open:rotate-180 text-[#F28C28] shrink-0">
-              <svg
-                fill="none"
-                height="24"
-                shapeRendering="geometricPrecision"
-                stroke="currentColor"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth="2"
-                viewBox="0 0 24 24"
-                width="24"
-              >
-                <path d="M6 9l6 6 6-6" />
-              </svg>
-            </span>
-          </summary>
-          <p className="text-slate-700 mt-4 leading-[1.8] text-sm md:text-[16px]">
-            {faq.answer}
-          </p>
-        </details>
-      ))}
     </div>
   </div>
 </section>
