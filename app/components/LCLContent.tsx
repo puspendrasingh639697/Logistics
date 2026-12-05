@@ -45,26 +45,10 @@ export default function LCLContent() {
           Our LCL services provide a cost-effective and flexible shipping solution for businesses that do not require a full shipping container. We consolidate your cargo with shipments from other customers, allowing you to pay only for the space your cargo occupies.
           We work with a worldwide network of shipping partners and consolidation agents to provide competitive freight costs, reliable transit schedules and complete logistics support from pickup to final delivery
         </p>
-        <strong className="block text-[#102A43] font-bold mb-1.5">
-          Our commitment
-        </strong>
-        <p className="whitespace-pre-line text-slate-800">
-          {`Competitive LCL freight rates.
-Reliable and scheduled worldwide services.
-Export and import cargo handling.
-Door-to-door logistics solutions.
-Professional customs clearance support.
-Safe cargo handling and timely delivery.
-Complete shipment tracking and documentation.`}
-        </p>
+       
+      
       </div>
 
-      <Link
-        href="/contact"
-        className="inline-flex items-center justify-center bg-[#F28C28] hover:bg-[#d87a20] active:scale-[0.99] text-white px-8 py-3.5 rounded-md font-bold text-sm transition-all duration-200 uppercase tracking-wide shadow-md cursor-pointer"
-      >
-        Contact Us
-      </Link>
     </div>
   </div>
 </section>
@@ -94,7 +78,7 @@ Complete shipment tracking and documentation.`}
 
         <div className="bg-white rounded-md shadow-sm overflow-hidden border border-gray-100">
           <div className="relative w-full h-48">
-            <Image src="/fclblog1.jpeg" alt="Ideal for small shipments" fill className="object-cover" />
+            <Image src="/machineryargo.jpeg" alt="Ideal for small shipments" fill className="object-cover" />
           </div>
           <div className="p-5">
             <h3 className="text-lg font-bold text-[#102A43] mb-2">Industrial & Machinery Cargo</h3>
@@ -104,7 +88,7 @@ Complete shipment tracking and documentation.`}
 
         <div className="bg-white rounded-md shadow-sm overflow-hidden border border-gray-100">
           <div className="relative w-full h-48">
-            <Image src="/fclblog2.jpeg" alt="Flexible shipping" fill className="object-cover" />
+            <Image src="/textile.jpeg" alt="Flexible shipping" fill className="object-cover" />
           </div>
           <div className="p-5">
             <h3 className="text-lg font-bold text-[#102A43] mb-2">Textile & Garment Shipments</h3>
@@ -114,7 +98,7 @@ Complete shipment tracking and documentation.`}
 
         <div className="bg-white rounded-md shadow-sm overflow-hidden border border-gray-100">
           <div className="relative w-full h-48">
-            <Image src="/fclblog3.jpeg" alt="International market access" fill className="object-cover" />
+            <Image src="/electricalgoods.jpeg" alt="International market access" fill className="object-cover" />
           </div>
           <div className="p-5">
             <h3 className="text-lg font-bold text-[#102A43] mb-2">Electronics & Electrical Goods</h3>
@@ -124,7 +108,7 @@ Complete shipment tracking and documentation.`}
 
         <div className="bg-white rounded-md shadow-sm overflow-hidden border border-gray-100">
           <div className="relative w-full h-48">
-            <Image src="/fclblog4.jpeg" alt="LCL cargo stuffing process" fill className="object-cover" />
+            <Image src="/fragile.jpeg" alt="LCL cargo stuffing process" fill className="object-cover" />
           </div>
           <div className="p-5">
             <h3 className="text-lg font-bold text-[#102A43] mb-2">Fragile & Special Cargo</h3>

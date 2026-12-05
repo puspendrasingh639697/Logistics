@@ -30,17 +30,12 @@ export default function InternationalFreightForwarding() {
 
   {/* Banner Content */}
   <div className="max-w-7xl mx-auto w-full px-6 md:px-20 relative z-10">
-    <div className="w-full lg:w-3/5 text-white">
-      {/* Heading (Khali h1 theek kiya) */}
-      <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold leading-tight mb-4 drop-shadow-lg">
-        LCL Shipping & Consolidation
-      </h1>
-      
-      {/* Subheading/Text */}
-      <p className="text-base md:text-lg lg:text-xl font-medium text-gray-200 leading-relaxed drop-shadow-md">
-        LCL SHIPPING | CARGO CONSOLIDATION | CONTAINER STUFFING | INTERNATIONAL LOGISTICS
-      </p>
-    </div>
+  <div className="w-full lg:w-3/5 text-white">
+  {/* Heading (Ek line mein aane ke liye font size aur nowrap set kiya) */}
+  <h1 className="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-extrabold leading-tight mb-4 whitespace-nowrap">
+    LCL Shipping & Consolidation
+  </h1>
+</div>
   </div>
 </section>
 

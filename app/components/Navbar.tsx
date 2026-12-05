@@ -220,24 +220,24 @@ export default function Navbar() {
               >
                 Road Freight
               </Link>
-              <Link
+              {/* <Link
                 href="/sea-air"
                 className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100"
               >
                 Sea-Air Freight Services
-              </Link>
+              </Link> */}
               <Link
                 href="/multimodal"
                 className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100"
               >
                 Multimodal Model
               </Link>
-              <Link
+              {/* <Link
                 href="/service"
                 className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100"
               >
                 Our Services
-              </Link>
+              </Link> */}
               <Link
                 href="/rail-network"
                 className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100"

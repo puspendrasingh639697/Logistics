@@ -58,8 +58,8 @@ export default function AirFreightPage() {
         }}
       >
         <div className="absolute inset-0 bg-black/40"></div>
-        <h1 className="relative z-10 text-4xl md:text-5xl lg:text-6xl font-bold text-white text-center px-4 drop-shadow-md">
-          Continental Freight India Pvt. Ltd. – Air Freight Services
+        <h1 className="relative z-10 text-2xl md:text-3xl lg:text-4xl font-bold text-white text-center px-4 drop-shadow-md">
+          Continental Freight India Pvt. Ltd
           
         </h1>
       </div>
@@ -464,12 +464,6 @@ export default function AirFreightPage() {
         {airData.exportImport.ctaQuote}
       </p>
 
-      <Link
-        href="/contact"
-        className="bg-[#F28C28] hover:bg-[#d87a20] text-white px-8 py-3 rounded-sm font-bold text-sm transition-colors duration-300 uppercase tracking-wide shadow-md inline-block"
-      >
-        Contact Us
-      </Link>
     </div>
   </div>
 </section>
@@ -541,92 +535,38 @@ export default function AirFreightPage() {
 </section>
 
       {/* ========== 4.5 DETAILED AIR FREIGHT CALCULATION EXAMPLE + INTERACTIVE CALCULATOR ========== */}
+           {/* ========== 4.5 DETAILED AIR FREIGHT CALCULATION EXAMPLE + INTERACTIVE CALCULATOR ========== */}
       <section className="w-full pt-0 pb-16 md:pb-24 bg-white">
         {/* Container full width with padding */}
         <div className="w-full px-4 md:px-8 lg:px-12 max-w-[1600px] mx-auto">
           
           {/* Heading Center & Top Par */}
-          <div className="w-full text-center mb-6 pt-6">
+          <div className="w-full text-center mb-6 pt-4">
             <h2 className="text-3xl md:text-4xl font-bold text-[#102A43]">
               {airData.detailedCalculation?.title || "Detailed air freight calculation example"}
             </h2>
           </div>
 
-          {/* Banner Image */}
-          <div className="relative w-full h-64 md:h-96 lg:h-[450px] overflow-hidden shadow-lg mb-8 bg-white">
+          {/* Banner Image - Size Adjusted like a Card */}
+                   {/* Banner Image - Full Image Show */}
+          <div className="relative w-full mb-8 bg-white flex justify-center">
             <Image
               src={airData.detailedCalculation?.bannerImage || "/internastionbaner.png"}
               alt="Detailed Air Freight Calculation Example"
-              fill
-              className="object-cover object-center"
-              sizes="100vw"
+              width={1600} // Original width (Next.js ko width/height chahiye hoti hai)
+              height={900} // Original height (Aap apni image ke hisaab se change kar sakte hain)
+              className="w-full h-auto object-contain rounded-xl shadow-sm border border-gray-100"
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 80vw"
             />
           </div>
 
-          {/* Table 1 */}
-          <div className="overflow-x-auto mb-8 bg-white rounded-md shadow-sm w-full">
-            <table className="w-full border-collapse text-sm md:text-base">
-              <thead>
-                <tr className="bg-[#102A43] text-white">
-                  <th className="text-left px-4 md:px-6 py-3 md:py-4 font-semibold w-1/2">Particulars</th>
-                  <th className="text-left px-4 md:px-6 py-3 md:py-4 font-semibold w-1/2">Details</th>
-                </tr>
-              </thead>
-              <tbody>
-                {airData.detailedCalculation?.table1?.map((row: any, i: number) => (
-                  <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-[#F4F7FA]"}>
-                    <td className="px-4 md:px-6 py-3 md:py-4 text-[#102A43] font-medium border-b border-gray-100">
-                      {row.particulars}
-                    </td>
-                    <td className="px-4 md:px-6 py-3 md:py-4 text-[#526477] border-b border-gray-100">
-                      {row.details}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+         
 
-          {/* Volumetric Weight Formula */}
-          <div className="mb-8 w-full">
-            <h3 className="text-lg md:text-xl font-bold text-[#102A43] mb-3">
-              {airData.detailedCalculation?.volumetricFormulaTitle || "Volumetric weight:"}
-            </h3>
-            <div className="bg-[#102A43] rounded-md p-6 md:p-8 text-center border border-gray-200 shadow-sm w-full">
-              <p className="text-xl md:text-2xl font-bold text-white">
-                {airData.detailedCalculation?.volumetricFormula || "(60 × 50 × 40 × 10) ÷ 6000 = 200 kg"}
-              </p>
-            </div>
-          </div>
-
-          {/* Table 2 (Weight Comparison) */}
-          <div className="overflow-x-auto bg-white rounded-lg shadow-sm w-full mb-8">
-            <table className="w-full border-collapse text-sm md:text-base">
-              <thead>
-                <tr className="bg-[#102A43] text-white">
-                  <th className="text-left px-4 md:px-6 py-3 md:py-4 font-semibold w-1/2">Weight comparison</th>
-                  <th className="text-left px-4 md:px-6 py-3 md:py-4 font-semibold w-1/2">Result</th>
-                </tr>
-              </thead>
-              <tbody>
-                {airData.detailedCalculation?.comparisonTable?.map((row: any, i: number) => (
-                  <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-[#F4F7FA]"}>
-                    <td className="px-4 md:px-6 py-3 md:py-4 text-[#102A43] font-medium border-b border-gray-100">
-                      {row.particulars}
-                    </td>
-                    <td className="px-4 md:px-6 py-3 md:py-4 text-[#526477] border-b border-gray-100">
-                      {row.result}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
 
           {/* ========================================== */}
           {/* INTERACTIVE AIR FREIGHT CALCULATOR START */}
           {/* ========================================== */}
-          <div className="w-full mt-16 bg-[#F4F7FA] p-6 md:p-10 rounded-xl">
+          <div className="w-full mt-12 bg-[#F4F7FA] p-6 md:p-10 rounded-xl">
             <div className="w-full mb-8 text-center">
               <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-2">
                 Calculate your air freight charge
@@ -803,28 +743,6 @@ export default function AirFreightPage() {
    
 
   
-      {/* ========== 15. FAQ ========== */}
-      <section className="w-full bg-white py-16 md:py-24 px-6 md:px-16 lg:px-24">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-8">FAQs</h2>
-          
-          <div className="space-y-4">
-            {airData.faqs.map((faq, index) => (
-              <details key={index} className="group bg-white border border-gray-100 p-5 [&_summary::-webkit-details-marker]:hidden cursor-pointer">
-                <summary className="flex items-center justify-between font-semibold text-[#102A43]">
-                  {faq.question}
-                  <span className="transition group-open:rotate-180">
-                    <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-                  </span>
-                </summary>
-                <p className="text-black mt-4 leading-relaxed">
-                  {faq.answer}
-                </p>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
 
 
     </div>
