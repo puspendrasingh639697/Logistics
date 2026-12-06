@@ -34,7 +34,7 @@ export default function FCLFreightPage() {
       <section className="w-full pt-16 pb-12 px-6 md:px-12 lg:px-20 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] tracking-tight mb-3">
-            FCL Sea Freight Services – Website Content
+            FCL Sea Freight Services
           </h2>
           <h3 className="text-xl md:text-2xl font-semibold text-slate-700 tracking-tight mb-5">
             Continental Freight India Pvt. Ltd.
@@ -126,15 +126,7 @@ export default function FCLFreightPage() {
         </p>
       </div>
 
-      {/* Contact Us Button - Left Aligned */}
-      <div className="w-full flex justify-start">
-        <Link
-          href="/contact"
-          className="bg-[#F28C28] hover:bg-[#d87a20] text-white px-8 py-3.5 rounded-md font-bold text-sm transition-all duration-300 uppercase tracking-wider shadow-md hover:shadow-xl hover:-translate-y-0.5"
-        >
-          Contact Us
-        </Link>
-      </div>
+     
 
     </div>
   </div>
@@ -482,25 +474,7 @@ export default function FCLFreightPage() {
           {fclData.requestQuote.ctaText}
         </p>
 
-        {/* Tagline Box */}
-        <div className="border-l-4 border-[#102A43] pl-4 py-2 bg-slate-50/70 rounded-r-lg mb-6">
-          <p className="text-base md:text-lg font-bold text-slate-700 mb-0.5">
-            {fclData.requestQuote.companyName || "Continental Freight India Pvt. Ltd."}
-          </p>
-          <p className="text-sm md:text-base text-slate-600 italic">
-            {fclData.requestQuote.tagline}
-          </p>
-        </div>
 
-        {/* Contact Us Button */}
-        <div className="flex justify-start">
-          <Link
-            href="/contact"
-            className="bg-[#F28C28] hover:bg-[#d87a20] text-white px-8 py-3.5 rounded-sm font-bold text-sm transition-colors duration-300 uppercase tracking-wide shadow-md"
-          >
-            Contact Us
-          </Link>
-        </div>
         
       </div>
     </div>

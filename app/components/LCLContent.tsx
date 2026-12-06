@@ -232,7 +232,7 @@ export default function LCLContent() {
 
    <div className="relative w-full h-[260px] sm:h-[380px] md:h-[480px] rounded-md overflow-hidden shadow-sm mb-8 bg-white">
   <Image
-    src="/mota.png"
+    src="/lclpcl.png"
     alt="LCL vs FCL break-even point"
     fill
     className="object-contain object-center"

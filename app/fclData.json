@@ -234,7 +234,7 @@
 
 
 "worldwide": {
-  "bannerImage": "/worldwide.jpg",
+  "bannerImage": "/modibaner.png",
   "title": "Our Worldwide Logistics Network",
   "intro": "Through our worldwide logistics network and international shipping partners, we coordinate FCL shipments between major international trade routes and destinations.",
   "supportText": "We support import and export shipments connecting India with:",
@@ -264,7 +264,7 @@
 
 
 "operationsGallery": {
-  "heading": "FCL Operations – Realistic Website Photo Gallery",
+  "heading": "FCL Operations",
   "intro": "Use these photographs in the FCL services page to make it visually attractive and professional.",
   "images": [
     {

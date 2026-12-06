@@ -47,7 +47,7 @@ export default function CustomsCompliancePage() {
               <div className="flex items-center gap-3 mb-6 border-b border-gray-200 pb-3">
                 <div className="w-2 h-8 bg-[#1677C8] rounded-sm"></div>
                 <h3 className="text-2xl md:text-3xl font-bold text-[#102A43]">
-                  1. CUSTOMS CLEARANCE SERVICES
+                   CUSTOMS CLEARANCE SERVICES
                 </h3>
               </div>
               <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-6 text-justify">
@@ -82,7 +82,7 @@ export default function CustomsCompliancePage() {
               <div className="flex items-center gap-3 mb-6 border-b border-gray-200 pb-3">
                 <div className="w-2 h-8 bg-[#1677C8] rounded-sm"></div>
                 <h3 className="text-2xl md:text-3xl font-bold text-[#102A43]">
-                  2. DGFT CONSULTANCY & SERVICES
+                  DGFT CONSULTANCY & SERVICES
                 </h3>
               </div>
               <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-6 text-justify">
@@ -124,14 +124,14 @@ export default function CustomsCompliancePage() {
               <div className="flex items-center gap-3 mb-6 border-b border-gray-200 pb-3">
                 <div className="w-2 h-8 bg-[#1677C8] rounded-sm"></div>
                 <h3 className="text-2xl md:text-3xl font-bold text-[#102A43]">
-                  3. FREE TRADE AGREEMENT (FTA) SERVICES
+                  FREE TRADE AGREEMENT (FTA) SERVICES
                 </h3>
               </div>
               <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-4 text-justify">
                 Free Trade Agreements provide opportunities for Indian importers and exporters to reduce or eliminate customs duties when trading with eligible partner countries, subject to applicable Rules of Origin.
               </p>
               <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-6 text-justify">
-                Continental Freight India Pvt. Ltd. assists businesses in understanding and utilizing FTA benefits to improve international trade competitiveness.
+                Continental Freight India Pvt. Ltd. assists businesses in understanding and utilising FTA benefits to improve international trade competitiveness.
               </p>
               
               <h4 className="text-lg font-bold text-[#102A43] mb-4">Our FTA Services Include:</h4>
@@ -248,70 +248,33 @@ export default function CustomsCompliancePage() {
                 </h3>
               </div>
               <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-4 text-justify">
-                At Continental Freight India Pvt. Ltd., we believe international trade should be simple, transparent and cost-effective. We work to help businesses navigate customs procedures, understand DGFT regulations, utilize eligible government export benefits and take advantage of preferential trade agreements.
+                At Continental Freight India Pvt. Ltd., we believe international trade should be simple, transparent and cost-effective. We work to help businesses navigate customs procedures, understand DGFT regulations, utilise eligible government export benefits and take advantage of preferential trade agreements.
               </p>
               <p className="text-[#102A43] font-bold text-lg md:text-xl leading-relaxed text-justify">
                 Your Trusted Partner for Customs Clearance, DGFT Consultancy, FTA Benefits and International Freight Forwarding.
               </p>
             </div>
 
-          </div>
-        </div>
-      </section>
+            {/* CONTACT US BOX */}
+            <div className="bg-[#102A43] rounded-xl p-8 md:p-12 text-center text-white mt-12 shadow-xl">
+              <h3 className="text-2xl md:text-3xl font-bold mb-4 uppercase tracking-wide">
+                CONTACT US
+              </h3>
+              <p className="text-white/80 text-base md:text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
+                Looking for professional Customs, DGFT or FTA assistance for your import-export business?
+              </p>
+              <p className="text-white font-semibold text-lg mb-8 max-w-2xl mx-auto">
+                Contact Continental Freight India Pvt. Ltd. today for reliable, efficient and cost-effective international trade solutions.
+              </p>
+              <Link 
+                href="/contact"
+                className="inline-block bg-[#F28C28] hover:bg-[#d87a20] text-white px-8 py-3.5 rounded-md font-bold text-sm md:text-base transition-colors duration-300 uppercase tracking-wide shadow-md"
+              >
+                Get in Touch
+              </Link>
+            </div>
 
-      {/* 3. SUGGESTED IMAGES SECTION */}
-      <section className="w-full bg-slate-50 py-16 md:py-24 px-6 md:px-16 lg:px-24">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-10 text-center">
-            Our Compliance Services
-          </h2>
-          
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              { title: "Customs Clearance", img: "/compliance/complain1.jpg" },
-              { title: "DGFT Consultancy", img: "/compliance/complain2.jpg" },
-              { title: "FTA & Certificate of Origin", img: "/compliance/complain3.jpg" },
-              { title: "Global Trade Solutions", img: "/compliance/complain.jpg" }
-            ].map((item, index) => (
-              <div key={index} className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 flex flex-col">
-                <div className="relative w-full h-48">
-                  <Image
-                    src={item.img}
-                    alt={item.title}
-                    fill
-                    className="object-cover"
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-                  />
-                </div>
-                <div className="p-5 text-center flex-1 flex items-center justify-center">
-                  <h3 className="text-lg font-bold text-[#102A43] leading-snug">
-                    {item.title}
-                  </h3>
-                </div>
-              </div>
-            ))}
           </div>
-        </div>
-      </section>
-
-      {/* 4. CONTACT US SECTION (Bottom) */}
-      <section className="w-full bg-[#102A43] py-16 md:py-24 px-6 md:px-16 lg:px-24">
-        <div className="max-w-4xl mx-auto text-center text-white">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6 uppercase tracking-wide">
-            CONTACT US
-          </h2>
-          <p className="text-white/80 text-base md:text-lg leading-relaxed mb-6 max-w-2xl mx-auto">
-            Looking for professional Customs, DGFT or FTA assistance for your import-export business?
-          </p>
-          <p className="text-white font-semibold text-lg mb-8 max-w-2xl mx-auto">
-            Contact Continental Freight India Pvt. Ltd. today for reliable, efficient and cost-effective international trade solutions.
-          </p>
-          <Link 
-            href="/contact"
-            className="inline-block bg-[#F28C28] hover:bg-[#d87a20] text-white px-10 py-4 rounded-md font-bold text-base transition-colors duration-300 uppercase tracking-wide shadow-lg"
-          >
-            Get in Touch
-          </Link>
         </div>
       </section>
 
