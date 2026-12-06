@@ -314,7 +314,257 @@ export default function RoadFreightPage() {
 </section>
 
 
+{/* 13. VEHICLE SELECTION GUIDE SECTION */}
+<section className="w-full bg-white py-16 md:py-24 px-6 md:px-16 lg:px-24">
+  <div className="max-w-7xl mx-auto">
+    
+    {/* Table Heading */}
+    <h2 className="text-3xl md:text-4xl font-bold mb-8 text-[#102A43]">
+      {roadData.vehicleGuide.tableTitle}
+    </h2>
 
+    {/* Table Container */}
+    <div className="overflow-x-auto shadow-md rounded-lg border border-gray-200 mb-6">
+      <table className="w-full text-left border-collapse">
+        <thead>
+          <tr className="text-white bg-[#102A43]">
+            <th className="p-4 border-b font-semibold w-1/3">Vehicle type</th>
+            <th className="p-4 border-b font-semibold w-2/3">Suitable cargo</th>
+          </tr>
+        </thead>
+        <tbody>
+          {roadData.vehicleGuide.tableData.map((row, index) => (
+            <tr key={index} className="hover:bg-gray-50 transition-colors">
+              <td className="p-4 border-b font-medium text-[#102A43]">{row.type}</td>
+              <td className="p-4 border-b text-[#526477]">{row.cargo}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    {/* Important Note */}
+    <div className="mb-16">
+      <p className="text-sm md:text-base text-slate-600 italic leading-relaxed">
+        {roadData.vehicleGuide.importantNote}
+      </p>
+    </div>
+
+    {/* Banner Image */}
+    <div className="relative w-full h-[300px] md:h-[450px] rounded-xl overflow-hidden mb-16 shadow-lg border border-gray-100">
+      <Image
+        src={roadData.vehicleGuide.bannerImage}
+        alt="Commercial Vehicle Solutions"
+        fill
+        className="object-cover"
+        sizes="100vw"
+      />
+    </div>
+
+    {/* Solutions Section (Text + List) */}
+    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
+      
+      {/* Left: Title */}
+      <div>
+        <h3 className="text-2xl md:text-3xl font-bold text-[#102A43] leading-snug">
+          {roadData.vehicleGuide.solutionsTitle}
+        </h3>
+      </div>
+
+      {/* Right: List */}
+      <div>
+        <ul className="space-y-4">
+          {roadData.vehicleGuide.solutionsList.map((item, index) => (
+            <li key={index} className="flex items-start text-[#526477] text-base md:text-[17px]">
+              <span className="text-[#1677C8] mr-3 font-bold mt-1 text-lg">✓</span>
+              {item}
+            </li>
+          ))}
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+{/* 14. WEIGHT & SIZE CAPACITY SECTION */}
+<section className="w-full bg-white py-16 md:py-24 px-6 md:px-16 lg:px-24">
+  <div className="max-w-7xl mx-auto">
+    
+    {/* Main Heading */}
+    <div className="mb-10">
+      <h2 className="text-3xl md:text-4xl font-bold text-[#102A43]">
+        {roadData.weightCapacity.title}
+      </h2>
+    </div>
+
+    {/* Banner Image */}
+    <div className="relative w-full h-[250px] md:h-[400px] rounded-xl overflow-hidden mb-12 shadow-lg border border-gray-100">
+      <Image
+        src={roadData.weightCapacity.bannerImage}
+        alt="Vehicle Weight and Size Capacity"
+        fill
+        className="object-cover"
+        sizes="100vw"
+        priority
+      />
+    </div>
+
+    {/* Intro Paragraphs */}
+    <div className="space-y-5 mb-8 max-w-5xl">
+      <p className="text-[#526477] text-base md:text-[17px] leading-relaxed">
+        {roadData.weightCapacity.intro1}
+      </p>
+      <p className="text-[#526477] text-base md:text-[17px] leading-relaxed">
+        {roadData.weightCapacity.intro2}
+      </p>
+    </div>
+
+    {/* Important Note Box */}
+    <div className="bg-slate-50 border-l-4 border-[#1677C8] p-6 rounded-r-lg max-w-5xl mb-16">
+      <p className="text-slate-700 text-sm md:text-base italic leading-relaxed">
+        {roadData.weightCapacity.importantNote}
+      </p>
+    </div>
+
+    {/* Categories Mapping */}
+    <div className="space-y-20">
+      {roadData.weightCapacity.categories.map((category, catIndex) => (
+        <div key={catIndex}>
+          
+          {/* Category Heading */}
+          <div className="flex items-center gap-4 mb-8 border-b border-gray-200 pb-4">
+            <div className="w-2 h-8 bg-[#1677C8] rounded-sm"></div>
+            <h3 className="text-2xl md:text-3xl font-bold text-[#102A43]">
+              {category.heading}
+            </h3>
+          </div>
+
+          {/* Cards Grid - Agar 2 cards hain toh 6 cols, warna 4 cols */}
+          <div className={`grid grid-cols-1 sm:grid-cols-2 ${category.items.length === 2 ? 'lg:grid-cols-6' : 'lg:grid-cols-4'} gap-6`}>
+            {category.items.map((item, index) => (
+              <div 
+                key={index} 
+                className={`bg-white rounded-xl shadow-[0_4px_20px_rgb(0,0,0,0.06)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] transition-all duration-300 border border-gray-100 overflow-hidden flex flex-col group ${category.items.length === 2 ? 'lg:col-span-3' : ''}`}
+              >
+                {/* Image */}
+                <div className="relative w-full h-48 bg-gray-50 overflow-hidden">
+                  <Image
+                    src={item.imageSrc}
+                    alt={item.title}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
+                  />
+                </div>
+                
+                {/* Content */}
+                <div className="p-5 flex flex-col flex-1">
+                  <h4 className="text-lg font-bold mb-3 text-[#102A43] leading-snug">
+                    {item.title}
+                  </h4>
+                  
+                  <div className="space-y-1.5 flex-1">
+                    {item.size && (
+                      <p className="text-sm text-slate-600">
+                        <span className="font-semibold text-slate-700">Size:</span> {item.size}
+                      </p>
+                    )}
+                    {item.payload && (
+                      <p className="text-sm text-slate-600">
+                        <span className="font-semibold text-slate-700">Payload:</span> {item.payload}
+                      </p>
+                    )}
+                    {item.volume && (
+                      <p className="text-sm text-slate-600">
+                        <span className="font-semibold text-slate-700">Volume:</span> {item.volume}
+                      </p>
+                    )}
+                    {item.use && (
+                      <p className="text-sm text-slate-600">
+                        <span className="font-semibold text-slate-700">Use:</span> {item.use}
+                      </p>
+                    )}
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>
+
+
+
+
+{/* 15. CONTAINER TRAILERS SECTION */}
+<section className="w-full bg-white py-16 md:py-24 px-6 md:px-16 lg:px-24">
+  <div className="max-w-7xl mx-auto">
+    
+    {/* Heading */}
+    <div className="mb-10">
+      <h2 className="text-3xl md:text-4xl font-bold text-[#102A43]">
+        {roadData.containerTrailers.title}
+      </h2>
+    </div>
+
+    {/* Banner Image */}
+    <div className="relative w-full h-[200px] md:h-[350px] rounded-xl overflow-hidden mb-12 shadow-lg border border-gray-100">
+      <Image
+        src={roadData.containerTrailers.bannerImage}
+        alt="Container Trailers"
+        fill
+        className="object-cover"
+        sizes="100vw"
+      />
+    </div>
+
+    {/* Table */}
+    <div className="overflow-x-auto shadow-md rounded-lg border border-gray-200 mb-6">
+      <table className="w-full text-left border-collapse">
+        <thead>
+          <tr className="text-white bg-[#102A43]">
+            <th className="p-4 border-b font-semibold w-1/3">Vehicle type</th>
+            <th className="p-4 border-b font-semibold w-1/3">Approx. cargo space (L × W × H)</th>
+            <th className="p-4 border-b font-semibold w-1/3">Indicative road payload</th>
+          </tr>
+        </thead>
+        <tbody>
+          {roadData.containerTrailers.tableData.map((row, index) => (
+            <tr key={index} className="hover:bg-gray-50 transition-colors">
+              <td className="p-4 border-b font-medium text-[#102A43]">{row.type}</td>
+              <td className="p-4 border-b text-[#526477]">{row.space}</td>
+              <td className="p-4 border-b text-[#526477]">{row.payload}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    {/* Important Note */}
+    <div className="bg-slate-50 border-l-4 border-[#1677C8] p-6 rounded-r-lg mb-12">
+      <p className="text-slate-700 text-sm md:text-base italic leading-relaxed">
+        {roadData.containerTrailers.importantNote}
+      </p>
+    </div>
+
+    {/* Contact Button */}
+    <div className="text-center">
+      <Link 
+        href={roadData.containerTrailers.contactLink}
+        className="inline-block bg-[#F28C28] hover:bg-[#d87a20] text-white px-8 py-3.5 rounded-md font-bold text-sm md:text-base transition-colors duration-300 uppercase tracking-wide shadow-md"
+      >
+        {roadData.containerTrailers.contactText}
+      </Link>
+    </div>
+
+  </div>
+</section>
     
 
 

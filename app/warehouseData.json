@@ -1,0 +1,112 @@
+{
+  "warehouseServices": {
+    "title": "Our Warehouse Services",
+    "items": [
+      {
+        "title": "General Warehousing",
+        "description": "Safe and organised storage for commercial goods, raw materials, finished products, machinery, and industrial cargo.",
+        "imageSrc": "/warehouse/warehouseservice4.jpg"
+      },
+      {
+        "title": "Customs Bonded Warehousing",
+        "description": "Storage solutions for imported cargo under applicable customs regulations, including assistance with bonded storage and customs-related procedures.",
+        "imageSrc": "/warehouse/warehouseservice1.jpg"
+      },
+      {
+        "title": "Temperature-Controlled Warehousing",
+        "description": "Specialised storage arrangements for temperature-sensitive products, pharmaceuticals, food products, and other cargo requiring controlled conditions.",
+        "imageSrc": "/warehouse/warehouseservice7.jpg"
+      },
+      {
+        "title": "Packing, Repacking & Palletisation",
+        "description": "Professional packing, repacking, labelling, palletisation, shrink wrapping, and cargo preparation for domestic and international transportation.",
+        "imageSrc": "/warehouse/warehouseservice5.jpg"
+      },
+      {
+        "title": "Inventory Management",
+        "description": "Stock monitoring, warehouse records, barcode scanning, inventory reporting, stock reconciliation, and efficient cargo handling.",
+        "imageSrc": "/warehouse/warehouseservice3.jpg"
+      },
+      {
+        "title": "Pick, Pack & Order Fulfilment",
+        "description": "Receiving orders, picking products, packing shipments, preparing dispatch documents, and coordinating final deliveries.",
+        "imageSrc": "/warehouse/warehouseservice.jpg"
+      },
+      {
+        "title": "Cross-Docking & Distribution",
+        "description": "Efficient cargo transfer from inbound transportation to outbound delivery, reducing storage time and improving supply chain efficiency.",
+        "imageSrc": "/warehouse/warehouseservice2.jpg"
+      },
+      {
+        "title": "Import & Export Cargo Warehousing",
+        "description": "Storage, consolidation, deconsolidation, container stuffing, de-stuffing, and coordination of import and export cargo.",
+        "imageSrc": "/warehouse/warehouseservice6.jpg"
+      }
+    ]
+  },
+  "warehouseNetwork": {
+    "title": "Our Warehousing Network – India & Overseas",
+    "bannerImage": "/warehouse/whabaner1.png",
+    "indiaTitle": "India:",
+    "indiaIntro": "We coordinate warehousing solutions through our logistics network and warehouse partners across major Indian logistics hubs, including:",
+    "indiaLocations": [
+      "Delhi NCR, Noida, Gurugram and Faridabad",
+      "Mumbai, Nhava Sheva and Pune",
+      "Chennai and Bengaluru",
+      "Ahmedabad, Mundra and Hazira",
+      "Kolkata and Hyderabad",
+      "Other major industrial and port locations across India"
+    ],
+    "overseasTitle": "Overseas:",
+    "overseasIntro": "Through our international freight forwarding network and overseas logistics partners, we can coordinate warehousing requirements in:",
+    "overseasLocations": [
+      "UAE – Dubai, Jebel Ali and Abu Dhabi",
+      "China – Shanghai, Shenzhen, Guangzhou and Ningbo",
+      "Singapore and Malaysia",
+      "USA and Canada",
+      "UK and European countries",
+      "Australia and New Zealand",
+      "Middle East and other international destinations"
+    ],
+    "disclaimer": "Actual warehouse availability, facility type and service coverage are subject to location and partner confirmation."
+  },
+  "industriesWeServe": {
+    "title": "Industries We Serve",
+    "items": [
+      "Automotive and automobile components",
+      "Engineering and industrial machinery",
+      "Pharmaceuticals and healthcare",
+      "FMCG and consumer products",
+      "Electronics and electrical equipment",
+      "Textiles and garments",
+      "Chemicals and industrial products",
+      "E-commerce and retail",
+      "Food and agricultural products"
+    ]
+  },
+  "whyChooseUs": {
+    "title": "Why Choose Continental Freight India Pvt. Ltd.?",
+    "items": [
+      { "title": "Flexible Storage", "desc": "Short-term and long-term storage solutions.", "icon": "FaBoxOpen" },
+      { "title": "Cargo Safety", "desc": "Focus on secure handling and storage.", "icon": "FaShieldAlt" },
+      { "title": "Global Network", "desc": "Warehousing coordination in India and overseas.", "icon": "FaGlobeAsia" },
+      { "title": "Door-to-Door Logistics", "desc": "Integrated freight and transportation solutions.", "icon": "FaTruckMoving" },
+      { "title": "Inventory Control", "desc": "Organised stock monitoring and reporting.", "icon": "FaClipboardList" },
+      { "title": "Complete Solutions", "desc": "Storage, packing, handling and distribution.", "icon": "FaCheckCircle" }
+    ]
+  },
+  "completeLogistics": {
+    "title": "Complete Logistics Under One Roof",
+    "intro": "Continental Freight India Pvt. Ltd. integrates warehousing with its complete freight forwarding and supply chain services:",
+    "items": [
+      "Air Freight – Import & Export",
+      "Sea Freight – FCL & LCL",
+      "Road & Rail Transportation",
+      "Customs Clearance",
+      "Project Cargo Logistics",
+      "Multimodal Transportation",
+      "Door-to-Door Delivery",
+      "Warehousing & Distribution"
+    ]
+  }
+}

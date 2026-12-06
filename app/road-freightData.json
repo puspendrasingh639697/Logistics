@@ -462,7 +462,245 @@
         ]
       }
     ]
+  },
+
+  
+  "vehicleGuide": {
+    "tableTitle": "Quick vehicle selection guide for freight forwarding",
+    "tableData": [
+      { "type": "Mini truck / Pickup", "cargo": "Small packages and cartons" },
+      { "type": "14-ft / 17-ft", "cargo": "Small and medium shipments" },
+      { "type": "19-ft / 20-ft", "cargo": "General commercial cargo" },
+      { "type": "22-ft / 24-ft", "cargo": "Medium and large shipments" },
+      { "type": "32-ft SXL", "cargo": "Large-volume cargo" },
+      { "type": "32-ft MXL", "cargo": "Heavy and high-volume cargo" },
+      { "type": "20-ft container trailer", "cargo": "FCL shipments" },
+      { "type": "40-ft container trailer", "cargo": "Large FCL shipments" },
+      { "type": "Flatbed trailer", "cargo": "Steel and machinery" },
+      { "type": "Low-bed trailer", "cargo": "ODC and project cargo" },
+      { "type": "Reefer truck", "cargo": "Temperature-sensitive cargo" },
+      { "type": "Tanker", "cargo": "Liquid cargo" },
+      { "type": "Bulker", "cargo": "Dry bulk cargo" },
+      { "type": "Car carrier", "cargo": "Automobiles" }
+    ],
+    "importantNote": "Important: Payload figures, vehicle dimensions and carrying capacities depend on the manufacturer's model, body construction, axle configuration, registration, tyre limits and applicable Indian vehicle regulations. Gross vehicle weight (GVW) is not the same as payload capacity.",
+    "bannerImage": "/images/banerroad12.png",
+    "solutionsTitle": "Continental Freight India Pvt. Ltd. provides transportation solutions through a range of commercial vehicles for:",
+    "solutionsList": [
+      "Domestic FTL and PTL transportation.",
+      "20-ft and 40-ft container movement.",
+      "Factory-to-warehouse transportation.",
+      "Port and ICD transportation.",
+      "Heavy machinery and project logistics.",
+      "Temperature-controlled cargo.",
+      "Industrial and commercial cargo.",
+      "Door-to-door transportation"
+    ]
+  },
+
+
+  
+ 
+  "weightCapacity": {
+    "title": "Types of Vehicles Used in Indian Road Transportation – Weight & Size Capacity",
+    "bannerImage": "/images/banerroad13.png",
+    "intro1": "For freight forwarding, FTL, PTL, container movement and project logistics, different vehicles are selected according to cargo weight, dimensions and volume.",
+    "intro2": "Below is a detailed vehicle capacity guide for your website, including approximate load-body dimensions, payload capacity and cargo applications.",
+    "importantNote": "Important: All measurements and payloads below are indicative Indian market ranges, not guaranteed specifications for every model. Dimensions are in feet (Length × Width × Height). Payload means the weight of cargo that can be carried, not the vehicle's gross vehicle weight (GVW).",
+    "categories": [
+      {
+        "heading": "Small commercial vehicles (SCV)",
+        "items": [
+          {
+            "title": "Tata Ace / Mini Truck",
+            "size": "7 × 4.8 × 4.5 ft",
+            "payload": "0.75–1 tonne",
+            "volume": "Approx. 150 CFT",
+            "use": "Small packages and local delivery",
+            "imageSrc": "/imahetrack/smallcommercial9.jpg"
+          },
+          {
+            "title": "Mahindra Jeeto",
+            "size": "7–8 × 4.5 × 4.5 ft",
+            "payload": "0.5–0.7 tonne",
+            "volume": "",
+            "use": "Local cargo and retail goods",
+            "imageSrc": "/imahetrack/smallcommercial10.jpg"
+          },
+          {
+            "title": "Bolero Pickup",
+            "size": "8–9 × 5 × 5 ft",
+            "payload": "1–1.7 tonnes",
+            "volume": "",
+            "use": "Industrial goods and distribution",
+            "imageSrc": "/imahetrack/smallcommercial9.jpg"
+          },
+          {
+            "title": "Ashok Leyland Dost",
+            "size": "Approx. 9–10 × 5 × 5 ft",
+            "payload": "1–1.5 tonnes",
+            "volume": "",
+            "use": "Commercial and factory cargo",
+            "imageSrc": "/imahetrack/smallcommercial4.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Light commercial vehicles (LCV)",
+        "items": [
+          {
+            "title": "Tata 407",
+            "size": "9–10 × 5.5 × 5.5 ft",
+            "payload": "2–3 tonnes",
+            "volume": "Approx. 300 CFT",
+            "use": "",
+            "imageSrc": "/imahetrack/smallcommercial14.jpg"
+          },
+          {
+            "title": "Eicher Pro 2049",
+            "size": "Approx. 10–12 × 6 × 6 ft",
+            "payload": "2–3 tonnes",
+            "volume": "",
+            "use": "City and regional distribution",
+            "imageSrc": "/imahetrack/smallcommercial12.jpg"
+          },
+          {
+            "title": "14-Ft Truck",
+            "size": "14 × 6 × 6.5 ft",
+            "payload": "3–4 tonnes",
+            "volume": "Approx. 500 CFT",
+            "use": "",
+            "imageSrc": "/imahetrack/smallcommercial5.jpg"
+          },
+          {
+            "title": "17-Ft Truck",
+            "size": "17 × 6.5 × 7 ft",
+            "payload": "4–6 tonnes",
+            "volume": "Approx. 770 CFT",
+            "use": "",
+            "imageSrc": "/imahetrack/smallcommercial7.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Medium commercial vehicles (MCV)",
+        "items": [
+          {
+            "title": "19-Ft Truck",
+            "size": "19 × 7 × 7 ft",
+            "payload": "6–9 tonnes",
+            "volume": "Approx. 930 CFT",
+            "use": "",
+            "imageSrc": "/imahetrack/smallcommercial17.jpg"
+          },
+          {
+            "title": "20-Ft Closed Container Truck",
+            "size": "20 × 7.5 × 8 ft",
+            "payload": "6–8 tonnes",
+            "volume": "Approx. 1,200–1,280 CFT",
+            "use": "",
+            "imageSrc": "/imahetrack/smallcommercial18.jpg"
+          },
+          {
+            "title": "22-Ft Truck",
+            "size": "22 × 7.5 × 7.5 ft",
+            "payload": "8–10 tonnes",
+            "volume": "Approx. 1,200–1,400 CFT",
+            "use": "",
+            "imageSrc": "/imahetrack/smallcommercial6.jpg"
+          },
+          {
+            "title": "24-Ft Truck",
+            "size": "24 × 7.5 × 8 ft",
+            "payload": "10–14 tonnes",
+            "volume": "Approx. 1,400–1,500 CFT",
+            "use": "",
+            "imageSrc": "/imahetrack/smallcommercial13.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Heavy commercial and multi-axle vehicles",
+        "items": [
+          {
+            "title": "10-Wheeler Truck",
+            "size": "20–24 × 8 × 8 ft",
+            "payload": "14–16 tonnes",
+            "volume": "",
+            "use": "Heavy industrial cargo",
+            "imageSrc": "/images/Indianroad33.jpg"
+          },
+          {
+            "title": "12-Wheeler Truck",
+            "size": "24 × 8 × 8 ft",
+            "payload": "18–21 tonnes",
+            "volume": "",
+            "use": "Steel and bulk cargo",
+            "imageSrc": "/imahetrack/smallcommercial7.jpg"
+          },
+          {
+            "title": "14-Wheeler Truck",
+            "size": "24–26 × 8 × 8 ft",
+            "payload": "22–25 tonnes",
+            "volume": "",
+            "use": "Heavy industrial goods",
+            "imageSrc": "/imahetrack/smallcommercial3.jpg"
+          },
+          {
+            "title": "16-Wheeler Truck",
+            "size": "Approx. 26–28 × 8 × 8 ft",
+            "payload": "25–28 tonnes",
+            "volume": "",
+            "use": "Heavy and bulk transportation",
+            "imageSrc": "/imahetrack/smallcommercial1.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "32-Ft container and high-volume trucks",
+        "items": [
+          {
+            "title": "32-Ft SXL (Single Axle)",
+            "size": "32 × 8 × 8 ft",
+            "payload": "7–9 tonnes",
+            "volume": "Approx. 2,048 CFT",
+            "use": "High-volume, lightweight cargo",
+            "imageSrc": "/imahetrack/smallcommercial2.jpg"
+          },
+          {
+            "title": "32-Ft MXL (Multi Axle)",
+            "size": "32 × 8 × 8–9 ft",
+            "payload": "14–18 tonnes",
+            "volume": "Approx. 2,048–2,304 CFT",
+            "use": "Heavy and high-volume cargo",
+            "imageSrc": "/imahetrack/smallcommercial11.jpg"
+          }
+        ]
+      }
+    ]
+  },
+
+
+  
+  "containerTrailers": {
+    "title": "Container trailers and semi-trailers",
+    "bannerImage": "/imahetrack/smollbaner.png",
+    "tableData": [
+      { "type": "20-ft container trailer", "space": "20 × 8 × 8.5 ft", "payload": "15–24 tonnes" },
+      { "type": "40-ft container trailer", "space": "40 × 8 × 8.5 ft", "payload": "20–28 tonnes" },
+      { "type": "40-ft High Cube trailer", "space": "40 × 8 × 9.5 ft", "payload": "20–28 tonnes" },
+      { "type": "20-ft flatbed trailer", "space": "20 × 8 ft platform", "payload": "15–25 tonnes" },
+      { "type": "40-ft flatbed trailer", "space": "40 × 8 ft platform", "payload": "20–30 tonnes" },
+      { "type": "40-ft box trailer", "space": "40 × 7.5 × 9.5 ft", "payload": "20–25 tonnes" },
+      { "type": "Curtain-side trailer", "space": "40 × 7.5 × 9.5 ft", "payload": "20–25 tonnes" }
+    ],
+    "importantNote": "Important container distinction: The dimensions and maximum payload of the ISO container are different from the permitted payload of the complete truck and trailer combination. Road axle-load limits, vehicle registration and route restrictions determine the actual permitted cargo.",
+    "contactText": "Contact us for Container Trailer Enquiries",
+    "contactLink": "/contact"
   }
+
+
+
 
 
  

@@ -1,0 +1,84 @@
+{
+  "projectLogistics": {
+    "pageTitle": "Domestic & International Project Logistics Services",
+    "companyName": "Continental Freight India Pvt. Ltd.",
+    "introParagraphs": [
+      "Continental Freight India Pvt. Ltd. provides comprehensive Domestic and International Project Logistics solutions for complex, oversized, heavy-lift and specialised cargo movements. We manage project cargo transportation with proper planning, coordination and execution to ensure safe, reliable and timely delivery from the point of origin to the final destination.",
+      "Our project logistics solutions are designed for infrastructure development, power plants, oil and gas, renewable energy, construction, manufacturing, engineering and other industrial sectors.",
+      "We coordinate the complete logistics process, including cargo planning, route surveys, special equipment arrangements, lifting operations, transportation, port handling, customs clearance and final delivery."
+    ],
+    "sectionTitle": "Our Project Logistics Services",
+    "sectionBanner": "/domestic/domesticbaner1.png",
+    "services": [
+      { "title": "Heavy Lift & Over-Dimensional Cargo (ODC)", "description": "Transportation of oversized and heavy cargo requiring specialised lifting equipment, hydraulic trailers, route planning and safe handling arrangements." },
+      { "title": "Industrial Project Cargo", "description": "Complete logistics support for industrial plants, factories, manufacturing units, production lines and infrastructure projects." },
+      { "title": "Oil & Gas Project Logistics", "description": "Transportation and handling of oil and gas equipment, drilling machinery, pipelines, pressure vessels, tanks and industrial components." },
+      { "title": "Power Plant & Energy Projects", "description": "Logistics solutions for power generation equipment, transformers, turbines, boilers, generators and other power plant machinery." },
+      { "title": "Wind Energy & Solar Projects", "description": "Specialised transportation of wind turbine blades, towers, nacelles, solar panels, mounting structures and renewable energy equipment." },
+      { "title": "Heavy Machinery Transportation", "description": "Movement of construction equipment, mining machinery, excavators, cranes, bulldozers and other heavy industrial equipment." },
+      { "title": "Break Bulk & Ro-Ro Shipments", "description": "International and domestic transportation of oversized cargo, machinery, vehicles and project equipment through suitable shipping arrangements." },
+      { "title": "Multimodal Project Transportation", "description": "Integrated movement of project cargo using sea, air, road and rail transportation depending on cargo dimensions, weight, destination and delivery requirements." },
+      { "title": "Port Handling & Cargo Operations", "description": "Coordination of loading, unloading, crane handling, lifting, lashing, securing, stuffing and de-stuffing operations." },
+      { "title": "Door-to-Door Project Cargo Delivery", "description": "End-to-end logistics coordination from the supplier's premises to the project site, including transportation, customs clearance and delivery arrangements." }
+    ],
+    "photoGallery": {
+      "title": "Project Cargo Operations – Photographs",
+      "items": [
+        { "title": "Heavy Lift Operations", "imageSrc": "/domestic/domesticimahe5.jpg" },
+        { "title": "ODC Transportation", "imageSrc": "/domestic/domesticimahe2.jpg" },
+        { "title": "Windmill Logistics", "imageSrc": "/domestic/domesticimahe.jpg" },
+        { "title": "Transformer Transportation", "imageSrc": "/domestic/domesticimahe3.jpg" },
+        { "title": "Break Bulk Shipments", "imageSrc": "/domestic/domesticimahe4.jpg" },
+        { "title": "Port Cargo Handling", "imageSrc": "/domestic/domesticimahe1.jpg" }
+      ]
+    },
+    "industries": {
+      "title": "Industries We Serve",
+      "items": [
+        "Oil, Gas & Petrochemical Industries",
+        "Power Generation & Energy",
+        "Renewable Energy & Wind Power",
+        "Infrastructure & Construction",
+        "Steel & Metal Industries",
+        "Cement & Mining Industries",
+        "Automotive & Manufacturing",
+        "Engineering & Industrial Machinery",
+        "Railway & Metro Projects",
+        "Water Treatment & Infrastructure"
+      ]
+    },
+    "process": {
+      "title": "Our Project Logistics Process",
+      "steps": [
+        { "title": "Project Assessment", "desc": "Understanding cargo dimensions, gross weight, origin, destination and delivery requirements." },
+        { "title": "Route Survey & Planning", "desc": "Evaluating suitable routes, road restrictions, clearances and transportation feasibility." },
+        { "title": "Equipment & Resource Arrangement", "desc": "Arranging suitable trailers, cranes, lifting equipment, vessels and handling resources." },
+        { "title": "Cargo Handling & Transportation", "desc": "Coordinating cargo loading, securing, movement and shipment operations." },
+        { "title": "Customs & Documentation", "desc": "Coordinating applicable customs clearance, shipping documentation and regulatory formalities." },
+        { "title": "Final Delivery", "desc": "Coordinating safe cargo delivery to the designated project site." }
+      ]
+    },
+    "whyChooseUs": {
+      "title": "Why Choose Continental Freight India Pvt. Ltd.?",
+      "items": [
+        "Domestic and international project logistics coordination.",
+        "Experienced logistics and operations coordination.",
+        "Customised transportation solutions.",
+        "Global freight forwarding network.",
+        "Heavy-lift and oversized cargo handling arrangements.",
+        "Integrated sea, air, road and rail solutions.",
+        "End-to-end shipment coordination.",
+        "Focus on safety, reliability and timely delivery."
+      ]
+    },
+    "commitment": {
+      "title": "Our Commitment",
+      "text": "At Continental Freight India Pvt. Ltd., we understand that every project cargo movement requires careful planning and professional execution. Our objective is to deliver reliable, cost-effective and customised logistics solutions for challenging cargo movements across India and international destinations."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "companyName": "Continental Freight India Pvt. Ltd.",
+      "address": "Office No. 314, Plot No. 68, Jaipuria Plaza, Second Floor, Block D, Sector 26, Noida, Gautam Buddha Nagar, Uttar Pradesh – 201301, India."
+    }
+  }
+}
