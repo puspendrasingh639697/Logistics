@@ -318,12 +318,12 @@ export default function Navbar() {
             />
 
             <div className="absolute top-full left-0 mt-2 w-[220px] bg-white text-gray-800 rounded shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 flex flex-col py-2 border-t-4 border-[#F28C28]">
-              <Link
-                href="/about/company-profile"
-                className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100"
-              >
-                Company Profile
-              </Link>
+             <Link
+  href="/about/company-profile"
+  className="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-50 hover:text-[#102A43] transition-colors"
+>
+  Company Profile
+</Link>
               <Link
                 href="/about/vision-mission"
                 className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100"

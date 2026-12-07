@@ -39,7 +39,7 @@ export default function TransportationWarehousePage() {
       </section>
 
       {/* 2. INTRO SECTION */}
-      <section className="w-full py-16 md:py-24 px-6 md:px-16 lg:px-24">
+      {/* <section className="w-full py-16 md:py-24 px-6 md:px-16 lg:px-24">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-6 text-[#102A43]">
             Continental Freight India Pvt. Ltd. – Warehousing Solutions in India & Overseas
@@ -53,10 +53,25 @@ export default function TransportationWarehousePage() {
             </p>
           </div>
         </div>
-      </section>
+      </section> */}
+      <section className="w-full pt-8 pb-16 md:pt-12 md:pb-24 px-4 md:px-8 lg:px-12">
+  <div className="max-w-7xl mx-auto text-left">
+    <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-5 text-[#102A43] leading-snug">
+      Continental Freight India Pvt. Ltd. – Warehousing Solutions in India & Overseas
+    </h2>
+    <div className="space-y-4 text-[#526477] text-base md:text-[17px] leading-relaxed text-justify">
+      <p>
+        Continental Freight India Pvt. Ltd. provides comprehensive warehousing and distribution solutions across India and international locations through its logistics network and overseas partners. We offer flexible, secure, and cost-effective storage solutions for importers, exporters, manufacturers, traders, and businesses across different industries.
+      </p>
+      <p>
+        Our warehouse services are designed to ensure safe cargo storage, efficient inventory management, timely order processing, and smooth distribution from origin to final destination.
+      </p>
+    </div>
+  </div>
+</section>
 
       {/* 3. OUR WAREHOUSE SERVICES */}
-      <section className="w-full bg-slate-50 py-16 md:py-24 px-6 md:px-16 lg:px-24">
+      {/* <section className="w-full bg-slate-50 py-16 md:py-24 px-6 md:px-16 lg:px-24">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-[#102A43]">
@@ -77,7 +92,51 @@ export default function TransportationWarehousePage() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
+
+      <section className="w-full bg-slate-50 pt-6 pb-16 md:pt-8 md:pb-24 px-4 md:px-8 lg:px-12 overflow-hidden">
+  <div className="max-w-7xl mx-auto">
+    
+    {/* Heading Center Align */}
+    <div className="mb-10 w-full text-center flex flex-col items-center">
+      <div className="w-16 h-1.5 bg-[#102A43] mb-4"></div>
+      <h2 className="text-3xl md:text-4xl font-bold text-[#102A43]">
+        {warehouseData.warehouseServices.title}
+      </h2>
+    </div>
+
+    {/* Cards Grid - Size Optimized */}
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6">
+      {warehouseData.warehouseServices.items.map((service, index) => (
+        <div 
+          key={index} 
+          className="bg-white rounded-xl shadow-[0_4px_20px_rgb(0,0,0,0.06)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] transition-all duration-300 border border-gray-100 overflow-hidden flex flex-col group h-full"
+        >
+          {/* Image Container (Fixed Height) */}
+          <div className="relative w-full h-48 bg-gray-50 overflow-hidden shrink-0">
+            <Image 
+              src={service.imageSrc} 
+              alt={service.title} 
+              fill 
+              className="object-cover transition-transform duration-500 group-hover:scale-105" 
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" 
+            />
+          </div>
+          
+          {/* Content Area (Flexible Height) */}
+          <div className="p-5 flex flex-col flex-1">
+            <h3 className="text-lg font-bold mb-2 text-[#102A43] leading-snug">
+              {service.title}
+            </h3>
+            <p className="text-[#526477] text-sm leading-relaxed flex-1">
+              {service.description}
+            </p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
 
       {/* 4. WAREHOUSING NETWORK (NEW SECTION) */}
       <section className="w-full py-16 md:py-24 px-6 md:px-16 lg:px-24">

@@ -1,160 +1,203 @@
 {
   "hero": {
-    "title": "E-Commerce Logistics and Fulfilment",
-    "subtitle": "Expand globally, sell seamlessly, fulfil anywhere.",
-    "imageSrc": "/blog2.webp"
-  },
-  "about": {
-    "title": "About FSL Shop Easy",
+    "title": "E-Commerce Logistics & Fulfilment Services",
+    "subtitle": "Continental Freight India Pvt. Ltd.",
+    "imageSrc": "/ecomars/ecobaner.png",
     "paragraphs": [
-      "Whether you’re an Indian brand expanding into the Middle East, a global label growing across the GCC, or a marketplace seller entering new markets, FSL Shop Easy provides a seamless gateway to international e-commerce.",
-      "Backed by the Freight Systems Group legacy and operating from Dubai’s premier e-commerce facility, we simplify global expansion with integrated logistics, fulfilment, and specialized Sea-Air solutions that balance speed and cost efficiency. By reducing sourcing lead times, optimizing inventory cycles, and lowering transportation costs, we help businesses scale confidently across borders."
+      "At Continental Freight India Pvt. Ltd., we provide comprehensive E-Commerce Logistics and Fulfilment Solutions designed to help online businesses manage their supply chains efficiently. We support e-commerce sellers, online retailers, manufacturers, distributors, marketplaces and growing brands with integrated logistics solutions.",
+      "From order processing and inventory management to warehousing, packaging, transportation and final delivery, we help streamline the entire fulfilment process.",
+      "Our objective is to simplify e-commerce operations, reduce logistics costs, improve delivery performance and provide a seamless experience for businesses and their customers."
     ]
   },
-  "keyAdvantages": {
-    "title": "Key Advantages",
-    "list": [
-      "Faster access to markets across the GCC, India, Africa, Europe, the UK, and the USA",
-      "Support for multi-market and marketplace growth",
-      "Simplified regulatory and compliance processes",
-      "Flexible and scalable fulfilment infrastructure that grows with your business",
-      "Optimized logistics costs through innovative Sea-Air solutions",
-      "End-to-end visibility and operational control from origin to delivery"
+  "additionalPictures": {
+    "title": "Additional pictures for website sections",
+    "items": [
+      {
+        "title": "Warehousing & Storage",
+        "imageSrc": "/ecomars/ecoimage1.jpg"
+      },
+      {
+        "title": "Order Processing & Packing",
+        "imageSrc": "/ecomars/ecoimage3.jpg"
+      },
+      {
+        "title": "Last-Mile Delivery",
+        "imageSrc": "/ecomars/ecoimage.jpg"
+      },
+      {
+        "title": "Inventory Management",
+        "imageSrc": "/ecomars/ecoimage5.jpg"
+      },
+      {
+        "title": "Returns & Reverse Logistics",
+        "imageSrc": "/ecomars/ecoimage4.jpg"
+      },
+      {
+        "title": "International E-Commerce Shipping",
+        "imageSrc": "/ecomars/ecoimage2.jpg"
+      }
     ]
+  },
+  "contactDetails": {
+    "title": "Company contact details for website",
+    "companyName": "Continental Freight India Pvt. Ltd.",
+    "website": "www.continentalfreightindia.com",
+    "email": "info@continentalfreightindia.com",
+    "contact": "9311023813",
+    "address": "Office No. 314, Plot No. 68, Jaipuria Plaza, Second Floor, Block D, Sector 26, Noida, District: Gautam Buddha Nagar (U.P.) – 201301."
   },
   "services": {
-    "title": "Our E-Commerce Services",
-    "intro": "End-to-end capabilities from origin warehouse to doorstep delivery, across every market you sell in.",
-    "list": [
+    "title": "Our E-Commerce Logistics Services",
+    "items": [
       {
-        "title": "1. End-to-end Supply Chain",
-        "description": "FSL Shop Easy acts as your dedicated cross-border logistics partner, managing international shipments, regulatory documentation, and country-specific compliance across every market where you sell.",
-        "subPoints": [
-          "Air Freight — Speed-driven global shipments for time-sensitive cargo",
-          "Sea Freight — Cost-efficient international cargo movement at scale",
-          "Road Transport — Reliable regional connectivity and last-mile delivery",
-          "Customs Clearance — Smooth, compliant import and export handling",
-          "Door-to-Door Delivery — Complete shipment ownership from origin to destination"
+        "title": "1. Global E-Commerce Shipping",
+        "points": [
+          "International shipping solutions for online sellers.",
+          "Air freight and sea freight transportation.",
+          "Import and export shipment coordination.",
+          "International shipment tracking and visibility.",
+          "Customs clearance coordination.",
+          "Door-to-door delivery solutions."
         ]
       },
       {
-        "title": "2. Marketplace Enablement",
-        "description": "Get your brand live on the region’s top platforms. We manage end-to-end onboarding, account setup, API integration, and ongoing logistics support across:",
-        "subPoints": [
-          "Amazon | Noon | TikTok Shop | Namshi | Talabat | Trendyol | Walmart | Buy Mauzo (Africa) | Shopify | WooCommerce | Magento",
-          "Key Benefits: Faster time-to-market on major platforms",
-          "Integrated fulfilment synced with marketplace orders",
-          "Multi-platform management from a single partner",
-          "API connectivity with all leading e-commerce systems"
+        "title": "2. Warehousing & Storage Solutions",
+        "points": [
+          "Short-term and long-term storage facilities.",
+          "E-commerce inventory storage.",
+          "Goods receiving and verification.",
+          "Stock management and monitoring.",
+          "Warehouse handling and distribution.",
+          "Order-wise stock allocation."
         ]
       },
       {
-        "title": "3. Multi-Country Market Expansion",
-        "description": "Expanding into a new country requires local regulatory knowledge and an operational partner who knows the terrain. FSL Shop Easy provides full market entry support, including:",
-        "subPoints": [
-          "IOR / EOR (Importer / Exporter of Record) — We act as your legal entity on the ground",
-          "Regulatory & Market Entry Support — Navigate country-specific requirements with ease",
-          "Product Registration Assistance — Ensure your products meet local standards",
-          "Duty & Tax Advisory — Optimise landed costs across every market",
-          "Local and Cross-Border Distribution — Compliant movement from origin to shelf",
-          "Markets We Support: UAE | Saudi Arabia | Kuwait | Qatar | Bahrain | Oman | India | Kenya | Uganda | Rwanda | Congo | United Kingdom | Europe | USA | Canada | Australia | Singapore"
+        "title": "3. Order Processing & Fulfilment",
+        "points": [
+          "Order receiving and processing.",
+          "Picking and packing services.",
+          "Product labelling and barcode management.",
+          "Shipment preparation and dispatch.",
+          "Order consolidation.",
+          "Dispatch coordination and tracking."
         ]
       },
       {
-        "title": "4. Warehousing & Order Fulfilment",
-        "description": "Our network of 6+ strategically located warehouses across the Free Zone and Mainland Dubai, plus global locations, ensures your inventory is always where it needs to be.",
-        "subPoints": [
-          "Fulfillment Locations Include: UAE (Free Zone & Mainland) | Saudi Arabia | India | USA | Canada | UK | Europe | China | Singapore | Qatar | Kuwait | Bahrain | Oman | Australia",
-          "Secure Inventory Storage — Flexible, TAPA-compliant storage across multiple locations",
-          "Pick, Pack & Dispatch — Fast, accurate order processing for every SKU",
-          "B2B & B2C Order Fulfilment — Seamless handling regardless of order volume or channel",
-          "Returns & Reverse Logistics — Efficient returns management, inspection, and repackaging"
+        "title": "4. Last-Mile Delivery Solutions",
+        "points": [
+          "Doorstep delivery coordination.",
+          "Domestic transportation support.",
+          "Delivery scheduling.",
+          "Shipment tracking.",
+          "Delivery confirmation.",
+          "Distribution management."
         ]
       },
       {
-        "title": "5. Omnichannel Fulfilment",
-        "description": "Modern e-commerce doesn’t happen on a single channel. Our omnichannel solutions unify inventory and fulfilment across all platforms and storefronts, whether customers buy on Noon, walk into a retail store, or order via your website.",
-        "subPoints": [
-          "Unified inventory management across all channels",
-          "Online and offline order fulfilment",
-          "Retail store replenishment",
-          "Click & Collect and Ship-from-Store logistics",
-          "Multi-channel delivery coordination"
+        "title": "5. Inventory Management",
+        "points": [
+          "Real-time inventory monitoring where supported by the system.",
+          "Stock reconciliation.",
+          "Inventory reporting.",
+          "Inward and outward stock management.",
+          "Reorder planning support.",
+          "Inventory accuracy and control."
         ]
       },
       {
-        "title": "6. Compliance & Documentation",
-        "description": "Cross-border e-commerce involves a maze of customs documentation and country-specific requirements. FSL Shop Easy manages it all so your shipments never get delayed.",
-        "subPoints": [
-          "Customs documentation preparation",
-          "Import and export compliance management",
-          "Product and regulatory verification",
-          "Duty and tax coordination",
-          "Licensing and compliance support"
+        "title": "6. Returns & Reverse Logistics",
+        "points": [
+          "Customer return shipment coordination.",
+          "Reverse transportation.",
+          "Returned goods receiving.",
+          "Product inspection and sorting.",
+          "Return-to-warehouse coordination.",
+          "Re-dispatch and replacement shipment support."
+        ]
+      },
+      {
+        "title": "7. Multi-Channel E-Commerce Fulfilment",
+        "points": [
+          "Fulfilment support for multiple online sales channels.",
+          "Marketplace order coordination.",
+          "Direct-to-customer shipment handling.",
+          "B2B and B2C distribution.",
+          "Centralised inventory coordination.",
+          "Integrated shipping and delivery support."
         ]
       }
     ]
   },
-  "whyFSL": {
-    "title": "Why FSL Shop Easy",
-    "intro": "Backed by the strength and global infrastructure of Freight Systems Group, FSL Shop Easy enables brands, marketplaces, and retailers to scale e-commerce operations seamlessly across international markets.",
+  "process": {
+    "title": "How Our E-Commerce Fulfilment Process Works",
+    "steps": [
+      {
+        "step": "1",
+        "title": "Order Received",
+        "desc": "Receive customer orders through the seller's sales channels."
+      },
+      {
+        "step": "2",
+        "title": "Inventory Verification",
+        "desc": "Check product availability and stock records."
+      },
+      {
+        "step": "3",
+        "title": "Picking & Packing",
+        "desc": "Pick products and prepare them for safe transportation."
+      },
+      {
+        "step": "4",
+        "title": "Labelling & Documentation",
+        "desc": "Prepare shipping labels and required documents."
+      },
+      {
+        "step": "5",
+        "title": "Shipment Dispatch",
+        "desc": "Arrange transportation through suitable logistics channels."
+      },
+      {
+        "step": "6",
+        "title": "Tracking & Delivery",
+        "desc": "Monitor shipments and coordinate final delivery."
+      },
+      {
+        "step": "7",
+        "title": "Returns Management",
+        "desc": "Coordinate reverse logistics wherever required."
+      }
+    ]
+  },
+  "industries": {
+    "title": "Industries We Serve",
+    "items": [
+      "Online Retail & Fashion",
+      "Electronics & Mobile Accessories",
+      "Consumer Goods & Lifestyle Products",
+      "Healthcare & Medical Supplies",
+      "Beauty & Personal Care",
+      "Home & Kitchen Products",
+      "Automotive Accessories",
+      "Industrial Products",
+      "FMCG & General Merchandise"
+    ]
+  },
+  "whyChooseUs": {
+    "title": "Why Choose Continental Freight India Pvt. Ltd.?",
     "points": [
-      "35+ years of global logistics and supply chain expertise",
-      "Strategic presence across 6 continents with an extensive partner and distribution network",
-      "350+ global destinations served through integrated freight, fulfilment, customs, and last-mile delivery",
-      "35 million+ sq. ft. of warehousing and fulfilment infrastructure supporting B2B and B2C worldwide",
-      "Specialised Sea-Air solutions combining ocean freight costs with air freight speed — reducing lead times and significantly lowering logistics costs",
-      "Dedicated fulfilment centres in Gurgaon (India), Ahmedabad (India), Dubai (UAE), Saudi Arabia, China, and the USA",
-      "End-to-end cross-border enablement including marketplace onboarding, IOR/EOR, compliance, warehousing, fulfilment, and returns",
-      "Single-window global commerce to enter, store, fulfil, and distribute across GCC, India, Africa, Europe, the UK, North America, and Asia through one trusted partner",
-      "Technology-driven operations with seamless API integrations, inventory visibility, order management, and real-time tracking across all channels"
+      "Integrated logistics and fulfilment support.",
+      "Domestic and international shipping coordination.",
+      "Cost-effective logistics planning.",
+      "Professional shipment documentation support.",
+      "Warehousing and inventory coordination.",
+      "Reliable global freight network.",
+      "End-to-end supply chain assistance.",
+      "Dedicated customer support."
     ]
   },
-  "whoWeServe": {
-    "title": "Who We Serve",
-    "intro": "Built for every business model from emerging D2C brands to established retail chains and global manufacturers.",
-    "list": [
-      "D2C Brands", "Marketplace Sellers", "Manufacturers", "Retail Chains", 
-      "Fashion & Apparel", "Beauty & Cosmetics", "Consumer Electronics", 
-      "Home & Furniture", "FMCG & Food Products", "Health & Wellness Brands"
-    ]
-  },
-  "network": {
-    "title": "Fulfilment & Distribution Network",
-    "intro": "Expand into new markets without setting up local infrastructure. IOR/EOR services, product registration, regulatory compliance, duty & tax advisory, and local distribution are all handled for you.",
-    "paragraph": "Our strategically located fulfilment centres and distribution network enable seamless inventory positioning, faster order processing, and efficient last-mile delivery across key global markets.",
-    "regions": [
-      { "region": "GCC", "desc": "United Arab Emirates (UAE), Saudi Arabia, Kuwait, Qatar, Bahrain, and Oman" },
-      { "region": "India", "desc": "Dedicated e-commerce fulfilment centres in Gurgaon and Ahmedabad" },
-      { "region": "Africa", "desc": "Kenya, Uganda, Rwanda, and the Democratic Republic of the Congo" },
-      { "region": "Europe & UK", "desc": "United Kingdom and major European markets" },
-      { "region": "North America", "desc": "United States and Canada" },
-      { "region": "Asia-Pacific", "desc": "China, Singapore, and Australia" }
-    ]
-  },
-  "technology": {
-    "title": "Technology-Driven E-Commerce Operations",
-    "intro": "Seamless integrations, real-time visibility, and intelligent automation across every sales channel and marketplace.",
-    "list": [
-      "OMS Integration – Unified order management across all sales channels and marketplaces.",
-      "WMS Integration – Real-time warehouse and inventory management for improved operational efficiency.",
-      "API Connectivity – Seamless integration with leading e-commerce platforms, marketplaces, and business systems.",
-      "Marketplace Integration – Direct connectivity with Amazon, Noon, Shopify, WooCommerce, Magento, and other major platforms.",
-      "Real-Time Inventory Visibility – Live inventory tracking across warehouses and fulfilment centres.",
-      "Order Tracking – End-to-end shipment visibility from order dispatch to final delivery.",
-      "Returns Management – Streamlined returns processing, inspection, repackaging, and restocking.",
-      "Business Intelligence Dashboards – Actionable insights through performance analytics and operational reporting."
-    ]
-  },
-  "faqs": [
-    { "question": "Q: What is e-commerce fulfilment?", "answer": "E-commerce fulfilment is the process of receiving, storing, picking, packing, and shipping orders to customers. It also includes managing returns and inventory." },
-    { "question": "Q: Does FSL Shop Easy offer cross-border logistics to India?", "answer": "Yes, we offer comprehensive cross-border logistics to India, including customs clearance, warehousing, and last-mile delivery." },
-    { "question": "Q: Which marketplaces can FSL Shop Easy onboard my brand onto?", "answer": "We can onboard your brand onto major platforms like Amazon, Noon, TikTok Shop, Namshi, Talabat, Trendyol, Walmart, Shopify, WooCommerce, Magento, and more." },
-    { "question": "Q: What is an Importer of Record (IOR), and do I need one?", "answer": "An IOR is a legal entity responsible for ensuring imported goods comply with local regulations and paying duties. If you are shipping into a new country, you likely need one. We can act as your IOR." },
-    { "question": "Q: Does FSL Shop Easy handle returns and reverse logistics?", "answer": "Yes, we manage returns processing, inspection, repackaging, and restocking to ensure a smooth reverse logistics process." },
-    { "question": "Q: Which countries does the FSL Shop Easy service?", "answer": "We serve the GCC (UAE, Saudi Arabia, etc.), India, Africa (Kenya, Uganda, etc.), Europe, UK, USA, Canada, Australia, Singapore, and China." },
-    { "question": "Q: How do I get started with FSL Shop Easy?", "answer": "Simply contact our e-commerce specialists via our contact page. We will discuss your requirements and create a customized plan." },
-    { "question": "Q: What is Order Fulfilment?", "answer": "Order fulfilment is the complete process from when a customer places an order to when they receive it. It includes picking, packing, and shipping." },
-    { "question": "Q: What is the order fulfilment process?", "answer": "The process includes: Receiving inventory, storing it, picking items for orders, packing them securely, shipping them via carriers, and handling any returns." }
-  ]
+  "commitment": {
+    "title": "Our Commitment",
+    "text": "At Continental Freight India Pvt. Ltd., we understand that successful e-commerce businesses depend on reliable logistics, accurate order fulfilment and timely deliveries. We work to provide efficient, flexible and scalable logistics solutions that help businesses grow in domestic and international markets.",
+    "tagline": "Continental Freight India Pvt. Ltd. – Your Trusted Partner in International Trade & Business Solutions."
+  }
 }
