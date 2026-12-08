@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Image from 'next/image';
-import contractData from '@/app/contractLogisticsData.json'; // Path check kar lena
+import contractData from '@/app/contractLogisticsData.json'; 
 
 export default function ContractLogisticsPage() {
   const data = contractData;
