@@ -40,7 +40,7 @@ export default function ContactSection() {
         
         {/* Background Image - Next.js Image for optimization */}
         <Image
-          src="/ecomars/conactusbaner.png"
+          src="/ecomars/imageabout1.jpeg"
           alt="Contact Us - Continental Freight India Pvt Ltd"
           fill
           priority

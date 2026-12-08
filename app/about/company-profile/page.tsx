@@ -6,31 +6,30 @@ export default function CompanyProfile() {
   return (
     <div className="w-full bg-white font-sans text-[#102A43]">
       
-      {/* 1. HERO BANNER SECTION */}
-      {/* Navbar ke peeche white gap na aaye, isliye padding (pt-20) use ki hai */}
-      <section className="relative w-full h-[400px] md:h-[500px] overflow-hidden pt-20 md:pt-24">
-        <div className="absolute inset-0 z-0">
-          <Image
-            src="/ecomars/imageabout.jpeg"
-            alt="About Continental Freight Banner"
-            fill
-            className="object-cover object-center"
-            priority
-          />
-          {/* Dark Overlay for text readability */}
-          <div className="absolute inset-0 bg-[#102A43]/60"></div>
-        </div>
-        
-        {/* Text Content */}
-        <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-4 max-w-4xl mx-auto pb-10">
-          <h1 className="text-3xl md:text-5xl font-bold text-white mb-4 drop-shadow-lg">
-            About Continental Freight India Pvt. Ltd.
-          </h1>
-          <p className="text-lg md:text-xl text-[#F28C28] font-semibold tracking-wide drop-shadow-md">
-            Your Trusted Partner in International Trade & Business Solutions
-          </p>
-        </div>
-      </section>
+   <section className="relative w-full h-[460px] md:h-[560px] bg-[#102A43] pt-20 md:pt-24 overflow-hidden">
+  {/* Image sirf navbar ke niche wale hisse mein rahegi */}
+  <div className="relative w-full h-full">
+    <Image
+      src="/ecomars/aboutbaner.png"
+      alt="About Continental Freight Banner"
+      fill
+      className="object-cover object-[center_20%]"
+      priority
+    />
+    {/* Left-to-right gradient taaki left side ka text clearly read ho */}
+    <div className="absolute inset-0 bg-gradient-to-r from-[#102A43]/85 via-[#102A43]/55 to-[#102A43]/30"></div>
+
+    {/* Text Content - Left Aligned */}
+    <div className="relative z-10 h-full flex flex-col items-start justify-center text-left px-6 md:px-12 max-w-6xl mx-auto">
+      <h1 className="text-3xl md:text-5xl font-bold text-white mb-4 max-w-2xl drop-shadow-lg">
+        About Continental Freight India Pvt. Ltd.
+      </h1>
+      <p className="text-lg md:text-xl text-[#F28C28] font-semibold tracking-wide max-w-xl drop-shadow-md">
+        Your Trusted Partner in International Trade & Business Solutions
+      </p>
+    </div>
+  </div>
+</section>
 
     <section className="w-full pt-8 pb-12 px-6 md:px-12 lg:px-20">
   <div className="w-full text-left">
@@ -102,7 +101,7 @@ export default function CompanyProfile() {
         <div className="relative z-10 flex items-center gap-4 mb-6">
           <div className="w-16 h-16 rounded-full bg-[#E6EEF5] flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform duration-300 overflow-hidden shrink-0">
             <Image
-              src="/ecomars/targeting.png"
+              src="/ecomars/imageabout1.jpeg"
               alt="Vision Icon"
               width={36}
               height={36}
