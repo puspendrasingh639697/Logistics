@@ -109,7 +109,7 @@ export default function LCLContent() {
 
         <div className="bg-white rounded-sm shadow-sm overflow-hidden border border-gray-100">
           <div className="relative w-full h-48">
-            <Image src="/fragile.jpeg" alt="LCL cargo stuffing process" fill className="object-cover" />
+            <Image src="/ecomars/faltukaam.jpeg" alt="LCL cargo stuffing process" fill className="object-cover" />
           </div>
           <div className="p-5">
             <h3 className="text-lg font-bold text-[#102A43] mb-2">Fragile & Special Cargo</h3>
@@ -131,7 +131,7 @@ export default function LCLContent() {
             </div>
           </div>
          <div className="px-5 pb-5 mt-auto">
-  <span className="block w-full text-center px-4 py-2.5 text-xs font-semibold text-white bg-[#102A43] rounded hover:bg-[#071537] transition-colors cursor-pointer">
+  <span className="block w-full text-center px-4 py-2.5 text-xs font-semibold text-white bg[#102A43] rounded hover:bg-[#071537] transition-colors cursor-pointer">
     More
   </span>
 </div>

@@ -11,7 +11,7 @@ export default function CompanyProfile() {
       <section className="relative w-full h-[400px] md:h-[500px] overflow-hidden pt-20 md:pt-24">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/ecomars/aboutbaner.png"
+            src="/ecomars/imageabout.jpeg"
             alt="About Continental Freight Banner"
             fill
             className="object-cover object-center"
@@ -204,3 +204,5 @@ export default function CompanyProfile() {
     </div>
   );
 }
+
+

@@ -223,7 +223,7 @@ export default function Home() {
                   <Image src="/pala.webp" alt="Road Freight" fill className="object-cover" sizes="(max-width: 640px) 120px, (max-width: 1024px) 50vw, 25vw" />
                 </div>
                 <div className="flex-1 min-w-0 flex flex-col justify-center">
-                  <h3 className="font-bold text-base sm:text-lg text-black truncate">Road Freight</h3>
+                  <h3 className="font-bold text-base sm:text-lg text-black truncate">Rail Network</h3>
                   <p className="text-xs text-black mt-1">On Time. Every Time.</p>
                   <div className="mt-2 w-6 h-6 bg-blue-800 rounded-full flex items-center justify-center group-hover:bg-[#F28C28] transition-colors shrink-0">
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-3 h-3 text-white group-hover:text-white"><path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
