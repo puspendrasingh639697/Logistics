@@ -269,20 +269,25 @@ export default function FCLFreightPage() {
   </div>
 </section>
 
-<section className="w-full bg-white pt-0 pb-16 md:pb-24 px-6 md:px-12 lg:px-20 -mt-10 md:-mt-16">
-  <div className="max-w-7xl mx-auto text-center">
-    <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#102A43]">
-      {fclData.future.title}
-    </h2>
-    <p className="text-slate-700 text-base md:text-[17px] leading-relaxed mb-12 max-w-3xl mx-auto">
-      {fclData.future.intro}
-    </p>
+<section className="w-full bg-white pt-0 pb-16 md:pb-24 -mt-10 md:-mt-16">
+  <div className="w-full">
+    
+    {/* Intro Heading & Text - Center aligned with padding so text doesn't touch edges */}
+    <div className="text-center mb-12 px-4 md:px-12">
+      <h2 className="text-3xl md:text-5xl font-bold mb-4 text-[#102A43]">
+        {fclData.future.title}
+      </h2>
+      <p className="text-slate-700 text-base md:text-[17px] leading-relaxed max-w-4xl mx-auto">
+        {fclData.future.intro}
+      </p>
+    </div>
 
-    <div className="mb-16 relative">
+    {/* Slider Section - Full width, images bigger height */}
+    <div className="mb-16 relative w-full">
       <Suspense fallback={<div className="w-full h-64 rounded-md bg-slate-100" />}>
         <Swiper
           modules={[Navigation, Pagination, Autoplay]}
-          spaceBetween={20}
+          spaceBetween={10} // Space between slides thoda kam kiya taaki images badi lage
           slidesPerView={1}
           navigation
           pagination={{ clickable: true }}
@@ -292,11 +297,12 @@ export default function FCLFreightPage() {
             768: { slidesPerView: 3 },
             1024: { slidesPerView: 4 },
           }}
-          className="pb-12"
+          className="pb-12 w-full"
         >
           {fclData.future.images.map((img, index) => (
             <SwiperSlide key={index}>
-              <div className="relative w-full h-56 md:h-64 rounded-md overflow-hidden shadow-md border border-gray-100 group">
+              {/* Image height badhayi (h-72 md:h-[400px]) taaki badi dikhe */}
+              <div className="relative w-full h-64 sm:h-72 md:h-[400px] overflow-hidden shadow-md group">
                 <Image
                   src={img}
                   alt={`FCL Door-to-Door Shipping ${index + 1}`}
@@ -311,26 +317,84 @@ export default function FCLFreightPage() {
       </Suspense>
     </div>
 
-    <h3 className="text-2xl md:text-3xl font-bold mb-10 text-[#102A43]">
-      {fclData.future.processHeading}
-    </h3>
-
-    <div className="grid grid-cols-1 md:grid-cols-4 gap-6 text-left">
-      {fclData.future.steps.map((step, index) => (
-        <div
-          key={index}
-          className="bg-white p-8 rounded-xl shadow-sm border border-gray-100 flex flex-col items-start"
-        >
-          <span className="text-sm font-bold text-white bg-[#102A43] w-8 h-8 flex items-center justify-center rounded-full mb-4">
-            {index + 1}
-          </span>
-          <h4 className="text-xl font-bold mb-3 text-[#102A43]">{step.title}</h4>
-          <p className="text-slate-700 text-[15px] leading-relaxed">
-            {step.paragraph}
-          </p>
-        </div>
-      ))}
+    {/* Process Section - Padding added here so text doesn't touch edges */}
+    <div className="text-center mb-10 px-4 md:px-12">
+      <h3 className="text-2xl md:text-4xl font-bold text-[#102A43]">
+        {fclData.future.processHeading}
+      </h3>
     </div>
+
+   {/* Flexbox use kiya taaki 7th card ke baad wala gap center mein aaye */}
+<div className="flex flex-wrap justify-center gap-6 w-full px-4 md:px-12">
+  {[
+    { 
+      img: "/ecomars/export.png", 
+      title: "Export", 
+      paragraph: "Comprehensive export logistics and documentation solutions." 
+    },
+    { 
+      img: "/ecomars/journey.png", 
+      title: "Journey", 
+      paragraph: "End-to-end tracking and management of your cargo's journey." 
+    },
+    { 
+      img: "/ecomars/loading.png", 
+      title: "Loading", 
+      paragraph: "Efficient and secure loading processes for all cargo types." 
+    },
+    { 
+      img: "/ecomars/pickup-truck.png", 
+      title: "Pickup Truck", 
+      paragraph: "Reliable first-mile pickup services right from your doorstep." 
+    },
+    { 
+      img: "/ecomars/ports.png", 
+      title: "Ports", 
+      paragraph: "Seamless port handling and customs clearance procedures." 
+    }, 
+    { 
+      img: "/ecomars/prioritization.png", 
+      title: "Prioritization", 
+      paragraph: "Strategic prioritization to meet your critical delivery timelines." 
+    },
+    { 
+      img: "/ecomars/targeting.png", 
+      title: "Targeting", 
+      paragraph: "Precision targeting for optimized routing and reduced transit times." 
+    }
+  ].map((step, index) => (
+    <div
+      key={index}
+      // 1. Background color ko dark navy (#102A43) kar diya
+      // 2. Border ko hata kar shadow thoda dark kiya
+      className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-[#102A43] rounded-sm shadow-lg shadow-[#102A43]/20 flex flex-col items-start overflow-hidden group border border-slate-700"
+    >
+      {/* Image Container */}
+      {/* Image ka background bhi thoda dark kiya taaki icons blend ho */}
+      <div className="relative w-full h-48 md:h-56 overflow-hidden bg-slate-800/50"> 
+        <Image
+          src={step.img}
+          alt={step.title}
+          fill
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+          // Icons ko white dikhane ke liye filter use kiya (agar aapke icons black hain toh)
+          // Agar aapke icons pehle se white hain toh 'invert' hata dein
+          className="object-contain p-4 transition-transform duration-500 group-hover:scale-110 invert opacity-80 group-hover:opacity-100" 
+        />
+       
+      </div>
+
+      {/* Text Content */}
+      {/* Text Color ko White aur border-top ko light slate kar diya */}
+      <div className="p-6 flex flex-col items-start border-t border-slate-700 w-full">
+        <h4 className="text-xl font-bold mb-2 text-white">{step.title}</h4>
+        <p className="text-slate-300 text-[15px] leading-relaxed">
+          {step.paragraph}
+        </p>
+      </div>
+    </div>
+  ))}
+</div>
   </div>
 </section>
 
@@ -401,10 +465,12 @@ export default function FCLFreightPage() {
 </div>
 </section>
 
-   <section className="w-full bg-white pt-0 pb-16 md:pb-24 px-6 md:px-12 lg:px-20 -mt-8 md:-mt-12">
-  <div className="max-w-8xl mx-auto">
+<section className="w-full bg-white pt-0 pb-16 md:pb-24 -mt-8 md:-mt-12">
+  
+  <div className="w-full mx-auto">
     
-    <div className="text-center mb-8">
+    {/* Text Heading & Intro */}
+    <div className="text-center mb-10 px-2 md:px-10">
       <h2 className="text-3xl md:text-4xl font-bold mb-3 text-[#102A43]">
         {fclData.operationsGallery.heading}
       </h2>
@@ -413,14 +479,15 @@ export default function FCLFreightPage() {
       </p>
     </div>
 
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    {/* Grid Section - Padding badha di hai (px-6 md:px-12) taaki screen ke kinaron se gap aaye */}
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 w-full px-6 md:px-14 lg:px-10">
       {fclData.operationsGallery.images.map((item, index) => (
         <div
           key={index}
-          className="group w-full rounded-lg overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300"
+          className="group w-full rounded-sm overflow-hidden border border-gray-100 shadow-sm hover:shadow-lg transition-all duration-300"
         >
-          {/* Image wrapper */}
-          <div className="relative w-full h-64 overflow-hidden">
+          {/* Image wrapper - Height aur badha di (h-80) taaki images badi dikhein */}
+          <div className="relative w-full h-64 md:h-80 overflow-hidden">
             <Image
               src={item.src}
               alt={item.title}
@@ -431,8 +498,8 @@ export default function FCLFreightPage() {
           </div>
 
           {/* Title BELOW image */}
-          <div className="px-5 py-4 bg-white">
-            <h3 className="text-[#102A43] text-lg font-semibold">
+          <div className="px-5 py-4 bg-[#102A43] ">
+            <h3 className="text-white text-lg font-semibold">
               {item.title}
             </h3>
           </div>
@@ -441,7 +508,8 @@ export default function FCLFreightPage() {
     </div>
   </div>
 </section>
-   <section className="w-full bg-white pt-0 pb-16 md:pb-24 px-4 md:px-8 lg:px-12 -mt-8 md:-mt-12">
+
+   <section className="w-full bg-white pt-0 pb-16 md:pb-24 px-4 md:px-8 lg:px-10 -mt-8 md:-mt-12">
   <div className="w-full text-left">
     <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center w-full">
       

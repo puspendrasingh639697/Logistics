@@ -257,6 +257,61 @@ export default function CustomsCompliancePage() {
                 Your Trusted Partner for Customs Clearance, DGFT Consultancy, FTA Benefits and International Freight Forwarding.
               </p>
             </div>
+           {/* CUSTOMS CLEARANCE GALLERY SECTION */}
+      <section className="w-full py-0 bg-white px-4">
+        {/* Container ko 50% width (max-w-4xl) diya hai */}
+        <div className="max-w-8xl mx-auto">
+          
+          {/* Heading */}
+          <h2 className="text-2xl md:text-3xl font-bold text-[#102A43] mb-6 pt-0 text-center">
+            Customs Clearance
+          </h2>
+
+          {/* Cards Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-0">
+            {[
+              { 
+                img: "/compliance/complain1.jpg", 
+                title: "Customs Clearance" 
+              },
+              { 
+                img: "/compliance/complain2.jpg", 
+                title: "DGFT Consultancy" 
+              },
+              { 
+                img: "/compliance/complain3.jpg", 
+                title: "FTA & Certificate of Origin" 
+              },
+              { 
+                img: "/compliance/complain.jpg", 
+                title: "Global Trade Solutions" 
+              }
+            ].map((item, index) => (
+              <div 
+                key={index} 
+                className="bg-[#102A43] rounded-sm shadow-sm border border-gray-100 overflow-hidden flex flex-col group hover:shadow-md transition-shadow"
+              >
+                <div className="relative w-full h-40 bg-gray-50 overflow-hidden">
+                  <Image
+                    src={item.img}
+                    alt={item.title}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
+                  />
+                </div>
+                <div className="p-3 text-center">
+                  <h3 className="text-sm font-bold text-white">
+                    {item.title}
+                  </h3>
+                </div>
+              </div>
+            ))}
+          </div>
+
+        </div>
+      </section>
+            
 
             {/* CONTACT US BOX */}
             <div className="bg-[#102A43] rounded-sm p-8 md:p-12 text-center text-white mt-0 shadow-xl">

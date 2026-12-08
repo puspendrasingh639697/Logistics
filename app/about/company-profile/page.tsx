@@ -90,41 +90,56 @@ export default function CompanyProfile() {
     </div>
   </div>
 </section>
-
-    <section className="w-full pt-12 pb-16 px-6 md:px-12 lg:px-20 bg-white">
+<section className="w-full py-14 md:py-20 px-6 md:px-12 lg:px-20 bg-white">
   <div className="w-full max-w-7xl mx-auto">
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
       
-      {/* Vision Card */}
-      <div className="group bg-white p-8 rounded-xl shadow-[0_4px_20px_rgb(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] border border-gray-100 hover:border-[#102A43]/30 transition-all duration-300 hover:-translate-y-1 cursor-pointer relative overflow-hidden">
+      {/* ================= VISION CARD ================= */}
+      <div className="group bg-white p-8 md:p-10 rounded-xl shadow-[0_4px_20px_rgb(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] border border-gray-100 hover:border-[#102A43]/30 transition-all duration-300 hover:-translate-y-1 relative overflow-hidden flex flex-col">
         
-        {/* Hover Background Effect (Optional) */}
-        <div className="absolute top-0 right-0 w-32 h-32 bg-[#F28C28]/5 rounded-bl-full -mr-16 -mt-16 transition-transform duration-500 group-hover:scale-150"></div>
+        <div className="absolute top-0 right-0 w-32 h-32 bg-[#102A43]/5 rounded-bl-full -mr-16 -mt-16 transition-transform duration-500 group-hover:scale-150"></div>
 
-        <h3 className="text-xl md:text-2xl font-bold text-[#102A43] mb-4 flex items-center gap-4 relative z-10">
-          <span className="w-12 h-12 rounded-full bg-[#F28C28] text-white flex items-center justify-center text-xl shadow-md group-hover:scale-110 transition-transform duration-300">
-            V
-          </span>
-          Our Vision
-        </h3>
-        <p className="text-[#526477] leading-relaxed text-justify relative z-10 text-base">
+        <div className="relative z-10 flex items-center gap-4 mb-6">
+          <div className="w-16 h-16 rounded-full bg-[#E6EEF5] flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform duration-300 overflow-hidden shrink-0">
+            <Image
+              src="/ecomars/targeting.png"
+              alt="Vision Icon"
+              width={36}
+              height={36}
+              className="object-contain"
+            />
+          </div>
+          <h3 className="text-2xl md:text-3xl font-bold text-[#102A43]">
+            Our Vision
+          </h3>
+        </div>
+
+        <p className="text-[#526477] leading-relaxed text-left md:text-justify relative z-10 text-base md:text-lg">
           To become a trusted global logistics partner by connecting businesses with international markets through innovative, reliable and customer-focused solutions.
         </p>
       </div>
 
-      {/* Mission Card */}
-      <div className="group bg-white p-8 rounded-xl shadow-[0_4px_20px_rgb(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] border border-gray-100 hover:border-[#102A43]/30 transition-all duration-300 hover:-translate-y-1 cursor-pointer relative overflow-hidden">
+      {/* ================= MISSION CARD ================= */}
+      <div className="group bg-white p-8 md:p-10 rounded-xl shadow-[0_4px_20px_rgb(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] border border-gray-100 hover:border-[#102A43]/30 transition-all duration-300 hover:-translate-y-1 relative overflow-hidden flex flex-col">
         
-        {/* Hover Background Effect (Optional) */}
         <div className="absolute top-0 right-0 w-32 h-32 bg-[#102A43]/5 rounded-bl-full -mr-16 -mt-16 transition-transform duration-500 group-hover:scale-150"></div>
 
-        <h3 className="text-xl md:text-2xl font-bold text-[#102A43] mb-4 flex items-center gap-4 relative z-10">
-          <span className="w-12 h-12 rounded-full bg-[#102A43] text-white flex items-center justify-center text-xl shadow-md group-hover:scale-110 transition-transform duration-300">
-            M
-          </span>
-          Our Mission
-        </h3>
-        <p className="text-[#526477] leading-relaxed text-justify relative z-10 text-base">
+        <div className="relative z-10 flex items-center gap-4 mb-6">
+          <div className="w-16 h-16 rounded-full bg-[#E6EEF5] flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform duration-300 overflow-hidden shrink-0">
+            <Image
+              src="/ecomars/mission.png"
+              alt="Mission Icon"
+              width={36}
+              height={36}
+              className="object-contain"
+            />
+          </div>
+          <h3 className="text-2xl md:text-3xl font-bold text-[#102A43]">
+            Our Mission
+          </h3>
+        </div>
+
+        <p className="text-[#526477] leading-relaxed text-left md:text-justify relative z-10 text-base md:text-lg">
           To provide integrated logistics and international trade services that help our customers reduce costs, improve efficiency and expand their business worldwide.
         </p>
       </div>

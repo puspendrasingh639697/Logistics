@@ -1,116 +1,81 @@
 "use client";
 
 import Image from "next/image";
+import { useState, useEffect } from "react";
+import { Player } from "@lottiefiles/react-lottie-player";
 
 export default function GlobalNetwork() {
+  const [animationData, setAnimationData] = useState<any>(null);
+
+  // Lottie JSON load kar rahe hain
+  useEffect(() => {
+    fetch('/ecomars/animation.json')
+      .then((res) => {
+        if (!res.ok) throw new Error("File not found");
+        return res.json();
+      })
+      .then((data) => setAnimationData(data))
+      .catch((err) => console.error("Lottie Load Error:", err));
+  }, []);
+
+  // Aapka Data
   const features = [
     {
       title: "Our Vision",
       desc: "To become a trusted logistics and foreign trade partner, connecting businesses with markets and opportunities in India and around the world",
-      iconSrc: "/vision.png",
-      posClass: "lg:top-[2%] lg:left-[40%]",
     },
     {
       title: "Our Mission",
       desc: "Deliver reliable, responsive and cost-conscious logistics solutions.\nSimplify domestic and international transportation and trade processes.\nSupport customers with sourcing, procurement and shipment coordination.\nBuild dependable relationships with customers, suppliers and logistics partners.\nPromote transparency, service quality and continuous improvement.",
-      iconSrc: "/think.png",
-      posClass: "lg:top-[18%] lg:left-[47.5%]",
     },
     {
       title: "Our Philosophy",
       desc: "We don't believe in one-size-fits-all logistics.\nWe believe every business deserves a logistics partner who understands its industry, products, operational challenges and specific requirements.\n\nAt Continental Freight India Pvt. Ltd., we combine experienced professionals, industry knowledge and customized solutions to help Indian and overseas businesses move forward with confidence",
-      iconSrc: "/professional.png",
-      posClass: "lg:top-[48%] lg:left-[49.5%]",
     },
     {
       title: "Professional Approach",
-      desc: "Our team understands that every industry has different logistics, procurement and supply chain challenges. With our practical industry knowledge and professional expertise, we carefully understand each customer's requirements and develop customized logistics and trade solutions.\n\nWe focus on:\nUnderstanding customer and industry requirements.\nPlanning efficient domestic and international logistics.\nManaging procurement and supplier coordination.\nCoordinating customs, DGFT and foreign trade requirements.\nHandling project cargo and specialized transportation.\nProviding cost-effective and reliable supply chain solutions.",
-      iconSrc: "/professional-development.png",
-      posClass: "lg:top-[73%] lg:left-[47.5%]",
+      desc: "Our team understands that every industry has different logistics, procurement and supply chain challenges. With our practical industry knowledge and professional expertise, we carefully understand each customer's requirements and develop customized logistics and trade solutions.",
     },
   ];
 
   return (
-    <section className="w-full bg-white py-20 px-6 md:px-16 overflow-hidden relative">
-      <style jsx>{`
-        @keyframes spinOrbit {
-          0% {
-            transform: rotate(0deg);
-          }
-          100% {
-            transform: rotate(360deg);
-          }
-        }
-        .rotating-circle {
-          animation: spinOrbit 30s linear infinite;
-        }
-      `}</style>
-
-      <div className="max-w-7xl mx-auto relative lg:min-h-[1100px] flex flex-col lg:flex-row items-center">
-        {/* LARGE ROTATING ORBIT CIRCLE (Behind Vehicles, Passing Through Icons) */}
-        <div className="hidden lg:block absolute left-[4%] top-1/2 -translate-y-1/2 w-[620px] h-[620px] pointer-events-none z-0">
-          <div className="rotating-circle w-full h-full">
-            <svg viewBox="0 0 620 620" className="w-full h-full">
-              <circle
-                cx="310"
-                cy="310"
-                r="300"
-                fill="none"
-                stroke="#102A43"
-                strokeWidth="2"
-                strokeOpacity="0.35"
-                strokeDasharray="12 6"
+    // Yahan pt-0 aur -mt-8 laga diya hai taaki top gap khatam ho
+    <section className="w-full bg-white pt-0 pb-16 px-6 md:px-16 overflow-hidden relative -mt-8">
+      
+      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        
+        {/* ================= LEFT SIDE: LOTTIE ANIMATION ================= */}
+        <div className="w-full flex justify-center items-center relative min-h-[400px]">
+          {animationData ? (
+            <div className="w-full max-w-[500px]">
+              <Player
+                autoplay
+                loop
+                src={animationData}
+                style={{ height: '100%', width: '100%' }}
               />
-              <circle cx="310" cy="10" r="6" fill="#102A43" />
-              <circle cx="610" cy="310" r="6" fill="#102A43" />
-              <circle cx="310" cy="610" r="6" fill="#102A43" />
-              <circle cx="10" cy="310" r="6" fill="#102A43" />
-            </svg>
-          </div>
+            </div>
+          ) : (
+            <div className="text-[#102A43] text-center font-semibold text-lg">
+              <p>Loading Animation...</p>
+            </div>
+          )}
         </div>
 
-        {/* LEFT SIDE: Original Image (shipimages.png) */}
-        <div className="w-full lg:w-[46%] relative z-10 flex justify-center lg:justify-start mb-12 lg:mb-0">
-          <Image
-            src="/shipimages.png"
-            alt="Global Logistics Vehicles"
-            width={720}
-            height={720}
-            className="object-contain w-full max-w-[600px] drop-shadow-2xl"
-            priority
-          />
-        </div>
-
-        {/* RIGHT SIDE: Icons Positioned on the Circle Track + Content */}
-        <div className="w-full lg:w-[54%] lg:static relative z-20 flex flex-col gap-6 lg:block">
-          {features.map((item, index) => (
-            <div
-              key={index}
-              className={`flex items-start gap-5 lg:absolute ${item.posClass} w-full lg:max-w-[540px] group`}
-            >
-              {/* Icon Image Badge */}
-              <div className="shrink-0 w-16 h-16 rounded-full bg-[#E6EEF5] border-[5px] border-white shadow-lg flex items-center justify-center group-hover:bg-[#102A43] transition-all duration-300 overflow-hidden">
-                <Image
-                  src={item.iconSrc}
-                  alt={item.title}
-                  width={40}
-                  height={40}
-                  className="object-contain group-hover:invert transition-all duration-300"
-                />
-              </div>
-
-              {/* Heading & Description */}
-              <div className="pt-1.5">
-                <h3 className="text-base md:text-lg font-extrabold text-[#102A43] uppercase tracking-wide mt-1 mb-1">
-                  {item.title}
-                </h3>
-                <p className="text-black text-sm leading-relaxed whitespace-pre-line">
-                  {item.desc}
-                </p>
-              </div>
+        {/* ================= RIGHT SIDE: DATA ================= */}
+        <div className="flex flex-col gap-8">
+          {features.map((item: any, index: number) => (
+            <div key={index} className="w-full text-left">
+              <h3 className="text-lg md:text-xl font-extrabold text-[#102A43] uppercase tracking-wide mb-2">
+                {item.title}
+              </h3>
+              <p className="text-[#526477] text-sm md:text-base leading-relaxed whitespace-pre-line">
+                {item.desc}
+              </p>
             </div>
           ))}
         </div>
+
       </div>
     </section>
   );

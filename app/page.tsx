@@ -174,20 +174,10 @@ export default function Home() {
           <div className="relative z-10 px-4 sm:px-8 md:px-20 pt-24 pb-16 sm:pt-32 sm:pb-28 md:pt-36 md:pb-32 flex flex-col justify-center">
             <div className="max-w-3xl w-full">
               <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight mb-4 sm:mb-6 drop-shadow-lg break-words">
-                Your Global Trade &amp; <br className="hidden sm:block" /> Logistics Partner
+                Your Global Trade  Logistics Partner
               </h1>
               
-              {/* Tracking Form */}
-              <div className="flex flex-col sm:flex-row items-stretch max-w-2xl w-full shadow-2xl overflow-hidden rounded-tl-[16px] rounded-br-[16px] bg-white/10 backdrop-blur-md border border-white/20 p-2 gap-2">
-                <input 
-                  type="text" 
-                  placeholder="Enter Tracking Number" 
-                  className="w-full sm:flex-1 sm:min-w-0 px-4 sm:px-5 py-3 text-white placeholder-gray-300 bg-transparent outline-none text-sm sm:text-base font-medium"
-                />
-                <button className="bg-[#F28C28] text-white px-6 sm:px-8 py-3 font-bold text-sm sm:text-base hover:bg-[#d87a20] transition-colors whitespace-nowrap rounded-tl-[12px] rounded-br-[12px] shrink-0">
-                  Track Shipment
-                </button>
-              </div>
+            
             </div>
           </div>
         </div>
