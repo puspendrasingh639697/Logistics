@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
-import multimodalData from '@/app/multimodalData.json'; // Path check kar lena
+import multimodalData from '@/app/multimodalData.json'; 
 
 export default function MultimodalPage() {
   const data = multimodalData;
