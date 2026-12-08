@@ -188,12 +188,12 @@ export default function CompanyProfile() {
       <p className="text-gray-600">
         <strong className="text-[#102A43]">Website:</strong>{" "}
         <a 
-          href="https://www.continentalfreightindia.com" 
+          href="https://continentalfreightind.com" 
           target="_blank" 
           rel="noopener noreferrer"
           className="hover:text-[#F28C28] transition-colors underline decoration-gray-300 hover:decoration-[#F28C28]"
         >
-          www.continentalfreightindia.com
+          https://continentalfreightind.com
         </a>
       </p>
     </div>

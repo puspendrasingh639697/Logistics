@@ -132,96 +132,9 @@ const LCLAdvantages = () => {
   </div>
 </div>
 
-        {/* Section Heading */}
-        <h2 className="text-2xl md:text-3xl font-bold text-gray-800 mb-8">
-          How to calculate the LCL vs FCL break-even point
-        </h2>
+        
 
-        {/* =========================================
-            EXAMPLE CALCULATION
-        ========================================= */}
-       <div className="mb-10 w-full text-left">
-  <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-    {/* LEFT SIDE: Example Calculation, Table & Formula */}
-    <div className="lg:col-span-7">
-      <h3 className="text-xl md:text-2xl font-bold text-[#102A43] mb-3">
-        Example calculation:
-      </h3>
-      <p className="text-slate-600 text-base md:text-[17px] leading-relaxed mb-5">
-        Assume the following illustrative freight costs:
-      </p>
-
-      {/* COST TABLE */}
-      <div className="overflow-x-auto rounded-lg border border-slate-200 mb-6">
-        <table className="w-full text-left border-collapse">
-          <thead>
-            <tr className="bg-[#102A43] text-white">
-              <th className="px-4 md:px-6 py-3 text-sm md:text-base font-semibold">
-                Description
-              </th>
-              <th className="px-4 md:px-6 py-3 text-sm md:text-base font-semibold">
-                Cost
-              </th>
-            </tr>
-          </thead>
-          <tbody className="text-slate-700 text-sm md:text-base">
-            <tr className="border-b border-slate-200 bg-white">
-              <td className="px-4 md:px-6 py-3 font-semibold text-[#102A43]">
-                LCL freight rate
-              </td>
-              <td className="px-4 md:px-6 py-3">USD 100 per CBM</td>
-            </tr>
-            <tr className="border-b border-slate-200 bg-slate-50">
-              <td className="px-4 md:px-6 py-3 font-semibold text-[#102A43]">
-                LCL fixed charges
-              </td>
-              <td className="px-4 md:px-6 py-3">USD 300</td>
-            </tr>
-            <tr className="bg-white">
-              <td className="px-4 md:px-6 py-3 font-semibold text-[#102A43]">
-                20 FT FCL all-in cost
-              </td>
-              <td className="px-4 md:px-6 py-3">USD 1,800</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      {/* BREAK-EVEN FORMULA */}
-      <div className="bg-slate-50 border border-slate-200/90 rounded-lg p-5 md:p-6 text-left">
-        <p className="text-[#102A43] text-base md:text-lg font-semibold mb-2">
-          Break-even CBM =
-        </p>
-        <p className="text-[#102A43] text-lg md:text-2xl font-bold mb-3">
-          (FCL Cost – LCL Fixed Charges) ÷ (LCL Rate per CBM)
-        </p>
-        <p className="text-[#102A43] text-xl md:text-3xl font-extrabold">
-          = (1800 – 300) / 100 = 15 CBM
-        </p>
-      </div>
-    </div>
-
-    {/* RIGHT SIDE: RESULT CARD */}
-    <div className="lg:col-span-5">
-      <div className="bg-[#102A43] rounded-md p-8 md:p-8 text-left">
-        <h3 className="text-white text-lg md:text-xl font-bold mb-2">
-          Result of this example
-        </h3>
-        <p className="text-[#F28C28] text-3xl md:text-4xl font-bold mb-2">
-          15 CBM
-        </p>
-        <p className="text-slate-300 text-sm md:text-base mb-6">
-          Illustrative break-even volume
-        </p>
-        <ul className="text-white text-sm md:text-base space-y-2.5 list-disc list-inside">
-          <li>Below 15 CBM: LCL may be more economical.</li>
-          <li>At 15 CBM: Compare both options.</li>
-          <li>Above 15 CBM: FCL may offer better value.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div>
+      
 
         {/* FINAL DECISION PARAGRAPH */}
         <div className="text-[#526477] text-base md:text-[17px] leading-relaxed max-w-4xl mb-6">

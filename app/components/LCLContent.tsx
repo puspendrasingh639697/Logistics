@@ -131,7 +131,7 @@ export default function LCLContent() {
             </div>
           </div>
          <div className="px-5 pb-5 mt-auto">
-  <span className="block w-full text-center px-4 py-2.5 text-xs font-semibold text-white bg-red-500 rounded hover:bg-[#071537] transition-colors cursor-pointer">
+  <span className="block w-full text-center px-4 py-2.5 text-xs font-semibold text-white bg-[#102A43] rounded hover:bg-[#071537] transition-colors cursor-pointer">
     More
   </span>
 </div>

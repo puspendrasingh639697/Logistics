@@ -261,7 +261,7 @@ const LCLFutureAndConclusion = () => {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6 mb-8">
             {[
-              { src: "/lcls.jpg", alt: "LCL service 1" },
+              { src: "/ecomars/girles.jpeg", alt: "LCL service 1" },
               { src: "/lcls1.jpg", alt: "LCL service 2" },
               { src: "/lcls2.jpg", alt: "LCL service 3" },
             ].map((item, idx) => (
@@ -340,7 +340,7 @@ const LCLFutureAndConclusion = () => {
             {/* LEFT: IMAGE */}
             <div className="relative w-full h-[300px] md:h-[420px] overflow-hidden shadow-md rounded-md">
               <Image
-                src="/lclba.png"
+                src="/ecomars/namenhi.png"
                 alt="Why choose Continental Freight India"
                 fill
                 className="object-cover"

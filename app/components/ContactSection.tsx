@@ -18,7 +18,7 @@ export default function ContactSection() {
     { label: "Company", value: "Continental Freight India Pvt Ltd.", icon: <Building2 size={18} /> },
     { label: "Address", value: "B-121, Block B, Sector 2, Noida, Uttar Pradesh, India", icon: <MapPin size={18} /> },
     { label: "Email", value: "info@Continentalfreightind.com", icon: <Mail size={18} /> },
-    { label: "Existing Company Website", value: "www.Continentalfreightindia.com", icon: <Globe size={18} /> },
+    { label: "Existing Company Website", value: "https://continentalfreightind.com", icon: <Globe size={18} /> },
     { label: "New Website", value: "To be developed for Continental Freight India Pvt Ltd", icon: <Monitor size={18} /> },
   ];
 
