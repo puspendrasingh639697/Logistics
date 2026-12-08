@@ -1,135 +1,129 @@
 {
   "hero": {
-    "title": "Multimodal Transport Services",
-    "imageSrc": "/modlebnaer.png"
-  },
-  "whatIs": {
-    "title": "What is Multimodal Transport?",
+    "title": "MULTIMODAL TRANSPORTATION",
+    "imageSrc": "/modlebnaer.png",
+    "subtitle": "Connecting Global Markets Through Integrated Logistics Solutions",
     "paragraphs": [
-      "Multimodal transport is the movement of cargo from origin to destination using two or more different modes of transport — road, rail, sea, air, or inland waterway — under a single contract of carriage and one through Bill of Lading. Unlike arranging each transport leg independently, multimodal logistics places a single freight forwarder in charge of the entire journey, giving the shipper one point of contact, one set of documentation, and one accountable partner from collection to final delivery.",
-      "At Freight Systems, our multimodal transport services connect businesses across the UAE, India, Saudi Arabia, and key international markets to a fully integrated logistics network — combining the most cost-effective and time-efficient transport modes for every shipment, every route, and every cargo type.",
-      "Whether your shipment moves by sea and road, air and rail, or a combination of three modes across multiple continents, Freight Systems designs and manages the complete multimodal journey so your supply chain operates without interruption."
-    ],
-    "imageSrc": "/6.webp",
-    "imageAlt": "Multimodal Transport"
+      "Continental Freight India Pvt. Ltd. offers comprehensive multimodal transportation services by integrating different modes of transport to provide smooth and efficient cargo movement across international borders.",
+      "We coordinate transportation through a combination of Sea, Air, Road and Rail services, depending on cargo requirements, delivery schedules, budget and destination."
+    ]
   },
-  "welcome": {
-    "title": "Welcome to Freight Systems",
-    "subtitle": "Your Multi Modal Freight Partner",
-    "paragraphs": [
-      "At Freight Systems, we understand that in today’s fast-paced global market, flexibility and efficiency in supply chain logistics are critical. We take pride in being your trusted partner in multi-modal services. Our multi-modal solutions are designed to offer you a strategic edge in a rapidly evolving industry. With our extensive experience and global reach, we seamlessly integrate various transport modes to provide a flexible, efficient, and environmentally friendly approach to shipping.",
-      "At Freight Systems, we provide multi-modal services that don’t just meet industry standards but set the benchmark for efficiency, sustainability, and reliability in supply chain logistics."
-    ],
-    "imageSrc": "/welcome.jpeg",
-    "imageAlt": "Welcome to Freight Systems"
-  },
-  "comparison": {
-    "title": "Multimodal vs Intermodal Transport — What's the Difference?",
-    "intro": "These two terms are frequently confused — and the distinction matters when choosing the right logistics model for your business.",
-    "paragraphs": [
-      "Multimodal transport uses multiple transport modes under a single contract issued by one freight forwarder. The freight forwarder takes full responsibility for the entire journey — regardless of how many carriers, modes, or transshipment points are involved. The shipper deals only with the multimodal operator.",
-      "Intermodal transport also uses multiple transport modes, but each leg of the journey operates under a separate contract with a separate carrier. The shipper — or their freight forwarder — coordinates between multiple parties independently for each leg."
-    ],
-    "table": [
-      { "feature": "Number of contracts", "multimodal": "One — with the multimodal operator", "intermodal": "Multiple — one per transport leg" },
-      { "feature": "Responsibility", "multimodal": "Single operator end-to-end", "intermodal": "Shared between carriers per leg" },
-      { "feature": "Documentation", "multimodal": "One through Bill of Lading", "intermodal": "Separate documents per leg" },
-      { "feature": "Shipper’s role", "multimodal": "Hands-off — one point of contact", "intermodal": "More coordination required" },
-      { "feature": "Best for", "multimodal": "Complex multi-leg international shipments", "intermodal": "Simpler two-mode domestic routes" }
-    ],
-    "conclusion": "For most international shippers, multimodal transport under a single operator — like Freight Systems — is the preferred model because it eliminates the coordination burden and assigns clear accountability across the entire journey."
-  },
-  "howItWorks": {
-    "title": "How Multimodal Transport Works",
-    "intro": "A multimodal shipment with Freight Systems follows a structured process — designed to ensure seamless handoffs between transport modes with no gaps in responsibility or visibility.",
-    "steps": [
-      { "title": "Step 1 — Cargo Collection & Origin Handling", "description": "Your cargo is collected from your warehouse or factory and transported to the first mode’s departure point — a port, airport, rail terminal, or road depot depending on the opening leg of the journey. Export documentation is prepared and export customs clearance is obtained." },
-      { "title": "Step 2 — First Transport Leg", "description": "The first leg of the journey begins — typically the primary ocean or air leg for international shipments. Freight Systems books space with the carrier, manages loading, and issues the through Bill of Lading covering the entire multimodal journey." },
-      { "title": "Step 3 — Transshipment & Mode Transfer", "description": "At the transshipment point — a port, hub airport, or inland terminal — your cargo transfers from one mode to the next. Freight Systems manages this handoff directly, coordinating the receiving carrier, ensuring cargo integrity during the transfer, and maintaining documentation continuity across the mode change." },
-      { "title": "Step 4 — Subsequent Transport Legs", "description": "Depending on the routing, additional legs may involve rail for inland movement, road for final-mile delivery, or a further ocean or air leg to a secondary destination. Each leg is pre-planned and pre-booked before the shipment departs origin — eliminating waiting time at transshipment points." },
-      { "title": "Step 5 — Destination Customs Clearance", "description": "On arrival at the destination country, import customs clearance is managed by Freight Systems’ local team — filing import declarations, managing duty assessment, and obtaining customs release efficiently to minimise port dwell time." },
-      { "title": "Step 6 — Last-Mile Delivery", "description": "The final leg delivers your cargo from the destination port, airport, or terminal to your warehouse, distribution centre, or end customer. Freight Systems manages the complete door-to-door journey under one accountability." }
-    ],
-    "footer": "Throughout every stage, Frescon — Freight Systems’ end-to-end supply chain visibility platform — gives you 24/7 online access to your shipment’s milestone status, documentation, and estimated arrival at each leg of the journey."
-  },
-  "combinations": {
-    "title": "Multimodal Transport Combinations",
-    "intro": "Multimodal logistics works across a wide range of mode combinations — each suited to different cargo types, routes, cost requirements, and delivery timelines.",
+  "types": {
+    "title": "Types of Multimodal Transportation",
     "list": [
-      { "title": "Sea + Road", "description": "The most commonly used multimodal combination globally. Ocean freight carries cargo between international ports, while road transport handles collection at origin and final-mile delivery at destination. Ideal for high-volume, non-urgent shipments between major trade hubs." },
-      { "title": "Air + Road", "description": "Time-critical international shipments move by air between major airports while road transport handles both origin pickup and destination delivery. Used for high-value, perishable, or express cargo where ocean freight transit times are unacceptable." },
-      { "title": "Sea + Rail + Road", "description": "A growing combination on routes between Asia, Central Asia, and Europe — particularly on China-Europe corridors where rail offers faster transit than ocean and lower cost than air. Road handles first and last-mile movement at both ends." },
-      { "title": "Sea + Air (Sea-Air Freight)", "description": "A hybrid model that combines ocean freight for the long intercontinental leg with air freight for the final leg to destination — balancing the cost advantage of sea with the speed advantage of air. Particularly effective on Middle East to Far East routes." },
-      { "title": "Road + Rail", "description": "Used primarily for continental overland movements — particularly across Europe and Central Asia — where rail offers cost and environmental advantages over pure road transport for medium to long distances." },
-      { "title": "River / Inland Waterway + Road", "description": "Relevant for markets with significant inland waterway infrastructure — particularly for project cargo, bulk goods, and heavy lift shipments where road access to certain destinations is limited." }
+      {
+        "title": "Sea + Road Transportation",
+        "points": [
+          "International ocean freight combined with road transportation.",
+          "Port-to-warehouse and warehouse-to-port delivery.",
+          "Suitable for FCL and LCL shipments."
+        ]
+      },
+      {
+        "title": "Sea + Rail Transportation",
+        "points": [
+          "Combination of ocean freight and railway transportation.",
+          "Suitable for long-distance inland cargo movement.",
+          "Cost-effective solutions for suitable international trade routes."
+        ]
+      },
+      {
+        "title": "Air + Road Transportation",
+        "points": [
+          "Air cargo movement combined with road delivery.",
+          "Suitable for urgent and time-sensitive shipments.",
+          "Faster connectivity between airports and final destinations."
+        ]
+      },
+      {
+        "title": "Road + Rail Transportation",
+        "points": [
+          "Integrated road and railway cargo movement.",
+          "Suitable for domestic and cross-border cargo.",
+          "Flexible solutions for bulk and general cargo."
+        ]
+      },
+      {
+        "title": "Sea + Air Transportation",
+        "points": [
+          "Combines ocean and air freight to balance transit time and transportation costs.",
+          "Suitable for shipments requiring a balance between speed and budget."
+        ]
+      },
+      {
+        "title": "Sea + Air + Road Transportation",
+        "points": [
+          "Integrated transportation covering international shipping and inland delivery.",
+          "Complete coordination from origin to final destination."
+        ]
+      }
     ]
   },
-  "documentation": {
-    "title": "Multimodal Transport Documentation",
-    "intro": "One of the defining advantages of multimodal transport is the documentation simplification it brings. Under a multimodal arrangement, a single document covers the entire journey regardless of how many modes are involved.",
-    "mainDocs": [
-      { "title": "Through Bill of Lading (Through B/L):", "description": "The primary document in multimodal transport — issued by the multimodal transport operator (MTO) and covering the entire journey from origin to final destination under one contract. The Through B/L names the shipper, consignee, cargo description, all transport legs, and the total freight charges. Unlike separate Bills of Lading for each leg, a Through B/L gives the consignee a single document to present for cargo release at the final destination." },
-      { "title": "Multimodal Transport Document (MTD):", "description": "In some multimodal arrangements — particularly where the cargo doesn’t involve a sea leg — a Multimodal Transport Document is issued instead of a Bill of Lading. Functionally similar to a Through B/L, an MTD covers all legs under one contract." }
-    ],
-    "supportingTitle": "Supporting documents required:",
-    "supportingDocs": [
-      "Commercial Invoice — declared value, description, and quantity of all goods",
-      "Packing List — dimensions, weight, and number of packages per item",
-      "Certificate of Origin — required for preferential duty treatment on certain trade lanes",
-      "Export Declaration — filed at origin country for customs export clearance",
-      "Import Declaration — filed at destination for customs clearance",
-      "Any commodity-specific permits, licences, or certificates depending on cargo type and destination"
-    ],
-    "footer": "Freight Systems prepares, reviews, and submits all multimodal documentation on your behalf — flagging gaps before your cargo reaches the first departure point and managing customs compliance at every border crossing throughout the journey."
-  },
-  "advantages": {
-    "title": "Multi Modal Freight Advantages",
-    "list": [
-      { "title": "Cost Optimization Across Every Leg", "description": "Multimodal transport allows each leg of the journey to use the most cost-effective mode available — ocean freight for long intercontinental distances, rail for continental overland routes, road for first and last-mile movement. The result is a total journey cost significantly lower than using a single premium mode like air freight for the entire route.", "imageSrc": "/mdole5.webp" },
-      { "title": "Single Point of Accountability", "description": "With one freight forwarder managing the entire multimodal journey under one contract, the shipper has a single party to contact for updates, issues, and claims — regardless of how many carriers or modes are involved. This eliminates the coordination burden and finger-pointing that occurs when multiple independent parties manage separate legs.", "imageSrc": "/modle.webp" },
-      { "title": "Speed Where It Matters", "description": "Multimodal transport lets you deploy air freight selectively on the legs where speed matters most, keeping overall transit competitive without paying air freight rates for the entire journey.", "imageSrc": "/modle1.webp" },
-      { "title": "Reduced Carbon Footprint", "description": "Shifting long-haul legs from air to sea or rail reduces the carbon emissions of your supply chain — supporting your sustainability goals while maintaining reliable transit times.", "imageSrc": "/modle2.webp" },
-      { "title": "Cargo Flexibility", "description": "Different modes accommodate different cargo types, sizes, and handling requirements. Multimodal solutions allow you to match each shipment to the most suitable mode combination.", "imageSrc": "/modle3.webp" },
-      { "title": "End-to-End Visibility", "description": "Through Frescon, Freight Systems’ visibility platform, you get real-time tracking across every leg and mode — one dashboard for your entire multimodal journey.", "imageSrc": "/modle4.webp" }
+  "capabilities": {
+    "title": "Our Multimodal Logistics Capabilities",
+    "items": [
+      "International cargo transportation",
+      "Import and export shipment coordination",
+      "FCL and LCL cargo handling",
+      "Air freight and road transportation",
+      "Rail freight coordination",
+      "Inland transportation and distribution",
+      "Customs clearance coordination",
+      "Shipment documentation support",
+      "Door-to-door cargo movement",
+      "Project and specialised cargo transportation"
     ]
   },
-  "keyIndustries": {
-    "title": "Multimodal Transport for Key Industries",
-    "intro": "Different industries use multimodal transport in distinct ways — driven by their specific cargo requirements, delivery timelines, and supply chain structures.",
-    "industries": [
-      { "name": "Automotive", "description": "Just-in-time production schedules require precise multimodal coordination between manufacturing origins and assembly plants. Automotive logistics often combines ocean freight from Asian manufacturing hubs with rail and road distribution to inland European or Middle Eastern assembly facilities." },
-      { "name": "Pharma & Healthcare", "description": "Temperature-controlled multimodal movements require GDP-compliant handling at every mode transfer point. Pharma logistics uses air and road combinations for urgent shipments and sea-air for balancing cost with cold chain integrity on longer routes." },
-      { "name": "Oil & Gas", "description": "Project cargo and equipment movements for oil and gas logistics frequently require sea and heavy road combinations, with specialist handling at mode transfer points for oversized and out-of-gauge equipment." },
-      { "name": "Fashion & Retail", "description": "Fashion logistics uses multimodal combinations extensively — ocean freight from Asian manufacturing origins combined with road distribution to retail distribution centres across the GCC and Europe." },
-      { "name": "Engineering & Manufacturing", "description": "Heavy machinery and industrial equipment for engineering logistics and manufacturing logistics commonly move via sea and heavy road combinations, with rail on certain continental corridors." },
-      { "name": "Consumer & Retail", "description": "Consumer and retail logistics leverages multimodal combinations to balance speed and cost for high-volume FMCG and consumer goods movements across international trade lanes." }
+  "benefits": {
+    "title": "Key Benefits of Multimodal Transportation",
+    "items": [
+      {
+        "title": "Cost Optimisation",
+        "desc": "Select the right combination of transport modes to manage overall logistics expenses."
+      },
+      {
+        "title": "Flexible Transportation",
+        "desc": "Choose suitable transport combinations according to cargo type, route and delivery requirements."
+      },
+      {
+        "title": "Improved Connectivity",
+        "desc": "Connect ports, airports, rail terminals, warehouses and final delivery locations."
+      },
+      {
+        "title": "Single-Point Coordination",
+        "desc": "Simplify shipment management through coordinated logistics support."
+      },
+      {
+        "title": "Efficient Cargo Movement",
+        "desc": "Plan transportation routes to support reliable and timely delivery."
+      },
+      {
+        "title": "End-to-End Visibility",
+        "desc": "Coordinate shipment milestones and provide status updates throughout the transportation process."
+      }
     ]
   },
-  "whyFreightSystems": {
-    "title": "Why Freight Systems for Multimodal Transport",
+  "whyChooseUs": {
+    "title": "Why Choose Continental Freight India Pvt. Ltd.?",
     "points": [
-      { "title": "Global Network, Local Expertise", "description": "Freight Systems operates across 13 countries with 43 offices — giving you local teams who understand port operations, customs procedures, and carrier relationships in each market, backed by a global network that connects every origin to every destination." },
-      { "title": "Single Contract, Complete Accountability", "description": "Every multimodal shipment moves under one contract with Freight Systems — one through Bill of Lading, one point of contact, one invoice. We take complete responsibility for the entire journey regardless of how many modes, carriers, or borders are involved." },
-      { "title": "Frescon — End-to-End Shipment Visibility", "description": "Through Frescon, our proprietary supply chain platform, you have 24/7 online access to your multimodal shipment’s milestone status — departure confirmations, transshipment updates, customs clearance progress, and estimated arrival at each stage — without chasing your forwarder for updates." },
-      { "title": "In-House Customs Capability", "description": "Freight Systems manages customs clearance in-house at all major gateway markets — avoiding the delays and communication gaps that arise when customs handling is outsourced to third parties. This is particularly critical in multimodal shipments where customs holds at transshipment points can cascade into delays on subsequent legs." },
-      { "title": "Established Since 1988", "description": "Over three decades of multimodal logistics experience across UAE, India, Saudi Arabia, and international markets gives Freight Systems the carrier relationships, routing knowledge, and operational depth to design and execute complex multimodal journeys reliably." },
-      { "title": "Instant Quote via E-Quote", "description": "Get an instant, itemised multimodal freight quote through Freight Systems’ E-Quote platform — covering all legs, all modes, and all associated charges transparently before you commit." }
+      "Integrated international logistics solutions",
+      "Worldwide freight forwarding network",
+      "Professional shipment planning and coordination",
+      "Import and export documentation support",
+      "Competitive and flexible transportation options",
+      "Dedicated customer service",
+      "Coordination from pickup to final delivery"
     ]
   },
-  "conclusion": {
-    "title": "Conclusion",
-    "paragraph": "Global trade rarely moves in a straight line — and neither should your logistics strategy. Multimodal transport gives your supply chain the flexibility, cost efficiency, and resilience to keep cargo moving regardless of what the market throws at it. With over three decades of experience managing complex multimodal journeys across the UAE, India, Saudi Arabia, and key international markets, Freight Systems brings the network, expertise, and technology to make multimodal logistics work seamlessly for your business. Get an instant quote through our E-Quote platform or speak to our team to design the right multimodal solution for your trade lanes."
+  "commitment": {
+    "title": "Our Commitment",
+    "text": "At Continental Freight India Pvt. Ltd., we believe that successful logistics is about connecting every stage of the supply chain. Our multimodal transportation solutions help businesses move cargo across borders with greater flexibility, coordination and confidence.",
+    "tagline": "From Origin to Destination – We Connect Every Mode of Transport."
   },
-  "faqs": [
-    { "question": "1. What is multimodal transport in simple terms?", "answer": "Multimodal transport is moving goods using two or more different modes of transport (e.g., sea and road) under a single contract with one company responsible for the entire journey." },
-    { "question": "2. What is the difference between multimodal and intermodal transport?", "answer": "Multimodal transport operates under a single contract with one operator who is responsible for the entire journey. Intermodal transport uses multiple modes but under separate contracts for each leg — meaning the shipper or their forwarder must coordinate between multiple independent carriers. Multimodal is simpler and more accountable for the shipper." },
-    { "question": "3. What document is used in multimodal transport?", "answer": "A Through Bill of Lading (Through B/L) or Multimodal Transport Document (MTD) is issued covering the entire multimodal journey under one contract. This single document replaces the separate Bills of Lading that would be required for each individual transport leg in an intermodal arrangement." },
-    { "question": "4. Is multimodal transport cheaper than air freight?", "answer": "Yes, multimodal transport is generally significantly cheaper than using pure air freight for the entire journey, as it utilizes cost-effective ocean or rail for the long-haul legs." },
-    { "question": "5. How long does multimodal transport take?", "answer": "Transit time depends on the combination. Sea-Air is faster than Sea but slower than Air. It typically reduces transit time by 30-50% compared to pure sea freight." },
-    { "question": "6. Can Freight Systems handle multimodal shipments for hazardous cargo?", "answer": "Yes, we can handle hazardous cargo (DG) subject to the regulations of the specific modes used (e.g., IATA for air, IMDG for sea). Proper documentation and packaging are required." },
-    { "question": "7. What trade lanes does Freight Systems cover for multimodal transport?", "answer": "We cover major global trade lanes, with strong presence in the UAE, India, Saudi Arabia, and connections to Europe, Asia, and the Americas." },
-    { "question": "8. How does Frescon support multimodal shipments?", "answer": "Frescon is our 24/7 digital platform that provides real-time tracking, milestone updates, and document access across all legs of your multimodal journey." },
-    { "question": "9. Can I get a multimodal freight quote instantly?", "answer": "Yes, you can use our E-Quote platform for an instant, transparent quote covering all legs and charges." },
-    { "question": "10. What is the minimum shipment size for multimodal transport?", "answer": "There is no strict minimum, but multimodal is most cost-effective for shipments that are too large for pure air freight but need to arrive faster than pure sea freight." }
-  ]
+  "contact": {
+    "title": "Contact Us",
+    "companyName": "Continental Freight India Pvt. Ltd.",
+    "address": "Office No. 314, Plot No. 68, Jaipuria Plaza, Second Floor, Block D, Sector 26, Noida, District: Gautam Buddha Nagar (U.P.) – 201301.",
+    "website": "www.continentalfreightindia.com"
+  }
 }

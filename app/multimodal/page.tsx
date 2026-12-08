@@ -1,291 +1,157 @@
 "use client";
 
-import React, { useState } from 'react';
+import React from 'react';
 import Image from 'next/image';
 import multimodalData from '@/app/multimodalData.json'; // Path check kar lena
 
 export default function MultimodalPage() {
   const data = multimodalData;
-  const [openFaq, setOpenFaq] = useState<number | null>(null);
-
-  const toggleFaq = (index: number) => {
-    setOpenFaq(openFaq === index ? null : index);
-  };
 
   return (
     <div className="min-h-screen bg-white font-sans text-[#102A43]">
       
-     <section className="relative w-full h-[400px] md:h-[500px] flex items-center overflow-hidden">
-  <div className="absolute inset-0 z-0">
-    <Image
-      src={data.hero.imageSrc}
-      alt={data.hero.title}
-      fill
-      className="object-cover object-top" // Top se align, bottom se cut
-      priority
-      sizes="100vw"
-    />
-    <div className="absolute inset-0 bg-black/50"></div>
-  </div>
-  <div className="relative z-10 container mx-auto px-6 md:px-12 max-w-7xl">
-    <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-wide">
-      {data.hero.title}
-    </h1>
-  </div>
-</section>
-
-      {/* 2. WHAT IS MULTIMODAL */}
-      <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-8">{data.whatIs.title}</h2>
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
-            <div className="relative w-full h-[400px] md:h-[500px] overflow-hidden shadow-lg">
-              <Image
-                src={data.whatIs.imageSrc}
-                alt={data.whatIs.imageAlt}
-                fill
-                className="object-cover"
-              />
-            </div>
-            <div className="space-y-6 text-[#526477] text-base md:text-[17px] leading-[1.8] text-justify">
-              {data.whatIs.paragraphs.map((para, index) => (
-                <p key={index}>{para}</p>
-              ))}
-            </div>
-          </div>
+      {/* 1. HERO BANNER */}
+      <section className="relative w-full h-[400px] md:h-[500px] flex items-center overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <Image
+            src={data.hero.imageSrc}
+            alt={data.hero.title}
+            fill
+            className="object-cover object-top"
+            priority
+            sizes="100vw"
+          />
+          <div className="absolute inset-0 bg-black/60"></div>
+        </div>
+        <div className="relative z-10 container mx-auto px-4 md:px-8 max-w-8xl">
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white tracking-wide mb-4">
+            {data.hero.title}
+          </h1>
+          <p className="text-lg md:text-xl text-[#F28C28] font-semibold tracking-wide">
+            {data.hero.subtitle}
+          </p>
         </div>
       </section>
 
-      {/* 3. WELCOME SECTION */}
-      <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-7xl mx-auto flex flex-col-reverse lg:flex-row items-center gap-12">
-          <div className="w-full lg:w-1/2 space-y-6">
-            <h2 className="text-3xl md:text-4xl font-bold">{data.welcome.title}</h2>
-            <h3 className="text-xl text-[#1677C8] font-semibold">{data.welcome.subtitle}</h3>
-            <div className="text-[#526477] text-base md:text-[17px] leading-[1.8] text-justify space-y-4">
-              {data.welcome.paragraphs.map((para, index) => (
-                <p key={index}>{para}</p>
-              ))}
-            </div>
-          </div>
-          <div className="w-full lg:w-1/2 relative h-[350px] md:h-[450px] rounded-lg overflow-hidden shadow-xl">
-            <Image
-              src={data.welcome.imageSrc}
-              alt={data.welcome.imageAlt}
-              fill
-              className="object-cover"
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* 4. COMPARISON TABLE */}
-      <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6">{data.comparison.title}</h2>
-          <p className="text-[#526477] text-lg mb-8">{data.comparison.intro}</p>
-          
-          <div className="space-y-4 mb-10 text-[#526477] text-base md:text-[17px] leading-[1.8]">
-            {data.comparison.paragraphs.map((para, index) => (
+      {/* 2. INTRO SECTION */}
+      <section className="w-full pt-10 pb-12 px-4 md:px-8 bg-white">
+        <div className="max-w-8xl mx-auto">
+          <div className="space-y-4 text-[#526477] text-base md:text-[17px] leading-relaxed text-justify">
+            {data.hero.paragraphs.map((para, index) => (
               <p key={index}>{para}</p>
             ))}
           </div>
-
-          <div className="overflow-x-auto shadow-md rounded-lg border border-gray-200 mb-8">
-            <table className="w-full text-left border-collapse">
-              <thead>
-                <tr className="bg-[#102A43] text-white">
-                  <th className="p-4 border-b font-semibold w-1/4"></th>
-                  <th className="p-4 border-b font-semibold w-3/8 text-center">Multimodal</th>
-                  <th className="p-4 border-b font-semibold w-3/8 text-center">Intermodal</th>
-                </tr>
-              </thead>
-              <tbody>
-                {data.comparison.table.map((row, index) => (
-                  <tr key={index} className="hover:bg-gray-50">
-                    <td className="p-4 border-b font-semibold text-[#102A43]">{row.feature}</td>
-                    <td className="p-4 border-b text-[#526477] text-center">{row.multimodal}</td>
-                    <td className="p-4 border-b text-[#526477] text-center">{row.intermodal}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="text-[#526477] text-base leading-relaxed italic">{data.comparison.conclusion}</p>
         </div>
       </section>
 
-      {/* 5. HOW IT WORKS */}
-      <section className="py-16 px-6 md:px-12 bg-white">
+      {/* 3. TYPES OF MULTIMODAL TRANSPORTATION */}
+      <section className="w-full py-12 bg-slate-50 px-4 md:px-8">
         <div className="max-w-8xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">{data.howItWorks.title}</h2>
-          <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-10">{data.howItWorks.intro}</p>
-
-          <div className="space-y-6">
-            {data.howItWorks.steps.map((step, index) => (
-              <div key={index} className="bg-white p-6 rounded-lg shadow-sm border-l-4 border-[#101A43]">
-                <h4 className="text-lg font-bold text-[#102A43] mb-2">{step.title}</h4>
-                <p className="text-[#526477] leading-relaxed">{step.description}</p>
-              </div>
-            ))}
-          </div>
-          <p className="mt-8 text-[#526477] text-sm italic">{data.howItWorks.footer}</p>
-        </div>
-      </section>
-
-      {/* 6. COMBINATIONS */}
-      <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">{data.combinations.title}</h2>
-          <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-10">{data.combinations.intro}</p>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {data.combinations.list.map((item, index) => (
-              <div key={index} className="bg-[#102A43] p-6 rounded-md border border-gray-100">
-                <h4 className="text-xl font-bold text-white mb-2">{item.title}</h4>
-                <p className="text-white text-sm leading-relaxed">{item.description}</p>
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-8 text-[#102A43]">
+            {data.types.title}
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {data.types.list.map((type, index) => (
+              <div key={index} className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                <h3 className="text-xl font-bold text-[#102A43] mb-3 flex items-center gap-2">
+                  <span className="w-2 h-2 rounded-full bg-[#F28C28]"></span>
+                  {type.title}
+                </h3>
+                <ul className="space-y-2">
+                  {type.points.map((point, i) => (
+                    <li key={i} className="flex items-start text-[#526477] text-sm leading-relaxed">
+                      <span className="text-[#102A43] mr-2 font-bold mt-0.5">✓</span>
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 7. DOCUMENTATION */}
-      <section className="py-16 px-6 md:px-12 bg-white">
+      {/* 4. CAPABILITIES */}
+      <section className="w-full py-12 bg-white px-4 md:px-8">
         <div className="max-w-8xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">{data.documentation.title}</h2>
-          <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-8">{data.documentation.intro}</p>
-
-          <div className="space-y-6 mb-10">
-            {data.documentation.mainDocs.map((doc, index) => (
-              <div key={index}>
-                <h4 className="text-lg font-bold text-[#102A43] mb-2">{doc.title}</h4>
-                <p className="text-[#526477] leading-relaxed">{doc.description}</p>
-              </div>
-            ))}
-          </div>
-
-          <h4 className="text-xl font-bold text-[#102A43] mb-4">{data.documentation.supportingTitle}</h4>
-          <ul className="list-disc pl-5 space-y-2 text-[#526477] mb-8">
-            {data.documentation.supportingDocs.map((item, index) => (
-              <li key={index}>{item}</li>
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-8 text-[#102A43]">
+            {data.capabilities.title}
+          </h2>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {data.capabilities.items.map((item, index) => (
+              <li key={index} className="flex items-start text-[#526477] text-base bg-slate-50 p-4 rounded-lg border border-gray-100">
+                <span className="text-[#102A43] mr-2 font-bold mt-0.5">•</span>
+                <span>{item}</span>
+              </li>
             ))}
           </ul>
-
-          <p className="text-[#526477] text-sm leading-relaxed italic">{data.documentation.footer}</p>
         </div>
       </section>
 
-      {/* 8. ADVANTAGES (3 per row) */}
-      <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">{data.advantages.title}</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {data.advantages.list.map((adv, index) => (
-              <div key={index} className="bg-white rounded-md shadow-md overflow-hidden flex flex-col">
-                <div className="relative w-full h-48">
-                  <Image
-                    src={adv.imageSrc}
-                    alt={adv.title}
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <div className="p-6 flex-1 flex flex-col">
-                  <h3 className="text-xl font-bold mb-3 text-[#102A43]">{adv.title}</h3>
-                  <p className="text-[#526477] text-sm leading-relaxed flex-1">
-                    {adv.description}
-                  </p>
-                </div>
+      {/* 5. BENEFITS */}
+      <section className="w-full py-12 bg-slate-50 px-4 md:px-8">
+        <div className="max-w-8xl mx-auto">
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-8 text-[#102A43]">
+            {data.benefits.title}
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {data.benefits.items.map((item, index) => (
+              <div key={index} className="bg-white p-6 rounded-lg shadow-sm border-l-4 border-[#102A43]">
+                <h3 className="text-lg font-bold text-[#102A43] mb-2">{item.title}</h3>
+                <p className="text-[#526477] leading-relaxed text-sm">{item.desc}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 9. KEY INDUSTRIES */}
-      <section className="py-16 px-6 md:px-12 bg-white">
+      {/* 6. WHY CHOOSE US */}
+      <section className="w-full py-12 bg-white px-4 md:px-8">
         <div className="max-w-8xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">{data.keyIndustries.title}</h2>
-          <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-10">{data.keyIndustries.intro}</p>
-          
-          <div className="space-y-6">
-            {data.keyIndustries.industries.map((industry, index) => (
-              <div key={index}>
-                <p className="text-[#526477] leading-relaxed">
-                  <span className="font-bold text-[#102A43]">{industry.name}</span> — {industry.description}
-                </p>
-              </div>
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-8 text-[#102A43]">
+            {data.whyChooseUs.title}
+          </h2>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {data.whyChooseUs.points.map((point, index) => (
+              <li key={index} className="flex items-start text-[#526477] text-base">
+                <span className="text-[#102A43] mr-3 font-bold mt-0.5">✓</span>
+                <span>{point}</span>
+              </li>
             ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* 7. COMMITMENT & CTA */}
+      <section className="w-full py-12 px-4 md:px-8 bg-white">
+        <div className="max-w-8xl mx-auto">
+          <div className="bg-[#102A43] text-white p-8 md:p-12 rounded-xl text-center shadow-lg">
+            <h2 className="text-2xl md:text-3xl font-bold mb-4">{data.commitment.title}</h2>
+            <p className="text-white/80 text-base md:text-lg leading-relaxed mb-6 max-w-4xl mx-auto">
+              {data.commitment.text}
+            </p>
+            <p className="text-[#F28C28] text-lg md:text-xl font-bold">
+              {data.commitment.tagline}
+            </p>
           </div>
         </div>
       </section>
 
-      {/* 10. WHY FREIGHT SYSTEMS */}
-      <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-8xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-8">{data.whyFreightSystems.title}</h2>
-          <div className="space-y-6 text-[#526477] text-base md:text-[17px] leading-relaxed">
-            {data.whyFreightSystems.points.map((point, index) => (
-              <p key={index}>
-                <span className="font-bold text-[#102A43]">{point.title}:</span> {point.description}
-              </p>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 11. CONCLUSION */}
-      <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-8xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6">{data.conclusion.title}</h2>
-          <p className="text-[#526477] text-base md:text-[17px] leading-[1.8] text-justify mb-8">
-            {data.conclusion.paragraph}
+      {/* 8. CONTACT SECTION */}
+      <section className="w-full py-12 bg-slate-50 px-4 md:px-8 border-t border-gray-200">
+        <div className="max-w-8xl mx-auto text-center">
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-[#102A43]">
+            {data.contact.title}
+          </h2>
+          <p className="text-[#102A43] text-xl font-bold mb-2">
+            {data.contact.companyName}
           </p>
-          <button className="bg-[#FF6B00] hover:bg-[#e65c00] text-white font-bold py-3 px-8 rounded transition duration-300">
-            Get an Instant Quote
-          </button>
-        </div>
-      </section>
-
-      {/* 12. FAQ SECTION (On-Click) */}
-      <section className="py-16 px-6 md:px-12 bg-white">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-8">FAQs</h2>
-          
-          <div className="space-y-4">
-            {data.faqs.map((faq, index) => {
-              const isOpen = openFaq === index;
-              return (
-                <div key={index} className="border border-gray-200 bg-white rounded-md overflow-hidden">
-                  <button
-                    onClick={() => toggleFaq(index)}
-                    className="flex items-center justify-between w-full p-5 text-left cursor-pointer bg-white hover:bg-gray-50 transition-colors focus:outline-none"
-                  >
-                    <span className="text-[16px] font-semibold text-[#102A43] leading-snug">{faq.question}</span>
-                    <span className="text-gray-500 flex-shrink-0 transition-transform duration-300">
-                       {isOpen ? (
-                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-5 h-5">
-                           <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 12h-15" />
-                         </svg>
-                       ) : (
-                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-5 h-5">
-                           <path strokeLinecap="round" strokeLinejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
-                         </svg>
-                       )}
-                    </span>
-                  </button>
-                  <div className={`grid transition-all duration-300 ease-in-out ${isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}>
-                    <div className="overflow-hidden">
-                      <div className="px-5 pb-5 pt-1 text-[#526477] text-[15px] leading-relaxed">
-                        {faq.answer}
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
+          <p className="text-[#526477] text-base md:text-lg leading-relaxed mb-4 max-w-2xl mx-auto">
+            {data.contact.address}
+          </p>
+          <p className="text-[#102A43] font-semibold">
+            Website: <a href={`https://${data.contact.website}`} target="_blank" rel="noopener noreferrer" className="text-[#F28C28] hover:underline">{data.contact.website}</a>
+          </p>
         </div>
       </section>
 
