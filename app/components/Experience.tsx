@@ -51,7 +51,7 @@ export default function IndustryExperience() {
           <p className="text-sm md:text-base font-bold text-[#102A43] uppercase tracking-widest mb-2">
             Supply Chain &amp; Logistics Expertise
           </p>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-[#102A43] tracking-tight mb-4">
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-extrabold text-[#102A43] tracking-tight mb-4">
             Our Industry Experience
           </h2>
           <p className="text-sm md:text-base text-[#526477] leading-relaxed max-w-4xl mx-auto">
@@ -93,14 +93,7 @@ export default function IndustryExperience() {
                   </p>
                 </div>
 
-                {/* Far Right: Arrow Button (Adjusted for cut corner) */}
-                <div className="shrink-0 ml-2 mb-2">
-                  <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center transition-all duration-300 group-hover:bg-[#F28C28] group-hover:scale-110 cursor-pointer">
-                    <svg className="w-4 h-4 text-[#102A43] group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-                    </svg>
-                  </div>
-                </div>
+              
 
               </div>
             );

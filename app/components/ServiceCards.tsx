@@ -244,7 +244,7 @@ export default function ServiceCards() {
         
         {/* Heading */}
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-extrabold text-[#071537] drop-shadow-md mb-4 uppercase">
+          <h2 className="text-3xl md:text-4xl font-extrabold text-[#071537] drop-shadow-md mb-4 uppercase">
             Our Services
           </h2>
           <div className="w-24 h-1 bg-[#102A43] mx-auto rounded-full"></div>
