@@ -313,7 +313,7 @@ export default function Navbar() {
             
               <Link href="/rail-network" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">Rail Network</Link>
               <Link href="/customs-compliance" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">Customs &amp; Compliance</Link>
-              <Link href="/transportation-warehouse" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">Transportation and Warehouse</Link>
+              <Link href="/transportation-warehouse" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100"> wharehouse services </Link>
               <Link href="/domestic-international" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">Project Logistics</Link>
               <Link href="/ecommerce-logistics" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium">E-Commerce Logistics</Link>
             </div>
@@ -414,11 +414,9 @@ export default function Navbar() {
                 <Link href="/fcl/freight" onClick={closeDrawer} className="py-1 hover:text-[#F28C28]">FCL Freight</Link>
                 <Link href="/air-freight" onClick={closeDrawer} className="py-1 hover:text-[#F28C28]">Air Freight</Link>
                 <Link href="/road-freight" onClick={closeDrawer} className="py-1 hover:text-[#F28C28]">Road Freight</Link>
-                <Link href="/sea-air" onClick={closeDrawer} className="py-1 hover:text-[#F28C28]">Sea-Air Freight Services</Link>
-                <Link href="/multimodal" onClick={closeDrawer} className="py-1 hover:text-[#F28C28]">Multimodal Model</Link>
                 <Link href="/rail-network" onClick={closeDrawer} className="py-1 hover:text-[#F28C28]">Rail Network</Link>
                 <Link href="/customs-compliance" onClick={closeDrawer} className="py-1 hover:text-[#F28C28]">Customs &amp; Compliance</Link>
-                <Link href="/transportation-warehouse" onClick={closeDrawer} className="py-1 hover:text-[#F28C28]">Transportation and Warehouse</Link>
+                <Link href="/transportation-warehouse" onClick={closeDrawer} className="py-1 hover:text-[#F28C28]"> wharehouse services </Link>
                 <Link href="/domestic-international" onClick={closeDrawer} className="py-1 hover:text-[#F28C28]">Project Logistics</Link>
                 <Link href="/ecommerce-logistics" onClick={closeDrawer} className="py-1 hover:text-[#F28C28]">E-Commerce Logistics</Link>
               </div>
