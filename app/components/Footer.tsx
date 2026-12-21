@@ -109,14 +109,7 @@ export default function Footer() {
 
         </div>
 
-        {/* Middle Section (Network & Clients) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 border-t border-white/10 pt-6 mb-6 text-xs text-gray-400">
-          
-         
-
-         
-
-        </div>
+        
 
         {/* Bottom Section */}
         <div className="text-center text-xs text-gray-500 border-t border-white/10 pt-4">

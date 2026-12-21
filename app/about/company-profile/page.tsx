@@ -5,8 +5,7 @@ import Link from 'next/link';
 export default function CompanyProfile() {
   return (
     <div className="w-full bg-white font-sans text-[#102A43]">
-      
-   <section className="relative w-full h-[460px] md:h-[560px] bg-[#102A43] pt-20 md:pt-24 overflow-hidden">
+ <section className="relative w-full h-[460px] md:h-[560px] bg-[#102A43] pt-16 md:pt-20 overflow-hidden">
   {/* Image sirf navbar ke niche wale hisse mein rahegi */}
   <div className="relative w-full h-full">
     <Image
@@ -16,18 +15,16 @@ export default function CompanyProfile() {
       className="object-cover object-[center_20%]"
       priority
     />
-    {/* Left-to-right gradient taaki left side ka text clearly read ho */}
-    <div className="absolute inset-0 bg-gradient-to-r from-[#102A43]/85 via-[#102A43]/55 to-[#102A43]/30"></div>
+    {/* Subtle left-top gradient taaki image full clear dikhe aur text readable rahe */}
+    <div className="absolute inset-0 bg-gradient-to-br from-[#102A43]/80 via-[#102A43]/25 to-transparent"></div>
 
-    {/* Text Content - Left Aligned */}
-    <div className="relative z-10 h-full flex flex-col items-start justify-center text-left px-6 md:px-12 max-w-6xl mx-auto">
-      <h1 className="text-3xl md:text-5xl font-bold text-white mb-4 max-w-2xl drop-shadow-lg">
-        About Continental Freight India Pvt. Ltd.
-      </h1>
-      <p className="text-lg md:text-xl text-[#F28C28] font-semibold tracking-wide max-w-xl drop-shadow-md">
-        Your Trusted Partner in International Trade & Business Solutions
-      </p>
-    </div>
+    {/* Text Content - Left Top Aligned */}
+    <div className="relative z-10 h-full w-full flex flex-col items-start justify-start text-left pl-3 md:pl-5 pr-4 pt-3 md:pt-4">
+  <h1 className="text-2xl md:text-4xl font-bold text-white mb-2 max-w-[300px] md:max-w-[380px] leading-tight drop-shadow-lg">
+    About Continental Freight India Pvt. Ltd.
+  </h1>
+ 
+</div>
   </div>
 </section>
 
@@ -66,7 +63,7 @@ export default function CompanyProfile() {
         "International Sea Freight – FCL & LCL",
         "International Air Freight",
         "Road Freight & Transportation",
-        "Multimodal Transportation",
+        " demestic and international rail freight services",
         "Customs Clearance & DGFT Services",
         "Import & Export Consultancy",
         "Warehousing & Distribution",
@@ -101,7 +98,7 @@ export default function CompanyProfile() {
         <div className="relative z-10 flex items-center gap-4 mb-6">
           <div className="w-16 h-16 rounded-full bg-[#E6EEF5] flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform duration-300 overflow-hidden shrink-0">
             <Image
-              src="/ecomars/imageabout1.jpeg"
+              src="/ecomars/cash-on-delivery.png"
               alt="Vision Icon"
               width={36}
               height={36}
