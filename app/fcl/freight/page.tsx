@@ -1,5 +1,6 @@
 
 
+
 "use client"; // <-- Ye line sabse upar add karni hai
 
 import Link from 'next/link';
@@ -17,7 +18,7 @@ export default function FCLFreightPage() {
 
       {/* 1. TOP BANNER */}
       <div
-        className="relative flex items-center justify-center h-[450px] md:h-[500px] w-full"
+        className="relative flex items-center justify-center h-[550px] md:h-[600px] w-full"
         style={{
           backgroundImage: "url('/fclcontainer.png')",
           backgroundSize: 'cover',
@@ -30,22 +31,21 @@ export default function FCLFreightPage() {
         </h1>
       </div>
 
-      {/* 2. ABOUT US / WEBSITE CONTENT */}
-      <section className="w-full pt-16 pb-12 px-6 md:px-12 lg:px-20 bg-white">
-        <div className="max-w-7xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] tracking-tight mb-3">
-            FCL Sea Freight Services
-          </h2>
-          <h3 className="text-xl md:text-2xl font-semibold text-slate-700 tracking-tight mb-5">
-            Continental Freight India Pvt. Ltd.
-          </h3>
-          <div className="w-20 h-1.5 bg-[#F28C28] mx-auto rounded-full mb-8"></div>
-          
-          <p className="text-slate-700 text-base md:text-[17px] leading-[1.8] text-justify md:text-center max-w-5xl mx-auto">
-            {fclData.understanding.paragraph}
-          </p>
-        </div>
-      </section>
+  <section className="w-full pt-4 pb-12 px-6 md:px-12 lg:px-20 bg-white">
+  <div className="max-w-7xl mx-auto text-left">
+    <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] tracking-tight mb-3">
+      FCL Sea Freight Services
+    </h2>
+    <h3 className="text-xl md:text-2xl font-semibold text-slate-700 tracking-tight mb-5">
+      Continental Freight India Pvt. Ltd.
+    </h3>
+    <div className="w-20 h-1.5 bg-[#F28C28] rounded-full mb-8"></div>
+
+    <p className="text-slate-700 text-base md:text-[17px] leading-[1.8] text-left max-w-5xl">
+      {fclData.understanding.paragraph}
+    </p>
+  </div>
+</section>
 
       {/* 3. WELCOME / IMAGE BANNER SECTION */}
      <section className="w-full bg-white pb-16 md:pb-24 overflow-hidden">
@@ -324,145 +324,82 @@ export default function FCLFreightPage() {
       </h3>
     </div>
 
-   {/* Flexbox use kiya taaki 7th card ke baad wala gap center mein aaye */}
-<div className="flex flex-wrap justify-center gap-6 w-full px-4 md:px-12">
-  {[
-    { 
-      img: "/ecomars/export.png", 
-      title: "Export", 
-      paragraph: "Comprehensive export logistics and documentation solutions." 
-    },
-    { 
-      img: "/ecomars/journey.png", 
-      title: "Journey", 
-      paragraph: "End-to-end tracking and management of your cargo's journey." 
-    },
-    { 
-      img: "/ecomars/loading.png", 
-      title: "Loading", 
-      paragraph: "Efficient and secure loading processes for all cargo types." 
-    },
-    { 
-      img: "/ecomars/pickup-truck.png", 
-      title: "Pickup Truck", 
-      paragraph: "Reliable first-mile pickup services right from your doorstep." 
-    },
-    { 
-      img: "/ecomars/ports.png", 
-      title: "Ports", 
-      paragraph: "Seamless port handling and customs clearance procedures." 
-    }, 
-    { 
-      img: "/ecomars/prioritization.png", 
-      title: "Prioritization", 
-      paragraph: "Strategic prioritization to meet your critical delivery timelines." 
-    },
-    { 
-      img: "/ecomars/targeting.png", 
-      title: "Targeting", 
-      paragraph: "Precision targeting for optimized routing and reduced transit times." 
-    }
-  ].map((step, index) => (
-    <div
-      key={index}
-      // 1. Background color ko dark navy (#102A43) kar diya
-      // 2. Border ko hata kar shadow thoda dark kiya
-      className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-[#102A43] rounded-sm shadow-lg shadow-[#102A43]/20 flex flex-col items-start overflow-hidden group border border-slate-700"
-    >
-      {/* Image Container */}
-      {/* Image ka background bhi thoda dark kiya taaki icons blend ho */}
-      <div className="relative w-full h-48 md:h-56 overflow-hidden bg-slate-800/50"> 
-        <Image
-          src={step.img}
-          alt={step.title}
-          fill
-          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-          // Icons ko white dikhane ke liye filter use kiya (agar aapke icons black hain toh)
-          // Agar aapke icons pehle se white hain toh 'invert' hata dein
-          className="object-contain p-4 transition-transform duration-500 group-hover:scale-110 invert opacity-80 group-hover:opacity-100" 
-        />
-       
-      </div>
-
-      {/* Text Content */}
-      {/* Text Color ko White aur border-top ko light slate kar diya */}
-      <div className="p-6 flex flex-col items-start border-t border-slate-700 w-full">
-        <h4 className="text-xl font-bold mb-2 text-white">{step.title}</h4>
-        <p className="text-slate-300 text-[15px] leading-relaxed">
-          {step.paragraph}
-        </p>
-      </div>
-    </div>
-  ))}
+    {/* New Shipment Process Image (Cards hata kar sirf image add ki hai) */}
+   <div className="w-full">
+  <div className="relative w-full">
+    <Image
+      src="/ecomars/ourshipment.jpeg"
+      alt="Our shipment process"
+      width={1920}
+      height={1080}
+      className="w-full h-auto object-cover object-center"
+    />
+  </div>
 </div>
+
   </div>
 </section>
 
 
-      {/* 8. WORLDWIDE NETWORK SECTION */}
-<section className="w-full bg-white border-t border-gray-100">
-  {/* Banner Image */}
-  <div className="relative w-full h-64 md:h-96">
+  <section className="w-full bg-white">
+  {/* Banner Image - Top se full, koi gap nahi */}
+  <div className="relative w-full h-[320px] sm:h-[420px] md:h-[500px] overflow-hidden -mt-25">
     <Image
-      src={fclData.worldwide.bannerImage}
+      src="/ecomars/overwhite.jpeg"
       alt={fclData.worldwide.title}
       fill
       sizes="100vw"
-      className="object-cover"
+      className="object-cover object-top"
     />
-    <div className="absolute inset-0 bg-black/60 flex items-center justify-center">
-      <h2 className="text-white text-3xl md:text-4xl lg:text-5xl font-bold text-center px-6">
-        {fclData.worldwide.title}
-      </h2>
-    </div>
   </div>
 
-  <div className="py-16 md:py-24 px-4 md:px-8 lg:px-12 bg-white">
-  <div className="w-full text-left">
-    {/* Intro Paragraph */}
-    <p className="text-slate-600 text-base md:text-[17px] leading-[1.8] mb-8">
-      {fclData.worldwide.intro}
-    </p>
+  <div className="py-10 md:py-14 px-4 md:px-8 lg:px-12 bg-white">
+    <div className="w-full text-left">
+      {/* Intro Paragraph */}
+      <p className="text-slate-600 text-base md:text-[17px] leading-[1.8] mb-8">
+        {fclData.worldwide.intro}
+      </p>
 
-    {/* Support Text */}
-   <p className="text-slate-600 text-base md:text-[17px] leading-[1.7] mb-5 font-semibold line-clamp-2">
-  {fclData.worldwide.supportText}
-</p>
-    {/* Regions List - Single Column */}
-    <ul className="grid grid-cols-1 gap-y-3 mb-10 text-slate-600 text-base md:text-[17px] leading-[1.8]">
-      {fclData.worldwide.regions.map((region, index) => (
-        <li key={index} className="flex items-center gap-2.5">
-          <span className="text-[#102A43] font-bold">▪</span>
-          <span>{region}</span>
-        </li>
-      ))}
-    </ul>
+      {/* Support Text */}
+      <p className="text-slate-600 text-base md:text-[17px] leading-[1.7] mb-5 font-semibold line-clamp-2">
+        {fclData.worldwide.supportText}
+      </p>
 
-    {/* Focus Text */}
-    <p className="text-slate-600 text-base md:text-[17px] leading-[1.8] mb-12">
-      {fclData.worldwide.focusText}
-    </p>
-
-    {/* Why Choose Section */}
-    <div className="border-t border-slate-200 pt-10">
-      <h3 className="text-2xl md:text-3xl font-bold mb-8 text-slate-700">
-        {fclData.worldwide.whyChooseHeading}
-      </h3>
-
-      <ul className="grid grid-cols-1 gap-y-4">
-        {fclData.worldwide.whyChoosePoints.map((point, index) => (
-          <li
-            key={index}
-            className="flex items-start gap-3 text-slate-600 text-base md:text-[17px] leading-relaxed"
-          >
-            <span className="text-[#102A43] font-bold mt-1 shrink-0">✓</span>
-            <span>{point}</span>
+      {/* Regions List - Single Column */}
+      <ul className="grid grid-cols-1 gap-y-3 mb-10 text-slate-600 text-base md:text-[17px] leading-[1.8]">
+        {fclData.worldwide.regions.map((region, index) => (
+          <li key={index} className="flex items-center gap-2.5">
+            <span className="text-[#102A43] font-bold">▪</span>
+            <span>{region}</span>
           </li>
         ))}
       </ul>
+
+      {/* Focus Text */}
+      <p className="text-slate-600 text-base md:text-[17px] leading-[1.8] mb-12">
+        {fclData.worldwide.focusText}
+      </p>
+
+      {/* Why Choose Section */}
+      <div className="border-t border-slate-200 pt-10">
+        <h3 className="text-2xl md:text-3xl font-bold mb-8 text-slate-700">
+          {fclData.worldwide.whyChooseHeading}
+        </h3>
+
+        <ul className="grid grid-cols-1 gap-y-4">
+          {fclData.worldwide.whyChoosePoints.map((point, index) => (
+            <li
+              key={index}
+              className="flex items-start gap-3 text-slate-600 text-base md:text-[17px] leading-relaxed"
+            >
+              <span className="text-[#102A43] font-bold mt-1 shrink-0">✓</span>
+              <span>{point}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   </div>
-</div>
 </section>
 
 <section className="w-full bg-white pt-0 pb-16 md:pb-24 -mt-8 md:-mt-12">

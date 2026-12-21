@@ -1080,61 +1080,33 @@ export default function AirFreightPage() {
           
         </div>
       </section>
+<section className="w-full pb-0 -mt-28 relative z-10 bg-white">
+  {/* Banner Image with 3D Gold Heading Overlay */}
+  <div className="relative w-full">
+    <Image
+      src="/ecomars/natworkbaner.png"
+      alt="Air Freight Network Banner"
+      width={1920}
+      height={1080}
+      sizes="100vw"
+      className="w-full h-auto object-contain block"
+    />
 
-      {/* ========== 8.5 OUR AIR FREIGHT NETWORK (SLIDER 3) ========== */}
-      <section className="w-full pt-0 pb-8 bg-white -mt-12 md:-mt-16 relative z-10">
-        <div className="w-full px-6 md:px-12">
-          
-          <h2 className="text-3xl md:text-4xl font-bold mb-6">
-            Our air freight network
-          </h2>
-
-          <div className="relative">
-            <div
-              ref={sliderRef3}
-              className="flex gap-4 overflow-x-auto scroll-smooth pb-4 snap-x snap-mandatory scrollbar-hide"
-              style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
-            >
-              {[1, 2, 3, 4, 5, 6].map((num, index) => (
-                <div
-                  key={index}
-                  className="group relative flex-shrink-0 w-[85%] sm:w-[45%] md:w-[30%] lg:w-[23.5%] h-48 md:h-56 rounded-sm overflow-hidden shadow-md snap-start cursor-pointer border-2 border-transparent hover:border-[#1677C8] transition-all duration-300"
-                >
-                  <Image
-                    src={`/freightnetwork${num}.jpg`}
-                    alt={`Air Freight Network ${num}`}
-                    fill
-                    className="object-cover object-center group-hover:scale-110 transition-transform duration-500 ease-in-out"
-                    sizes="(max-width: 768px) 85vw, (max-width: 1200px) 45vw, 23vw"
-                  />
-                  <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
-                </div>
-              ))}
-            </div>
-
-            <button
-              onClick={scrollRight3}
-              aria-label="Next slide"
-              className="absolute top-1/2 -translate-y-1/2 right-0 md:-right-4 z-10 bg-[#102A43] hover:bg-[#F28C28] text-white rounded-full w-10 h-10 md:w-12 md:h-12 flex items-center justify-center shadow-lg transition-colors duration-300"
-            >
-              <svg className="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-              </svg>
-            </button>
-
-            <button
-              onClick={scrollLeft3}
-              aria-label="Previous slide"
-              className="absolute top-1/2 -translate-y-1/2 left-0 md:-left-4 z-10 bg-[#102A43] hover:bg-[#F28C28] text-white rounded-full w-10 h-10 md:w-12 md:h-12 flex items-center justify-center shadow-lg transition-colors duration-300"
-            >
-              <svg className="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
-              </svg>
-            </button>
-          </div>
-        </div>
-      </section>
-
+    {/* 3D Gold Heading Center Overlay */}
+    <div className="absolute inset-0 flex items-center justify-center px-4">
+      <h2
+        className="text-3xl md:text-5xl lg:text-6xl font-extrabold text-center uppercase tracking-wide"
+        style={{
+          color: "#F5C542",
+          textShadow:
+            "1px 1px 0 #B8860B, 2px 2px 0 #B8860B, 3px 3px 0 #8B6508, 4px 4px 6px rgba(0,0,0,0.8)",
+        }}
+      >
+        Our air freight network
+      </h2>
+    </div>
+  </div>
+</section>
       {/* ========== 9. WEBSITE CONTACT SECTION ========== */}
       <section className="w-full bg-[#102A43] py-12 md:py-16 text-white">
         <div className="w-full px-6 md:px-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">

@@ -309,8 +309,8 @@ export default function Navbar() {
               <Link href="/fcl/freight" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">FCL Freight</Link>
               <Link href="/air-freight" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">Air Freight</Link>
               <Link href="/road-freight" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">Road Freight</Link>
-              <Link href="/sea-air" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">Sea-Air Freight Services</Link>
-              <Link href="/multimodal" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">Multimodal Model</Link>
+              
+            
               <Link href="/rail-network" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">Rail Network</Link>
               <Link href="/customs-compliance" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">Customs &amp; Compliance</Link>
               <Link href="/transportation-warehouse" className="px-4 py-2 hover:bg-blue-50 hover:text-[#102A43] transition text-sm font-medium border-b border-gray-100">Transportation and Warehouse</Link>

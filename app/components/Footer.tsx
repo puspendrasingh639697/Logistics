@@ -112,21 +112,9 @@ export default function Footer() {
         {/* Middle Section (Network & Clients) */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 border-t border-white/10 pt-6 mb-6 text-xs text-gray-400">
           
-          {/* Key Clients */}
-          <div>
-            <h5 className="text-sm font-bold text-white mb-2 uppercase">Key Clients</h5>
-            <p className="leading-relaxed">
-              Motherson Group, International Tractor, Lipakshi Group, Star International, Volvo Motor, Honda Car, JCB, Linde, Minda Group
-            </p>
-          </div>
+         
 
-          {/* Network Offices */}
-          <div>
-            <h5 className="text-sm font-bold text-white mb-2 uppercase">Domestic Network Offices</h5>
-            <p className="leading-relaxed">
-              Jammu, Ludhiyana, Amritsar, Ambala, Panipat, Baddi, Gurgaon, Jaipur, Jodhpur, Kota, Delhi, Noida, Lucknow, Varanasi, Kanpur, Patna, Ranchi, TataNagar, Calcutta, Bhubaneswar, Bhopal, Indore, Gandhinagar, Baroda, Sanand, Mundra, Pipava, Kandla, Holol, Visakhapatnam, Raipur, Mumbai, Sambhajinagar, Chennai, Banglore, Goa, Hyderabad, Amaravati.
-            </p>
-          </div>
+         
 
         </div>
 

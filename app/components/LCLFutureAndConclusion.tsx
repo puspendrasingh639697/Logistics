@@ -167,7 +167,7 @@
 //   </h2>
 
 //   <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-4">
-//     Looking for the best LCL sea freight rates for your export or import shipments?
+//     Looking for the best LCL sea freight rates for your Export  shipments?
 //   </p>
 //   <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-6">
 //     Connect with Continental Freight India Pvt. Ltd. for competitive freight costs, reliable
@@ -311,7 +311,7 @@ const LCLFutureAndConclusion = () => {
               { title: "Cargo Details & Quotation", desc: "Receive cargo dimensions, gross weight, pickup and delivery details to provide a competitive quotation." },
               { title: "Cargo Pickup", desc: "Arrange collection from your factory, supplier or warehouse." },
               { title: "Cargo Receiving & Consolidation", desc: "Receive cargo at the designated warehouse and consolidate it with other shipments." },
-              { title: "Export Customs & Documentation", desc: "Coordinate required export documents and customs procedures." },
+              { title: "Export Customs & Documentation import", desc: "Coordinate required export documents and customs procedures." },
               { title: "Ocean Freight Transportation", desc: "Ship consolidated cargo through the selected international shipping route." },
               { title: "Destination Deconsolidation", desc: "Arrange unloading, segregation and cargo release at the destination warehouse." },
               { title: "Final Delivery", desc: "Coordinate customs clearance and delivery to the consignee's premises, as per the agreed service scope." },
@@ -387,7 +387,7 @@ const LCLFutureAndConclusion = () => {
           </h2>
 
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-4">
-            Looking for the best LCL sea freight rates for your export or import shipments?
+            Looking for the best LCL sea freight rates for your Export  shipments?
           </p>
           <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-6">
             Connect with Continental Freight India Pvt. Ltd. for competitive freight costs, reliable transit schedules and worldwide LCL shipping solutions.
