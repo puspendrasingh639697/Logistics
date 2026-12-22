@@ -74,7 +74,7 @@
 // //             key={index}
 // //             className="flex items-start gap-3 rounded-md border border-white/10 bg-white/5 p-4 text-sm font-medium text-slate-100 md:text-base"
 // //           >
-// //             <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#F28C28]" />
+// //             <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#102A43]" />
 // //             <span>{service}</span>
 // //           </div>
 // //         ))}
@@ -195,7 +195,7 @@
 //           <h2 className="mt-2.5 text-2xl font-extrabold leading-tight tracking-tight text-[#102A43] sm:text-3xl md:text-4xl">
 //             Your Logistics Partner in India and Worldwide
 //           </h2>
-//           <div className="w-16 h-1 bg-[#F28C28] mt-4 rounded-full" />
+//           <div className="w-16 h-1 bg-[#102A43] mt-4 rounded-full" />
 
 //           <div className="mt-6 space-y-4 text-base leading-relaxed text-slate-700 md:text-lg max-w-4xl">
 //             <p>
@@ -221,7 +221,7 @@
 //             <h2 className="text-2xl font-extrabold tracking-tight text-[#102A43] md:text-3xl">
 //               Our Logistics Services
 //             </h2>
-//             <div className="w-16 h-1 bg-[#F28C28] mt-2 mb-6 rounded-full" />
+//             <div className="w-16 h-1 bg-[#102A43] mt-2 mb-6 rounded-full" />
 
 //             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 //               {[
@@ -239,7 +239,7 @@
 //                   key={index}
 //                   className="flex items-start gap-3 rounded-md border border-slate-200 bg-slate-50/70 p-4 text-sm font-semibold text-[#102A43] shadow-sm transition hover:border-[#F28C28] hover:bg-white md:text-base"
 //                 >
-//                   <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#F28C28]" />
+//                   <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#102A43]" />
 //                   <span>{service}</span>
 //                 </div>
 //               ))}
@@ -266,7 +266,7 @@
 //             <h2 className="text-2xl font-extrabold tracking-tight text-[#102A43] md:text-3xl">
 //               Why Choose Continental Freight?
 //             </h2>
-//             <div className="w-16 h-1 bg-[#F28C28] mt-2 mb-6 rounded-full" />
+//             <div className="w-16 h-1 bg-[#102A43] mt-2 mb-6 rounded-full" />
 
 //             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
 //               {[
@@ -353,13 +353,13 @@ export default function CompanyProfile() {
       {/* About Us Section */}
       <section className="w-full bg-white pt-12 pb-12 px-6 md:px-12 lg:px-20">
         <div className="mx-auto max-w-6xl">
-          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#F28C28] md:text-base">
+          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#102A43] md:text-base">
             About Us – Continental Freight India Pvt. Ltd.
           </p>
           <h2 className="mt-2.5 text-2xl font-extrabold leading-tight tracking-tight text-[#102A43] sm:text-3xl md:text-4xl">
             Your Logistics Partner in India and Worldwide
           </h2>
-          <div className="w-16 h-1 bg-[#F28C28] mt-4 rounded-full" />
+          <div className="w-16 h-1 bg-[#102A43] mt-4 rounded-full" />
 
           <div className="mt-6 space-y-4 text-base leading-relaxed text-slate-700 md:text-lg max-w-4xl">
             <p>
@@ -383,7 +383,7 @@ export default function CompanyProfile() {
             <h2 className="text-2xl font-extrabold tracking-tight text-[#102A43] md:text-3xl">
               Our Logistics Services
             </h2>
-            <div className="w-16 h-1 bg-[#F28C28] mt-2 mb-6 rounded-full" />
+            <div className="w-16 h-1 bg-[#102A43] mt-2 mb-6 rounded-full" />
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
@@ -401,7 +401,7 @@ export default function CompanyProfile() {
                   key={index}
                   className="flex items-start gap-3 rounded-md border border-slate-200 bg-slate-50/70 p-4 text-sm font-semibold text-[#102A43] shadow-sm transition hover:border-[#F28C28] hover:bg-white md:text-base"
                 >
-                  <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#F28C28]" />
+                  <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#102A43]" />
                   <span>{service}</span>
                 </div>
               ))}
@@ -428,7 +428,7 @@ export default function CompanyProfile() {
             <h2 className="text-2xl font-extrabold tracking-tight text-[#102A43] md:text-3xl">
               Why Choose Continental Freight?
             </h2>
-            <div className="w-16 h-1 bg-[#F28C28] mt-2 mb-6 rounded-full" />
+            <div className="w-16 h-1 bg-[#102A43] mt-2 mb-6 rounded-full" />
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
               {[
@@ -457,7 +457,7 @@ export default function CompanyProfile() {
                   key={index}
                   className="rounded-md border border-slate-200 bg-white p-5 shadow-sm transition hover:border-[#F28C28] hover:shadow-md"
                 >
-                  <h3 className="text-base font-bold text-[#F28C28] mb-1.5 md:text-lg">
+                  <h3 className="text-base font-bold text-[#102A43] mb-1.5 md:text-lg">
                     {item.title}
                   </h3>
                   <p className="text-sm leading-relaxed text-slate-700 md:text-base">
@@ -480,7 +480,7 @@ export default function CompanyProfile() {
               and a thorough understanding of each customer&apos;s business.
             </p>
 
-            <p className="mt-8 text-lg font-extrabold tracking-wide text-[#F28C28] md:text-2xl">
+            <p className="mt-8 text-lg font-extrabold tracking-wide text-[#102A43] md:text-2xl">
               Continental Freight India Pvt. Ltd. — Connecting India to the World.
             </p>
           </div>
