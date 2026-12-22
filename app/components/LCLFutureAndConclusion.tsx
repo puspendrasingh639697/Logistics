@@ -12,7 +12,7 @@
 //             OUR LCL EXPORT & IMPORT SERVICES
 //         ========================================= */}
 //         <div className="mb-16">
-//           <div className="w-16 h-1.5 bg-[#1677C8] mb-6"></div>
+//           <div className="w-16 h-1.5 bg-[#102A43] mb-6"></div>
 //           <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-6">
 //             Our LCL Export & Import Services
 //           </h2>
@@ -244,6 +244,7 @@
 
 import React from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 
 const LCLFutureAndConclusion = () => {
   return (
@@ -254,7 +255,7 @@ const LCLFutureAndConclusion = () => {
             OUR LCL EXPORT & IMPORT SERVICES
         ========================================= */}
         <div className="mb-16">
-          <div className="w-16 h-1.5 bg-[#1677C8] mb-4"></div>
+          <div className="w-16 h-1.5 bg-[#102A43] mb-4"></div>
           <h2 className="text-3xl md:text-4xl font-bold text-[#102A43] mb-6">
             Our LCL Export & Import Services
           </h2>
@@ -416,10 +417,18 @@ const LCLFutureAndConclusion = () => {
             </p>
           </div>
           
-          {/* Added CTA Text (Jo pehle plain text tha) */}
-          <p className="text-[#102A43] text-base md:text-lg font-medium text-center mt-4">
-            Continental Freight India Pvt. Ltd. – Your Trusted Partner for Worldwide LCL Sea Freight Services.
-          </p>
+         <p className="text-[#102A43] text-base md:text-lg font-medium text-center mt-4">
+  Continental Freight India Pvt. Ltd. – Your Trusted Partner for Worldwide LCL Sea Freight Services.
+</p>
+
+<div className="mt-6 flex justify-center">
+  <Link
+    href="/contact"
+    className="inline-block rounded-md bg-[#F28C28] px-8 py-3 text-sm font-bold uppercase tracking-wider text-white shadow-sm transition-colors hover:bg-[#102A43] md:text-base"
+  >
+    Contact Us
+  </Link>
+</div>
         </div>
 
        
