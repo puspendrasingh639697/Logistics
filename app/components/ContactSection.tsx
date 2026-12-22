@@ -432,7 +432,7 @@ export default function ContactSection() {
       )}
 
       {/* ================= TOP BANNER (HD Clear Image) ================= */}
-      <section className="relative -mt-20 h-[300px] w-full overflow-hidden pt-20 sm:h-[400px] md:h-[500px]">
+      <section className="relative -mt-20 h-[300px] w-full overflow-hidden pt-20 sm:h-[400px] md:h-[600px]">
         <Image
           src="/ecomars/imageabout1.jpeg"
           alt="Contact Us - Continental Freight India Pvt Ltd"

@@ -38,7 +38,7 @@ export default function RoadFreightPage() {
         <div className="max-w-8xl mx-auto w-full">
           <div className="w-full">
             <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-2 mt-6 text-[#102A43] leading-tight">
-              Reliable, Efficient & Cost-Effective Road Transportation Solutions
+              Road Transportation - Reliable & Cost-Effective ransportation Solutions 
             </h2>
 
             <div className="space-y-4 text-[#526477] text-base md:text-[17px] leading-relaxed text-justify">
@@ -169,7 +169,7 @@ export default function RoadFreightPage() {
             </p>
           </div>
 
-          <div className="bg-slate-50 border-l-4 border-[#102A43] p-6 rounded-r-lg max-w-5xl mb-16">
+          <div className="bg-slate-50  p-6 rounded-r-lg max-w-5xl mb-16">
             <p className="text-slate-700 text-sm md:text-base italic leading-relaxed">
               {roadData.weightCapacity.importantNote}
             </p>
@@ -180,7 +180,7 @@ export default function RoadFreightPage() {
               <div key={catIndex}>
                 
                 <div className="flex items-center gap-4 mb-8  pb-4">
-                  <div className="w-1 h-4 bg-[#1677C8] rounded-sm"></div>
+                  <div className="w-1 h-4 bg-[#102A43] rounded-sm"></div>
                   <h3 className="text-2xl md:text-3xl font-bold text-[#102A43]">
                     {category.heading}
                   </h3>
@@ -284,19 +284,19 @@ export default function RoadFreightPage() {
       </table>
     </div>
 
-    <div className="bg-slate-50 border-l-4 border-[#102A43] p-6 rounded-r-lg mb-12">
+    <div className="bg-slate-50 p-6 rounded-r-lg mb-12">
       <p className="text-slate-700 text-sm md:text-base italic leading-relaxed">
         {roadData.containerTrailers.importantNote}
       </p>
     </div>
 
     <div className="text-center">
-      <Link 
-        href={roadData.containerTrailers.contactLink}
-        className="inline-block bg-[#F28C28] hover:bg-[#d87a20] text-white px-8 py-3.5 rounded-md font-bold text-sm md:text-base transition-colors duration-300 uppercase tracking-wide shadow-md"
-      >
-        {roadData.containerTrailers.contactText}
-      </Link>
+     <Link
+  href="/contact"
+  className="inline-block bg-[#F28C28] hover:bg-[#d87a20] text-white px-8 py-3.5 rounded-md font-bold text-sm md:text-base transition-colors duration-300 uppercase tracking-wide shadow-md"
+>
+  Contact Us
+</Link>
     </div>
 
   </div>

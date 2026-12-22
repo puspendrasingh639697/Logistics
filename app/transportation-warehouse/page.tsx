@@ -37,7 +37,7 @@ export default function TransportationWarehousePage() {
       <section className="w-full pt-8 pb-0 md:pt-12 md:pb-0 px-4 md:px-8 lg:px-12">
         <div className="max-w-8xl mx-auto text-left">
           <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-5 text-[#102A43] leading-snug">
-            Continental Freight India Pvt. Ltd. – Warehousing Solutions in India & Overseas
+            Continental Freight India Pvt. Ltd. Warehousing Solutions - India & Overseas Locations
           </h2>
           <div className="space-y-4 text-[#526477] text-base md:text-[17px] leading-relaxed text-justify">
             <p>
@@ -50,45 +50,7 @@ export default function TransportationWarehousePage() {
         </div>
       </section>
 
-      {/* 3. OUR WAREHOUSE SERVICES (CARDS) */}
-      <section className="w-full pt-10 pb-16 md:pb-24 px-4 md:px-8 lg:px-12 bg-white overflow-hidden">
-        <div className="max-w-8xl mx-auto">
-          <div className="mb-10 text-center flex flex-col items-center">
-            <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-[#102A43]">
-              Our Warehouse Services
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
-            {[
-              { title: "General Warehousing", img: "/ecomars/ecoimage1.jpg" }, 
-              { title: "Customs Bonded", img: "/ecomars/ecoimage3.jpg" }, 
-              { title: "Temperature Controlled", img: "/ecomars/ecoimage.jpg" }, 
-              { title: "Packing, Re-packing & Distribution", img: "/ecomars/ecoimage5.jpg" } 
-            ].map((item, index) => (
-              <div 
-                key={index} 
-                className="bg-white rounded-sm shadow-[0_4px_20px_rgb(0,0,0,0.06)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] transition-all duration-300 border border-gray-100 overflow-hidden flex flex-col group h-full"
-              >
-                <div className="relative w-full h-48 md:h-52 bg-gray-50 overflow-hidden shrink-0">
-                  <Image
-                    src={item.img}
-                    alt={item.title}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-                  />
-                </div>
-                <div className="p-5 flex flex-col flex-1 justify-center">
-                  <h3 className="text-lg font-bold text-[#102A43] leading-snug">
-                    {item.title}
-                  </h3>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+     
 
       {/* 4. WAREHOUSE SERVICES FROM DATA */}
       <section className="w-full bg-white pt-4 pb-16 md:pb-24 px-4 md:px-8 lg:px-12 overflow-hidden">
@@ -128,60 +90,73 @@ export default function TransportationWarehousePage() {
         </div>
       </section>
 
-      {/* 5. WAREHOUSING NETWORK */}
-      <section className="w-full pt-4 pb-16 md:pb-24 bg-white overflow-hidden">
-        <div className="max-w-8xl mx-auto px-4 md:px-8 lg:px-12">
-          <div className="mb-8 text-center">
-            <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-[#102A43]">
-              {warehouseData.warehouseNetwork.title}
-            </h2>
-          </div>
-        </div>
+  {/* 5. WAREHOUSING NETWORK */}
+<section
+  id="warehousing-network"
+  className="w-full overflow-hidden pt-0 pb-16 scroll-mt-24 md:pb-24"
+>
+  <div className="mx-auto max-w-8xl px-4 md:px-8 lg:px-12">
+    <div className="mb-3 text-center">
+      <h2 className="text-2xl font-bold text-[#102A43] md:text-3xl lg:text-4xl">
+        {warehouseData.warehouseNetwork.title}
+      </h2>
+    </div>
 
-        {/* Full Width Banner */}
-        <div className="relative w-screen left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] mb-12 shadow-lg">
-          <div className="relative w-full h-[250px] sm:h-[350px] md:h-[450px]">
-            <Image 
-              src={warehouseData.warehouseNetwork.bannerImage} 
-              alt="Warehousing Network" 
-              fill 
-              className="object-cover object-center" 
-              sizes="100vw" 
-            />
-          </div>
-        </div>
+    {/* Banner: No top/bottom cropping + slight left/right gap */}
+    <div className="mx-auto mb-10 w-full">
+      <div className="overflow-hidden shadow-md">
+        <Image
+          src="/images/modibot.png"
+          alt="Continental Freight India Pvt. Ltd. — Our Presence in All Major Ports of India"
+          width={1920}
+          height={1080}
+          sizes="(max-width: 640px) 100vw, (max-width: 1280px) 92vw, 1280px"
+          className="block h-auto w-full object-contain"
+          priority
+        />
+      </div>
+    </div>
 
-        <div className="max-w-8xl mx-auto px-4 md:px-8 lg:px-12">
-          <div className="grid grid-cols-1 gap-4">
-            
-            <div>
-              <h3 className="text-2xl font-bold mb-4 text-[#102A43]">{warehouseData.warehouseNetwork.indiaTitle}</h3>
-              <p className="text-[#526477] mb-4 text-justify">{warehouseData.warehouseNetwork.indiaIntro}</p>
-              <ul className="space-y-2">
-                {warehouseData.warehouseNetwork.indiaLocations.map((loc, i) => (
-                  <li key={i} className="flex items-start text-[#526477] text-[15px]">
-                    <span className="text-[#102A43] mr-2 font-bold mt-1">•</span>{loc}
-                  </li>
-                ))}
-              </ul>
-            </div>
+    <div className="grid grid-cols-1 gap-8">
+      <div>
+        <h3 className="mb-4 text-2xl font-bold text-[#102A43]">
+          {warehouseData.warehouseNetwork.indiaTitle}
+        </h3>
+        <p className="mb-4 text-justify text-[#526477]">
+          {warehouseData.warehouseNetwork.indiaIntro}
+        </p>
+        <ul className="space-y-2">
+          {warehouseData.warehouseNetwork.indiaLocations.map((loc, i) => (
+            <li key={i} className="flex items-start text-[15px] text-[#526477]">
+              <span className="mr-2 mt-1 font-bold text-[#102A43]">•</span>
+              {loc}
+            </li>
+          ))}
+        </ul>
+      </div>
 
-            <div>
-              <h3 className="text-2xl font-bold mb-4 text-[#102A43]">{warehouseData.warehouseNetwork.overseasTitle}</h3>
-              <p className="text-[#526477] mb-4 text-justify">{warehouseData.warehouseNetwork.overseasIntro}</p>
-              <ul className="space-y-2">
-                {warehouseData.warehouseNetwork.overseasLocations.map((loc, i) => (
-                  <li key={i} className="flex items-start text-[#526477] text-[15px]">
-                    <span className="text-[#102A43] mr-2 font-bold mt-1">•</span>{loc}
-                  </li>
-                ))}
-              </ul>
-              <p className="text-slate-500 text-sm italic mt-4">{warehouseData.warehouseNetwork.disclaimer}</p>
-            </div>
-
-          </div>
-        </div>
-      </section>
+      <div>
+        <h3 className="mb-4 text-2xl font-bold text-[#102A43]">
+          {warehouseData.warehouseNetwork.overseasTitle}
+        </h3>
+        <p className="mb-4 text-justify text-[#526477]">
+          {warehouseData.warehouseNetwork.overseasIntro}
+        </p>
+        <ul className="space-y-2">
+          {warehouseData.warehouseNetwork.overseasLocations.map((loc, i) => (
+            <li key={i} className="flex items-start text-[15px] text-[#526477]">
+              <span className="mr-2 mt-1 font-bold text-[#102A43]">•</span>
+              {loc}
+            </li>
+          ))}
+        </ul>
+        <p className="mt-4 text-sm italic text-slate-500">
+          {warehouseData.warehouseNetwork.disclaimer}
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
 
       {/* 6. INDUSTRIES WE SERVE */}
       <section className="w-full bg-white pt-4 pb-16 md:pb-24 px-4 md:px-8 lg:px-12">
@@ -250,65 +225,7 @@ export default function TransportationWarehousePage() {
         </div>
       </section>
 
-      {/* 8. BANNER & DATA SECTION */}
-      <section className="w-full bg-white overflow-hidden">
-        <div className="w-full bg-white pt-4 pb-6 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-[#102A43]">
-            Complete Logistics
-          </h2>
-        </div>
-
-        <div className="relative w-full h-[250px] md:h-[400px]">
-          <Image
-            src="/warehouse/whabaner2.png"
-            alt="Contact for Warehousing Solutions"
-            fill
-            className="object-cover object-center"
-            sizes="100vw"
-          />
-        </div>
-
-        <div className="w-full bg-white pt-10 pb-16 px-4 md:px-8 lg:px-12">
-          <div className="max-w-8xl mx-auto">
-            
-            <div className="mb-12 w-full">
-              <h2 className="text-2xl md:text-3xl font-bold mb-4 text-left text-[#102A43]">
-                {warehouseData.completeLogistics.title}
-              </h2>
-              <p className="text-[#526477] text-left mb-8 max-w-4xl">
-                {warehouseData.completeLogistics.intro}
-              </p>
-              
-              <ul className="grid grid-cols-1 gap-4 text-left">
-                {warehouseData.completeLogistics.items.map((item, i) => (
-                  <li key={i} className="flex items-start text-[#526477] text-base">
-                    <span className="text-[#102A43] mr-3 font-bold mt-0.5 text-lg">✓</span>
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Contact Details - Full Width Box */}
-            <div className="w-full bg-[#102A43] py-10 px-6 rounded-lg shadow-lg mt-10">
-              <div className="text-center">
-                <h2 className="text-2xl md:text-3xl font-bold mb-4 text-white">
-                  Contact Us for Warehousing Solutions
-                </h2>
-                
-                <p className="text-[#F28C28] text-xl md:text-2xl font-bold mb-4">
-                  Continental Freight India Pvt. Ltd.
-                </p>
-                
-                <p className="text-gray-300 text-base md:text-lg leading-relaxed mb-6 max-w-3xl mx-auto">
-                  Office No. 314, Plot No. 68, Jaipuria Plaza, Second Floor, Block D, Sector 26, Noida, Gautam Buddha Nagar, Uttar Pradesh – 201301, India.
-                </p>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </section>
+    
 
     </div>
   );

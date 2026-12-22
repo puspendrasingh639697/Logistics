@@ -8,18 +8,22 @@ export default function CustomsCompliancePage() {
     <div className="w-full bg-white font-sans text-[#102A43]">
       
       {/* 1. HERO BANNER SECTION (Full Width - No Side Gap) */}
-      <section className="w-full relative bg-[#102A43] overflow-hidden">
-        <div className="relative w-full h-auto flex justify-center">
-          <Image
-            src="/compliance/complainbaner.png"
-            alt="Customs Compliance Banner"
-            width={1920}
-            height={600}
-            className="w-full h-auto object-contain" 
-            priority
-          />
-        </div>
-      </section>
+    <section
+  id="compliance-banner"
+  className="relative w-full overflow-hidden bg-[#102A43] pt-16 sm:pt-20 scroll-mt-20"
+>
+  <div className="relative flex w-full justify-center">
+    <Image
+      src="/compliance/complainbaner.png"
+      alt="Customs Compliance Banner"
+      width={1920}
+      height={600}
+      sizes="100vw"
+      className="h-auto w-full object-cover object-center block"
+      priority
+    />
+  </div>
+</section>
 
       {/* 2. MAIN CONTENT SECTION (max-w-8xl & Left Aligned) */}
       <section className="w-full pt-10 pb-16 md:pt-12 md:pb-24 px-4 md:px-8 lg:px-12">
@@ -89,7 +93,7 @@ export default function CustomsCompliancePage() {
                 </h3>
               </div>
               <p className="text-[#526477] text-base md:text-[17px] leading-relaxed mb-6 text-justify">
-                We assist manufacturers, merchant exporters, importers and exporters with DGFT registrations, <span className="font-semibold text-slate-700">authorizations</span> and export promotion schemes under India's Foreign Trade Policy.
+                We assist manufacturers, merchant exporters, importers and exporters with DGFT registrations, <span className=" text-black">authorizations</span> and export promotion schemes under India's Foreign Trade Policy.
               </p>
               <h4 className="text-lg font-bold text-[#102A43] mb-4">Our DGFT Services Include:</h4>
               <ul className="grid grid-cols-1 md:grid-cols-1 gap-3 mb-6">
@@ -161,6 +165,10 @@ export default function CustomsCompliancePage() {
               <h4 className="text-lg font-bold text-[#102A43] mb-4">Major Trade Agreements We Can Assist With:</h4>
               <ul className="grid grid-cols-1 md:grid-cols-1 gap-3 mb-6">
                 {[
+
+                  "India-New Zealand FTA",
+                  "India-UK CETA",
+                  "India-EU FTA",
                   "India–UAE CEPA",
                   "India–Australia ECTA",
                   "India–Japan CEPA",
@@ -258,79 +266,68 @@ export default function CustomsCompliancePage() {
               </p>
             </div>
            {/* CUSTOMS CLEARANCE GALLERY SECTION */}
-      <section className="w-full py-0 bg-white px-4">
-        {/* Container ko 50% width (max-w-4xl) diya hai */}
-        <div className="max-w-8xl mx-auto">
-          
-          {/* Heading */}
-          <h2 className="text-2xl md:text-3xl font-bold text-[#102A43] mb-6 pt-0 text-center">
-            Customs Clearance
-          </h2>
+    <section className="w-full bg-white px-4 py-0">
+  {/* Container ko 50% width (max-w-4xl) diya hai */}
+  <div className="mx-auto max-w-8xl">
+    {/* Heading */}
+    <h2 className="mb-6 pt-0 text-center text-2xl font-bold text-[#102A43] md:text-3xl">
+      Customs Clearance
+    </h2>
 
-          {/* Cards Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-0">
-            {[
-              { 
-                img: "/compliance/complain1.jpg", 
-                title: "Customs Clearance" 
-              },
-              { 
-                img: "/compliance/complain2.jpg", 
-                title: "DGFT Consultancy" 
-              },
-              { 
-                img: "/compliance/complain3.jpg", 
-                title: "FTA & Certificate of Origin" 
-              },
-              { 
-                img: "/compliance/complain.jpg", 
-                title: "Global Trade Solutions" 
-              }
-            ].map((item, index) => (
-              <div 
-                key={index} 
-                className="bg-[#102A43] rounded-sm shadow-sm border border-gray-100 overflow-hidden flex flex-col group hover:shadow-md transition-shadow"
-              >
-                <div className="relative w-full h-40 bg-gray-50 overflow-hidden">
-                  <Image
-                    src={item.img}
-                    alt={item.title}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-                  />
-                </div>
-                <div className="p-3 text-center">
-                  <h3 className="text-sm font-bold text-white">
-                    {item.title}
-                  </h3>
-                </div>
-              </div>
-            ))}
+    {/* Cards Grid */}
+    <div className="mb-0 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {[
+        {
+          img: "/compliance/complain1.jpg",
+          title: "Customs Clearance",
+        },
+        {
+          img: "/compliance/complain2.jpg",
+          title: "DGFT Consultancy",
+        },
+        {
+          img: "/compliance/complain3.jpg",
+          title: "FTA & Certificate of Origin",
+        },
+        {
+          img: "/compliance/complain.jpg",
+          title: "Global Trade Solutions",
+        },
+      ].map((item, index) => (
+        <div
+          key={index}
+          className="group flex flex-col overflow-hidden rounded-sm border border-gray-100 bg-[#102A43] shadow-sm transition-shadow hover:shadow-md"
+        >
+          <div className="relative h-40 w-full overflow-hidden bg-gray-50">
+            <Image
+              src={item.img}
+              alt={item.title}
+              fill
+              className="object-cover transition-transform duration-500 group-hover:scale-105"
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
+            />
           </div>
-
+          <div className="p-3 text-center">
+            <h3 className="text-sm font-bold text-white">{item.title}</h3>
+          </div>
         </div>
-      </section>
+      ))}
+    </div>
+
+    {/* Bottom Contact Button */}
+    <div className="mt-8 pb-8 text-center">
+      <Link
+        href="/contact"
+        className="inline-block rounded-md bg-[#F28C28] px-8 py-3.5 text-sm font-bold uppercase tracking-wide text-white shadow-md transition-colors duration-300 hover:bg-[#d87a20] md:text-base"
+      >
+        Contact
+      </Link>
+    </div>
+  </div>
+</section>
             
 
-            {/* CONTACT US BOX */}
-            <div className="bg-[#102A43] rounded-sm p-8 md:p-12 text-center text-white mt-0 shadow-xl">
-              <h3 className="text-2xl md:text-3xl font-bold mb-4 uppercase tracking-wide">
-                CONTACT US
-              </h3>
-              <p className="text-white/80 text-base md:text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
-                Looking for professional Customs, DGFT or FTA assistance for your import-export business?
-              </p>
-              <p className="text-white font-semibold text-lg mb-8 max-w-2xl mx-auto">
-                Contact Continental Freight India Pvt. Ltd. today for reliable, efficient and cost-effective international trade solutions.
-              </p>
-              <Link 
-                href="/contact"
-                className="inline-block bg-[#F28C28] hover:bg-[#d87a20] text-white px-8 py-3.5 rounded-md font-bold text-sm md:text-base transition-colors duration-300 uppercase tracking-wide shadow-md"
-              >
-                Get in Touch
-              </Link>
-            </div>
+     
 
           </div>
         </div>

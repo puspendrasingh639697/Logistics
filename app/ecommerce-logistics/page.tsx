@@ -71,27 +71,7 @@ export default function ECommerceLogisticsPage() {
       </section>
 
       {/* 5. PROCESS SECTION */}
-      <section className="w-full py-16 px-6 md:px-12 lg:px-20 bg-slate-50">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-12">
-            <div className="w-16 h-1.5 bg-[#102A43] mb-4 mx-auto"></div>
-            <h2 className="text-3xl md:text-4xl font-bold text-black">
-              {ecommerceData.process.title}
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {ecommerceData.process.steps.map((step, index) => (
-              <div key={index} className="bg-white p-5 rounded-lg border border-gray-100 shadow-sm relative pt-8">
-                <div className="absolute -top-4 left-5 w-8 h-8 bg-[#102A43] text-white flex items-center justify-center rounded-full font-bold shadow-md">
-                  {step.step}
-                </div>
-                <h3 className="text-lg font-bold text-black mb-2">{step.title}</h3>
-                <p className="text-[#526477] text-sm leading-relaxed">{step.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+    
 
       {/* 6. INDUSTRIES & WHY CHOOSE US */}
       <section className="w-full py-16 px-6 md:px-12 lg:px-20 bg-white">
@@ -125,7 +105,7 @@ export default function ECommerceLogisticsPage() {
         </div>
       </section>
 
-        <section className="w-full py-16 px-6 md:px-12 lg:px-20 bg-slate-50 border-y border-gray-100">
+        {/* <section className="w-full py-16 px-6 md:px-12 lg:px-20 bg-slate-50 border-y border-gray-100">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-10">
             <h2 className="text-2xl md:text-3xl font-bold text-black">
@@ -153,7 +133,29 @@ export default function ECommerceLogisticsPage() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
+
+     <section className="w-full bg-white py-16 px-6 md:px-12 lg:px-20">
+  <div className="max-w-7xl mx-auto">
+    <div className="text-center mb-12">
+      <div className="w-16 h-1.5 bg-[#102A43] mb-4 mx-auto"></div>
+      <h2 className="text-3xl md:text-4xl font-bold text-black">
+        {ecommerceData.process.title}
+      </h2>
+    </div>
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      {ecommerceData.process.steps.map((step, index) => (
+        <div
+          key={index}
+          className="bg-white p-6 rounded-lg border border-gray-100 shadow-md hover:shadow-lg transition-shadow"
+        >
+          <h3 className="text-lg font-bold text-black mb-2">{step.title}</h3>
+          <p className="text-[#526477] text-sm leading-relaxed">{step.desc}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
 
     {/* COMBINED COMMITMENT, CTA & CONTACT DETAILS SECTION */}
 <section className="w-full py-12 md:py-16 px-6 md:px-12 lg:px-16 bg-[#102A43] text-white">

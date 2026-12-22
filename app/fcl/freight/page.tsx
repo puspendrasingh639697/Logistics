@@ -325,35 +325,34 @@ export default function FCLFreightPage() {
     </div>
 
     {/* New Shipment Process Image (Cards hata kar sirf image add ki hai) */}
-   <div className="w-full">
-  <div className="relative w-full">
-    <Image
-      src="/ecomars/ourshipment.jpeg"
-      alt="Our shipment process"
-      width={1920}
-      height={1080}
-      className="w-full h-auto object-cover object-center"
-    />
+ {/* New Shipment Process Image */}
+
+ <section className="w-full py-0">
+  <div className="mx-auto w-full max-w-8xl px-4 sm:px-6 lg:px-8">
+    <div className="overflow-hidden">
+      <div className="relative aspect-[16/9] w-full sm:aspect-[21/10]">
+        <Image
+          src="/ecomars/ourshipment.jpeg"
+          alt="FCL Full Container Load Shipment Process"
+          fill
+          sizes="(max-width: 640px) 100vw, (max-width: 1280px) 92vw, 1280px"
+          className="object-contain px-2 py-0 sm:px-4 sm:py-0"
+          priority={false}
+        />
+      </div>
+    </div>
   </div>
-</div>
+</section>
+
 
   </div>
 </section>
 
 
-  <section className="w-full bg-white">
+ <section className="w-full bg-white">
   {/* Banner Image - Top se full, koi gap nahi */}
-  <div className="relative w-full h-[320px] sm:h-[420px] md:h-[500px] overflow-hidden -mt-25">
-    <Image
-      src="/ecomars/overwhite.jpeg"
-      alt={fclData.worldwide.title}
-      fill
-      sizes="100vw"
-      className="object-cover object-top"
-    />
-  </div>
 
-  <div className="py-10 md:py-14 px-4 md:px-8 lg:px-12 bg-white">
+  <div className="pt-0 pb-10 md:pb-14 px-4 md:px-8 lg:px-12 bg-white">
     <div className="w-full text-left">
       {/* Intro Paragraph */}
       <p className="text-slate-600 text-base md:text-[17px] leading-[1.8] mb-8">
@@ -402,7 +401,7 @@ export default function FCLFreightPage() {
   </div>
 </section>
 
-<section className="w-full bg-white pt-0 pb-16 md:pb-24 -mt-8 md:-mt-12">
+<section className="w-full bg-white pt-0 pb-16 md:pb-24 md:-mt-12">
   
   <div className="w-full mx-auto">
     
