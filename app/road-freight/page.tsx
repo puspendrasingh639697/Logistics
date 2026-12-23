@@ -38,7 +38,7 @@ export default function RoadFreightPage() {
         <div className="max-w-8xl mx-auto w-full">
           <div className="w-full">
             <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-2 mt-6 text-[#102A43] leading-tight">
-              Road Transportation - Reliable & Cost-Effective ransportation Solutions 
+              Road Transportation - Reliable & Cost-Effective transportation Solutions 
             </h2>
 
             <div className="space-y-4 text-[#526477] text-base md:text-[17px] leading-relaxed text-justify">
